@@ -1,0 +1,14 @@
+iso3,country_name,year,reporting_level,welfare_type,headcount,gini,survey_comparability
+VNM,Viet Nam,1992,national,consumption,0.4444,0.3565,0
+VNM,Viet Nam,1997,national,consumption,0.2439,0.3544,0
+VNM,Viet Nam,2002,national,consumption,0.2994,0.3703,1
+VNM,Viet Nam,2004,national,consumption,0.2014,0.3679,1
+VNM,Viet Nam,2006,national,consumption,0.149,0.3579,1
+VNM,Viet Nam,2008,national,consumption,0.1114,0.3557,1
+VNM,Viet Nam,2010,national,consumption,0.0287,0.3925,2
+VNM,Viet Nam,2012,national,consumption,0.0166,0.3565,2
+VNM,Viet Nam,2014,national,consumption,0.0191,0.3476,2
+VNM,Viet Nam,2016,national,consumption,0.0126,0.3527,2
+VNM,Viet Nam,2018,national,consumption,0.0123,0.3572,2
+VNM,Viet Nam,2020,national,consumption,0.0065,0.3679,2
+VNM,Viet Nam,2022,national,consumption,0.0096,0.3609,2
