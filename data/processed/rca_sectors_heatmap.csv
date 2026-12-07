@@ -1,0 +1,481 @@
+FREQ,iso3,PARTNER,product_code,INDICATOR,FREQ_name,country,PARTNER_name,product_name,INDICATOR_name,year,rca,rsca
+A,VNM,WLD,01-05_Animal,RCA,Annual,Vietnam,World,Animal,Revealed comparative advantage,2010,2.79,0.47229551451187335
+A,VNM,WLD,06-15_Vegetable,RCA,Annual,Vietnam,World,Vegetable,Revealed comparative advantage,2010,2.98,0.49748743718592964
+A,VNM,WLD,16-24_FoodProd,RCA,Annual,Vietnam,World,Food Products,Revealed comparative advantage,2010,0.75,-0.14285714285714285
+A,VNM,WLD,25-26_Minerals,RCA,Annual,Vietnam,World,Minerals,Revealed comparative advantage,2010,0.56,-0.282051282051282
+A,VNM,WLD,27-27_Fuels,RCA,Annual,Vietnam,World,Fuels,Revealed comparative advantage,2010,0.64,-0.2195121951219512
+A,VNM,WLD,28-38_Chemicals,RCA,Annual,Vietnam,World,Chemicals,Revealed comparative advantage,2010,0.17,-0.7094017094017094
+A,VNM,WLD,39-40_PlastiRub,RCA,Annual,Vietnam,World,Plastic or Rubber,Revealed comparative advantage,2010,0.92,-0.04166666666666665
+A,VNM,WLD,41-43_HidesSkin,RCA,Annual,Vietnam,World,Hides and Skins,Revealed comparative advantage,2010,3.2,0.5238095238095238
+A,VNM,WLD,44-49_Wood,RCA,Annual,Vietnam,World,Wood,Revealed comparative advantage,2010,0.81,-0.1049723756906077
+A,VNM,WLD,50-63_TextCloth,RCA,Annual,Vietnam,World,Textiles and Clothing,Revealed comparative advantage,2010,4.67,0.6472663139329806
+A,VNM,WLD,64-67_Footwear,RCA,Annual,Vietnam,World,Footwear,Revealed comparative advantage,2010,14.47,0.8707175177763413
+A,VNM,WLD,68-71_StoneGlas,RCA,Annual,Vietnam,World,Stone and Glass,Revealed comparative advantage,2010,1.34,0.14529914529914534
+A,VNM,WLD,72-83_Metals,RCA,Annual,Vietnam,World,Metals,Revealed comparative advantage,2010,0.44,-0.38888888888888895
+A,VNM,WLD,84-85_MachElec,RCA,Annual,Vietnam,World,Mach and Elec,Revealed comparative advantage,2010,0.66,-0.2048192771084337
+A,VNM,WLD,86-89_Transport,RCA,Annual,Vietnam,World,Transportation,Revealed comparative advantage,2010,0.17,-0.7094017094017094
+A,VNM,WLD,90-99_Miscellan,RCA,Annual,Vietnam,World,Miscellaneous,Revealed comparative advantage,2010,0.95,-0.025641025641025664
+A,VNM,WLD,01-05_Animal,RCA,Annual,Vietnam,World,Animal,Revealed comparative advantage,2013,1.7,0.25925925925925924
+A,VNM,WLD,06-15_Vegetable,RCA,Annual,Vietnam,World,Vegetable,Revealed comparative advantage,2013,1.97,0.3265993265993266
+A,VNM,WLD,16-24_FoodProd,RCA,Annual,Vietnam,World,Food Products,Revealed comparative advantage,2013,0.63,-0.22699386503067487
+A,VNM,WLD,25-26_Minerals,RCA,Annual,Vietnam,World,Minerals,Revealed comparative advantage,2013,0.8,-0.11111111111111108
+A,VNM,WLD,27-27_Fuels,RCA,Annual,Vietnam,World,Fuels,Revealed comparative advantage,2013,0.34,-0.49253731343283574
+A,VNM,WLD,28-38_Chemicals,RCA,Annual,Vietnam,World,Chemicals,Revealed comparative advantage,2013,0.16,-0.7241379310344828
+A,VNM,WLD,39-40_PlastiRub,RCA,Annual,Vietnam,World,Plastic or Rubber,Revealed comparative advantage,2013,0.77,-0.12994350282485875
+A,VNM,WLD,41-43_HidesSkin,RCA,Annual,Vietnam,World,Hides and Skins,Revealed comparative advantage,2013,3.0,0.5
+A,VNM,WLD,44-49_Wood,RCA,Annual,Vietnam,World,Wood,Revealed comparative advantage,2013,0.94,-0.03092783505154642
+A,VNM,WLD,50-63_TextCloth,RCA,Annual,Vietnam,World,Textiles and Clothing,Revealed comparative advantage,2013,4.24,0.6183206106870229
+A,VNM,WLD,64-67_Footwear,RCA,Annual,Vietnam,World,Footwear,Revealed comparative advantage,2013,11.19,0.8359310910582445
+A,VNM,WLD,68-71_StoneGlas,RCA,Annual,Vietnam,World,Stone and Glass,Revealed comparative advantage,2013,0.31,-0.5267175572519084
+A,VNM,WLD,72-83_Metals,RCA,Annual,Vietnam,World,Metals,Revealed comparative advantage,2013,0.44,-0.38888888888888895
+A,VNM,WLD,84-85_MachElec,RCA,Annual,Vietnam,World,Mach and Elec,Revealed comparative advantage,2013,1.54,0.2125984251968504
+A,VNM,WLD,86-89_Transport,RCA,Annual,Vietnam,World,Transportation,Revealed comparative advantage,2013,0.13,-0.7699115044247788
+A,VNM,WLD,90-99_Miscellan,RCA,Annual,Vietnam,World,Miscellaneous,Revealed comparative advantage,2013,0.75,-0.14285714285714285
+A,VNM,WLD,01-05_Animal,RCA,Annual,Vietnam,World,Animal,Revealed comparative advantage,2018,1.01,0.004975124378109458
+A,VNM,WLD,06-15_Vegetable,RCA,Annual,Vietnam,World,Vegetable,Revealed comparative advantage,2018,1.29,0.12663755458515286
+A,VNM,WLD,16-24_FoodProd,RCA,Annual,Vietnam,World,Food Products,Revealed comparative advantage,2018,0.59,-0.25786163522012584
+A,VNM,WLD,25-26_Minerals,RCA,Annual,Vietnam,World,Minerals,Revealed comparative advantage,2018,0.41,-0.41843971631205684
+A,VNM,WLD,27-27_Fuels,RCA,Annual,Vietnam,World,Fuels,Revealed comparative advantage,2018,0.1,-0.8181818181818181
+A,VNM,WLD,28-38_Chemicals,RCA,Annual,Vietnam,World,Chemicals,Revealed comparative advantage,2018,0.16,-0.7241379310344828
+A,VNM,WLD,39-40_PlastiRub,RCA,Annual,Vietnam,World,Plastic or Rubber,Revealed comparative advantage,2018,0.63,-0.22699386503067487
+A,VNM,WLD,41-43_HidesSkin,RCA,Annual,Vietnam,World,Hides and Skins,Revealed comparative advantage,2018,2.85,0.4805194805194805
+A,VNM,WLD,44-49_Wood,RCA,Annual,Vietnam,World,Wood,Revealed comparative advantage,2018,0.73,-0.15606936416184972
+A,VNM,WLD,50-63_TextCloth,RCA,Annual,Vietnam,World,Textiles and Clothing,Revealed comparative advantage,2018,3.54,0.5594713656387665
+A,VNM,WLD,64-67_Footwear,RCA,Annual,Vietnam,World,Footwear,Revealed comparative advantage,2018,9.59,0.8111425873465533
+A,VNM,WLD,68-71_StoneGlas,RCA,Annual,Vietnam,World,Stone and Glass,Revealed comparative advantage,2018,0.21,-0.6528925619834711
+A,VNM,WLD,72-83_Metals,RCA,Annual,Vietnam,World,Metals,Revealed comparative advantage,2018,0.51,-0.32450331125827814
+A,VNM,WLD,84-85_MachElec,RCA,Annual,Vietnam,World,Mach and Elec,Revealed comparative advantage,2018,1.68,0.2537313432835821
+A,VNM,WLD,86-89_Transport,RCA,Annual,Vietnam,World,Transportation,Revealed comparative advantage,2018,0.13,-0.7699115044247788
+A,VNM,WLD,90-99_Miscellan,RCA,Annual,Vietnam,World,Miscellaneous,Revealed comparative advantage,2018,1.34,0.14529914529914534
+A,VNM,WLD,01-05_Animal,RCA,Annual,Vietnam,World,Animal,Revealed comparative advantage,2022,0.91,-0.04712041884816752
+A,VNM,WLD,06-15_Vegetable,RCA,Annual,Vietnam,World,Vegetable,Revealed comparative advantage,2022,0.87,-0.06951871657754011
+A,VNM,WLD,16-24_FoodProd,RCA,Annual,Vietnam,World,Food Products,Revealed comparative advantage,2022,0.6,-0.25
+A,VNM,WLD,25-26_Minerals,RCA,Annual,Vietnam,World,Minerals,Revealed comparative advantage,2022,0.32,-0.515151515151515
+A,VNM,WLD,27-27_Fuels,RCA,Annual,Vietnam,World,Fuels,Revealed comparative advantage,2022,0.05,-0.9047619047619047
+A,VNM,WLD,28-38_Chemicals,RCA,Annual,Vietnam,World,Chemicals,Revealed comparative advantage,2022,0.17,-0.7094017094017094
+A,VNM,WLD,39-40_PlastiRub,RCA,Annual,Vietnam,World,Plastic or Rubber,Revealed comparative advantage,2022,0.79,-0.11731843575418992
+A,VNM,WLD,41-43_HidesSkin,RCA,Annual,Vietnam,World,Hides and Skins,Revealed comparative advantage,2022,2.63,0.4490358126721763
+A,VNM,WLD,44-49_Wood,RCA,Annual,Vietnam,World,Wood,Revealed comparative advantage,2022,0.99,-0.005025125628140708
+A,VNM,WLD,50-63_TextCloth,RCA,Annual,Vietnam,World,Textiles and Clothing,Revealed comparative advantage,2022,3.4,0.5454545454545454
+A,VNM,WLD,64-67_Footwear,RCA,Annual,Vietnam,World,Footwear,Revealed comparative advantage,2022,9.21,0.8041136141038198
+A,VNM,WLD,68-71_StoneGlas,RCA,Annual,Vietnam,World,Stone and Glass,Revealed comparative advantage,2022,0.2,-0.6666666666666667
+A,VNM,WLD,72-83_Metals,RCA,Annual,Vietnam,World,Metals,Revealed comparative advantage,2022,0.62,-0.2345679012345679
+A,VNM,WLD,84-85_MachElec,RCA,Annual,Vietnam,World,Mach and Elec,Revealed comparative advantage,2022,1.95,0.3220338983050847
+A,VNM,WLD,86-89_Transport,RCA,Annual,Vietnam,World,Transportation,Revealed comparative advantage,2022,0.18,-0.6949152542372882
+A,VNM,WLD,90-99_Miscellan,RCA,Annual,Vietnam,World,Miscellaneous,Revealed comparative advantage,2022,1.19,0.08675799086757989
+A,VNM,WLD,01-05_Animal,RCA,Annual,Vietnam,World,Animal,Revealed comparative advantage,2023,0.64,-0.2195121951219512
+A,VNM,WLD,06-15_Vegetable,RCA,Annual,Vietnam,World,Vegetable,Revealed comparative advantage,2023,1.02,0.00990099009900991
+A,VNM,WLD,16-24_FoodProd,RCA,Annual,Vietnam,World,Food Products,Revealed comparative advantage,2023,0.53,-0.3071895424836601
+A,VNM,WLD,25-26_Minerals,RCA,Annual,Vietnam,World,Minerals,Revealed comparative advantage,2023,0.29,-0.5503875968992248
+A,VNM,WLD,27-27_Fuels,RCA,Annual,Vietnam,World,Fuels,Revealed comparative advantage,2023,0.05,-0.9047619047619047
+A,VNM,WLD,28-38_Chemicals,RCA,Annual,Vietnam,World,Chemicals,Revealed comparative advantage,2023,0.15,-0.7391304347826088
+A,VNM,WLD,39-40_PlastiRub,RCA,Annual,Vietnam,World,Plastic or Rubber,Revealed comparative advantage,2023,0.76,-0.13636363636363635
+A,VNM,WLD,41-43_HidesSkin,RCA,Annual,Vietnam,World,Hides and Skins,Revealed comparative advantage,2023,2.34,0.40119760479041916
+A,VNM,WLD,44-49_Wood,RCA,Annual,Vietnam,World,Wood,Revealed comparative advantage,2023,1.0,0.0
+A,VNM,WLD,50-63_TextCloth,RCA,Annual,Vietnam,World,Textiles and Clothing,Revealed comparative advantage,2023,3.24,0.5283018867924528
+A,VNM,WLD,64-67_Footwear,RCA,Annual,Vietnam,World,Footwear,Revealed comparative advantage,2023,9.01,0.8001998001998002
+A,VNM,WLD,68-71_StoneGlas,RCA,Annual,Vietnam,World,Stone and Glass,Revealed comparative advantage,2023,0.16,-0.7241379310344828
+A,VNM,WLD,72-83_Metals,RCA,Annual,Vietnam,World,Metals,Revealed comparative advantage,2023,0.6,-0.25
+A,VNM,WLD,84-85_MachElec,RCA,Annual,Vietnam,World,Mach and Elec,Revealed comparative advantage,2023,2.0,0.3333333333333333
+A,VNM,WLD,86-89_Transport,RCA,Annual,Vietnam,World,Transportation,Revealed comparative advantage,2023,0.15,-0.7391304347826088
+A,VNM,WLD,90-99_Miscellan,RCA,Annual,Vietnam,World,Miscellaneous,Revealed comparative advantage,2023,1.12,0.05660377358490571
+A,THA,WLD,01-05_Animal,RCA,Annual,Thailand,World,Animal,Revealed comparative advantage,2010,0.9,-0.05263157894736841
+A,THA,WLD,06-15_Vegetable,RCA,Annual,Thailand,World,Vegetable,Revealed comparative advantage,2010,1.4,0.16666666666666663
+A,THA,WLD,16-24_FoodProd,RCA,Annual,Thailand,World,Food Products,Revealed comparative advantage,2010,2.15,0.36507936507936506
+A,THA,WLD,25-26_Minerals,RCA,Annual,Thailand,World,Minerals,Revealed comparative advantage,2010,0.58,-0.2658227848101266
+A,THA,WLD,27-27_Fuels,RCA,Annual,Thailand,World,Fuels,Revealed comparative advantage,2010,0.23,-0.6260162601626017
+A,THA,WLD,28-38_Chemicals,RCA,Annual,Thailand,World,Chemicals,Revealed comparative advantage,2010,0.45,-0.37931034482758624
+A,THA,WLD,39-40_PlastiRub,RCA,Annual,Thailand,World,Plastic or Rubber,Revealed comparative advantage,2010,2.59,0.4428969359331476
+A,THA,WLD,41-43_HidesSkin,RCA,Annual,Thailand,World,Hides and Skins,Revealed comparative advantage,2010,0.74,-0.14942528735632185
+A,THA,WLD,44-49_Wood,RCA,Annual,Thailand,World,Wood,Revealed comparative advantage,2010,0.62,-0.2345679012345679
+A,THA,WLD,50-63_TextCloth,RCA,Annual,Thailand,World,Textiles and Clothing,Revealed comparative advantage,2010,0.93,-0.03626943005181344
+A,THA,WLD,64-67_Footwear,RCA,Annual,Thailand,World,Footwear,Revealed comparative advantage,2010,0.64,-0.2195121951219512
+A,THA,WLD,68-71_StoneGlas,RCA,Annual,Thailand,World,Stone and Glass,Revealed comparative advantage,2010,1.32,0.13793103448275862
+A,THA,WLD,72-83_Metals,RCA,Annual,Thailand,World,Metals,Revealed comparative advantage,2010,0.46,-0.36986301369863017
+A,THA,WLD,84-85_MachElec,RCA,Annual,Thailand,World,Mach and Elec,Revealed comparative advantage,2010,1.52,0.20634920634920637
+A,THA,WLD,86-89_Transport,RCA,Annual,Thailand,World,Transportation,Revealed comparative advantage,2010,1.08,0.03846153846153849
+A,THA,WLD,90-99_Miscellan,RCA,Annual,Thailand,World,Miscellaneous,Revealed comparative advantage,2010,0.54,-0.2987012987012987
+A,THA,WLD,01-05_Animal,RCA,Annual,Thailand,World,Animal,Revealed comparative advantage,2013,0.64,-0.2195121951219512
+A,THA,WLD,06-15_Vegetable,RCA,Annual,Thailand,World,Vegetable,Revealed comparative advantage,2013,1.41,0.17012448132780078
+A,THA,WLD,16-24_FoodProd,RCA,Annual,Thailand,World,Food Products,Revealed comparative advantage,2013,2.24,0.3827160493827161
+A,THA,WLD,25-26_Minerals,RCA,Annual,Thailand,World,Minerals,Revealed comparative advantage,2013,0.3,-0.5384615384615384
+A,THA,WLD,27-27_Fuels,RCA,Annual,Thailand,World,Fuels,Revealed comparative advantage,2013,0.25,-0.6
+A,THA,WLD,28-38_Chemicals,RCA,Annual,Thailand,World,Chemicals,Revealed comparative advantage,2013,0.6,-0.25
+A,THA,WLD,39-40_PlastiRub,RCA,Annual,Thailand,World,Plastic or Rubber,Revealed comparative advantage,2013,2.93,0.4910941475826972
+A,THA,WLD,41-43_HidesSkin,RCA,Annual,Thailand,World,Hides and Skins,Revealed comparative advantage,2013,0.86,-0.07526881720430109
+A,THA,WLD,44-49_Wood,RCA,Annual,Thailand,World,Wood,Revealed comparative advantage,2013,0.75,-0.14285714285714285
+A,THA,WLD,50-63_TextCloth,RCA,Annual,Thailand,World,Textiles and Clothing,Revealed comparative advantage,2013,0.85,-0.08108108108108109
+A,THA,WLD,64-67_Footwear,RCA,Annual,Thailand,World,Footwear,Revealed comparative advantage,2013,0.51,-0.32450331125827814
+A,THA,WLD,68-71_StoneGlas,RCA,Annual,Thailand,World,Stone and Glass,Revealed comparative advantage,2013,0.97,-0.0152284263959391
+A,THA,WLD,72-83_Metals,RCA,Annual,Thailand,World,Metals,Revealed comparative advantage,2013,0.59,-0.25786163522012584
+A,THA,WLD,84-85_MachElec,RCA,Annual,Thailand,World,Mach and Elec,Revealed comparative advantage,2013,1.43,0.17695473251028807
+A,THA,WLD,86-89_Transport,RCA,Annual,Thailand,World,Transportation,Revealed comparative advantage,2013,1.27,0.11894273127753305
+A,THA,WLD,90-99_Miscellan,RCA,Annual,Thailand,World,Miscellaneous,Revealed comparative advantage,2013,0.6,-0.25
+A,THA,WLD,01-05_Animal,RCA,Annual,Thailand,World,Animal,Revealed comparative advantage,2018,0.57,-0.2738853503184714
+A,THA,WLD,06-15_Vegetable,RCA,Annual,Thailand,World,Vegetable,Revealed comparative advantage,2018,1.57,0.22178988326848248
+A,THA,WLD,16-24_FoodProd,RCA,Annual,Thailand,World,Food Products,Revealed comparative advantage,2018,2.19,0.3730407523510972
+A,THA,WLD,25-26_Minerals,RCA,Annual,Thailand,World,Minerals,Revealed comparative advantage,2018,0.24,-0.6129032258064516
+A,THA,WLD,27-27_Fuels,RCA,Annual,Thailand,World,Fuels,Revealed comparative advantage,2018,0.22,-0.639344262295082
+A,THA,WLD,28-38_Chemicals,RCA,Annual,Thailand,World,Chemicals,Revealed comparative advantage,2018,0.51,-0.32450331125827814
+A,THA,WLD,39-40_PlastiRub,RCA,Annual,Thailand,World,Plastic or Rubber,Revealed comparative advantage,2018,2.48,0.42528735632183906
+A,THA,WLD,41-43_HidesSkin,RCA,Annual,Thailand,World,Hides and Skins,Revealed comparative advantage,2018,0.93,-0.03626943005181344
+A,THA,WLD,44-49_Wood,RCA,Annual,Thailand,World,Wood,Revealed comparative advantage,2018,0.79,-0.11731843575418992
+A,THA,WLD,50-63_TextCloth,RCA,Annual,Thailand,World,Textiles and Clothing,Revealed comparative advantage,2018,0.69,-0.18343195266272194
+A,THA,WLD,64-67_Footwear,RCA,Annual,Thailand,World,Footwear,Revealed comparative advantage,2018,0.39,-0.4388489208633093
+A,THA,WLD,68-71_StoneGlas,RCA,Annual,Thailand,World,Stone and Glass,Revealed comparative advantage,2018,1.01,0.004975124378109458
+A,THA,WLD,72-83_Metals,RCA,Annual,Thailand,World,Metals,Revealed comparative advantage,2018,0.57,-0.2738853503184714
+A,THA,WLD,84-85_MachElec,RCA,Annual,Thailand,World,Mach and Elec,Revealed comparative advantage,2018,1.38,0.15966386554621845
+A,THA,WLD,86-89_Transport,RCA,Annual,Thailand,World,Transportation,Revealed comparative advantage,2018,1.22,0.0990990990990991
+A,THA,WLD,90-99_Miscellan,RCA,Annual,Thailand,World,Miscellaneous,Revealed comparative advantage,2018,0.68,-0.19047619047619044
+A,THA,WLD,01-05_Animal,RCA,Annual,Thailand,World,Animal,Revealed comparative advantage,2022,0.58,-0.2658227848101266
+A,THA,WLD,06-15_Vegetable,RCA,Annual,Thailand,World,Vegetable,Revealed comparative advantage,2022,1.51,0.20318725099601595
+A,THA,WLD,16-24_FoodProd,RCA,Annual,Thailand,World,Food Products,Revealed comparative advantage,2022,2.25,0.38461538461538464
+A,THA,WLD,25-26_Minerals,RCA,Annual,Thailand,World,Minerals,Revealed comparative advantage,2022,0.2,-0.6666666666666667
+A,THA,WLD,27-27_Fuels,RCA,Annual,Thailand,World,Fuels,Revealed comparative advantage,2022,0.15,-0.7391304347826088
+A,THA,WLD,28-38_Chemicals,RCA,Annual,Thailand,World,Chemicals,Revealed comparative advantage,2022,0.44,-0.38888888888888895
+A,THA,WLD,39-40_PlastiRub,RCA,Annual,Thailand,World,Plastic or Rubber,Revealed comparative advantage,2022,2.45,0.4202898550724638
+A,THA,WLD,41-43_HidesSkin,RCA,Annual,Thailand,World,Hides and Skins,Revealed comparative advantage,2022,1.09,0.04306220095693784
+A,THA,WLD,44-49_Wood,RCA,Annual,Thailand,World,Wood,Revealed comparative advantage,2022,0.82,-0.09890109890109894
+A,THA,WLD,50-63_TextCloth,RCA,Annual,Thailand,World,Textiles and Clothing,Revealed comparative advantage,2022,0.68,-0.19047619047619044
+A,THA,WLD,64-67_Footwear,RCA,Annual,Thailand,World,Footwear,Revealed comparative advantage,2022,0.34,-0.49253731343283574
+A,THA,WLD,68-71_StoneGlas,RCA,Annual,Thailand,World,Stone and Glass,Revealed comparative advantage,2022,1.01,0.004975124378109458
+A,THA,WLD,72-83_Metals,RCA,Annual,Thailand,World,Metals,Revealed comparative advantage,2022,0.7,-0.17647058823529416
+A,THA,WLD,84-85_MachElec,RCA,Annual,Thailand,World,Mach and Elec,Revealed comparative advantage,2022,1.55,0.21568627450980396
+A,THA,WLD,86-89_Transport,RCA,Annual,Thailand,World,Transportation,Revealed comparative advantage,2022,1.31,0.1341991341991342
+A,THA,WLD,90-99_Miscellan,RCA,Annual,Thailand,World,Miscellaneous,Revealed comparative advantage,2022,0.68,-0.19047619047619044
+A,THA,WLD,01-05_Animal,RCA,Annual,Thailand,World,Animal,Revealed comparative advantage,2023,0.59,-0.25786163522012584
+A,THA,WLD,06-15_Vegetable,RCA,Annual,Thailand,World,Vegetable,Revealed comparative advantage,2023,1.57,0.22178988326848248
+A,THA,WLD,16-24_FoodProd,RCA,Annual,Thailand,World,Food Products,Revealed comparative advantage,2023,2.01,0.33554817275747506
+A,THA,WLD,25-26_Minerals,RCA,Annual,Thailand,World,Minerals,Revealed comparative advantage,2023,0.15,-0.7391304347826088
+A,THA,WLD,27-27_Fuels,RCA,Annual,Thailand,World,Fuels,Revealed comparative advantage,2023,0.18,-0.6949152542372882
+A,THA,WLD,28-38_Chemicals,RCA,Annual,Thailand,World,Chemicals,Revealed comparative advantage,2023,0.4,-0.4285714285714286
+A,THA,WLD,39-40_PlastiRub,RCA,Annual,Thailand,World,Plastic or Rubber,Revealed comparative advantage,2023,2.28,0.39024390243902435
+A,THA,WLD,41-43_HidesSkin,RCA,Annual,Thailand,World,Hides and Skins,Revealed comparative advantage,2023,1.11,0.05213270142180099
+A,THA,WLD,44-49_Wood,RCA,Annual,Thailand,World,Wood,Revealed comparative advantage,2023,0.91,-0.04712041884816752
+A,THA,WLD,50-63_TextCloth,RCA,Annual,Thailand,World,Textiles and Clothing,Revealed comparative advantage,2023,0.63,-0.22699386503067487
+A,THA,WLD,64-67_Footwear,RCA,Annual,Thailand,World,Footwear,Revealed comparative advantage,2023,0.33,-0.5037593984962405
+A,THA,WLD,68-71_StoneGlas,RCA,Annual,Thailand,World,Stone and Glass,Revealed comparative advantage,2023,0.96,-0.02040816326530614
+A,THA,WLD,72-83_Metals,RCA,Annual,Thailand,World,Metals,Revealed comparative advantage,2023,0.7,-0.17647058823529416
+A,THA,WLD,84-85_MachElec,RCA,Annual,Thailand,World,Mach and Elec,Revealed comparative advantage,2023,1.5,0.2
+A,THA,WLD,86-89_Transport,RCA,Annual,Thailand,World,Transportation,Revealed comparative advantage,2023,1.24,0.10714285714285712
+A,THA,WLD,90-99_Miscellan,RCA,Annual,Thailand,World,Miscellaneous,Revealed comparative advantage,2023,0.67,-0.19760479041916165
+A,MYS,WLD,01-05_Animal,RCA,Annual,Malaysia,World,Animal,Revealed comparative advantage,2010,0.27,-0.5748031496062992
+A,MYS,WLD,06-15_Vegetable,RCA,Annual,Malaysia,World,Vegetable,Revealed comparative advantage,2010,2.23,0.38080495356037153
+A,MYS,WLD,16-24_FoodProd,RCA,Annual,Malaysia,World,Food Products,Revealed comparative advantage,2010,0.54,-0.2987012987012987
+A,MYS,WLD,25-26_Minerals,RCA,Annual,Malaysia,World,Minerals,Revealed comparative advantage,2010,0.2,-0.6666666666666667
+A,MYS,WLD,27-27_Fuels,RCA,Annual,Malaysia,World,Fuels,Revealed comparative advantage,2010,1.12,0.05660377358490571
+A,MYS,WLD,28-38_Chemicals,RCA,Annual,Malaysia,World,Chemicals,Revealed comparative advantage,2010,0.34,-0.49253731343283574
+A,MYS,WLD,39-40_PlastiRub,RCA,Annual,Malaysia,World,Plastic or Rubber,Revealed comparative advantage,2010,1.3,0.13043478260869568
+A,MYS,WLD,41-43_HidesSkin,RCA,Annual,Malaysia,World,Hides and Skins,Revealed comparative advantage,2010,0.06,-0.8867924528301886
+A,MYS,WLD,44-49_Wood,RCA,Annual,Malaysia,World,Wood,Revealed comparative advantage,2010,0.97,-0.0152284263959391
+A,MYS,WLD,50-63_TextCloth,RCA,Annual,Malaysia,World,Textiles and Clothing,Revealed comparative advantage,2010,0.28,-0.5625
+A,MYS,WLD,64-67_Footwear,RCA,Annual,Malaysia,World,Footwear,Revealed comparative advantage,2010,0.12,-0.7857142857142857
+A,MYS,WLD,68-71_StoneGlas,RCA,Annual,Malaysia,World,Stone and Glass,Revealed comparative advantage,2010,0.51,-0.32450331125827814
+A,MYS,WLD,72-83_Metals,RCA,Annual,Malaysia,World,Metals,Revealed comparative advantage,2010,0.48,-0.35135135135135137
+A,MYS,WLD,84-85_MachElec,RCA,Annual,Malaysia,World,Mach and Elec,Revealed comparative advantage,2010,1.92,0.3150684931506849
+A,MYS,WLD,86-89_Transport,RCA,Annual,Malaysia,World,Transportation,Revealed comparative advantage,2010,0.1,-0.8181818181818181
+A,MYS,WLD,90-99_Miscellan,RCA,Annual,Malaysia,World,Miscellaneous,Revealed comparative advantage,2010,0.56,-0.282051282051282
+A,MYS,WLD,01-05_Animal,RCA,Annual,Malaysia,World,Animal,Revealed comparative advantage,2013,0.22,-0.639344262295082
+A,MYS,WLD,06-15_Vegetable,RCA,Annual,Malaysia,World,Vegetable,Revealed comparative advantage,2013,1.94,0.31972789115646255
+A,MYS,WLD,16-24_FoodProd,RCA,Annual,Malaysia,World,Food Products,Revealed comparative advantage,2013,0.61,-0.24223602484472054
+A,MYS,WLD,25-26_Minerals,RCA,Annual,Malaysia,World,Minerals,Revealed comparative advantage,2013,0.35,-0.48148148148148145
+A,MYS,WLD,27-27_Fuels,RCA,Annual,Malaysia,World,Fuels,Revealed comparative advantage,2013,1.26,0.11504424778761063
+A,MYS,WLD,28-38_Chemicals,RCA,Annual,Malaysia,World,Chemicals,Revealed comparative advantage,2013,0.4,-0.4285714285714286
+A,MYS,WLD,39-40_PlastiRub,RCA,Annual,Malaysia,World,Plastic or Rubber,Revealed comparative advantage,2013,1.26,0.11504424778761063
+A,MYS,WLD,41-43_HidesSkin,RCA,Annual,Malaysia,World,Hides and Skins,Revealed comparative advantage,2013,0.07,-0.8691588785046728
+A,MYS,WLD,44-49_Wood,RCA,Annual,Malaysia,World,Wood,Revealed comparative advantage,2013,0.95,-0.025641025641025664
+A,MYS,WLD,50-63_TextCloth,RCA,Annual,Malaysia,World,Textiles and Clothing,Revealed comparative advantage,2013,0.28,-0.5625
+A,MYS,WLD,64-67_Footwear,RCA,Annual,Malaysia,World,Footwear,Revealed comparative advantage,2013,0.09,-0.8348623853211009
+A,MYS,WLD,68-71_StoneGlas,RCA,Annual,Malaysia,World,Stone and Glass,Revealed comparative advantage,2013,0.39,-0.4388489208633093
+A,MYS,WLD,72-83_Metals,RCA,Annual,Malaysia,World,Metals,Revealed comparative advantage,2013,0.52,-0.3157894736842105
+A,MYS,WLD,84-85_MachElec,RCA,Annual,Malaysia,World,Mach and Elec,Revealed comparative advantage,2013,1.88,0.3055555555555555
+A,MYS,WLD,86-89_Transport,RCA,Annual,Malaysia,World,Transportation,Revealed comparative advantage,2013,0.11,-0.8018018018018017
+A,MYS,WLD,90-99_Miscellan,RCA,Annual,Malaysia,World,Miscellaneous,Revealed comparative advantage,2013,0.61,-0.24223602484472054
+A,MYS,WLD,01-05_Animal,RCA,Annual,Malaysia,World,Animal,Revealed comparative advantage,2018,0.2,-0.6666666666666667
+A,MYS,WLD,06-15_Vegetable,RCA,Annual,Malaysia,World,Vegetable,Revealed comparative advantage,2018,1.45,0.18367346938775508
+A,MYS,WLD,16-24_FoodProd,RCA,Annual,Malaysia,World,Food Products,Revealed comparative advantage,2018,0.56,-0.282051282051282
+A,MYS,WLD,25-26_Minerals,RCA,Annual,Malaysia,World,Minerals,Revealed comparative advantage,2018,0.28,-0.5625
+A,MYS,WLD,27-27_Fuels,RCA,Annual,Malaysia,World,Fuels,Revealed comparative advantage,2018,1.25,0.1111111111111111
+A,MYS,WLD,28-38_Chemicals,RCA,Annual,Malaysia,World,Chemicals,Revealed comparative advantage,2018,0.38,-0.44927536231884063
+A,MYS,WLD,39-40_PlastiRub,RCA,Annual,Malaysia,World,Plastic or Rubber,Revealed comparative advantage,2018,1.12,0.05660377358490571
+A,MYS,WLD,41-43_HidesSkin,RCA,Annual,Malaysia,World,Hides and Skins,Revealed comparative advantage,2018,0.07,-0.8691588785046728
+A,MYS,WLD,44-49_Wood,RCA,Annual,Malaysia,World,Wood,Revealed comparative advantage,2018,0.67,-0.19760479041916165
+A,MYS,WLD,50-63_TextCloth,RCA,Annual,Malaysia,World,Textiles and Clothing,Revealed comparative advantage,2018,0.24,-0.6129032258064516
+A,MYS,WLD,64-67_Footwear,RCA,Annual,Malaysia,World,Footwear,Revealed comparative advantage,2018,0.07,-0.8691588785046728
+A,MYS,WLD,68-71_StoneGlas,RCA,Annual,Malaysia,World,Stone and Glass,Revealed comparative advantage,2018,0.35,-0.48148148148148145
+A,MYS,WLD,72-83_Metals,RCA,Annual,Malaysia,World,Metals,Revealed comparative advantage,2018,0.55,-0.29032258064516125
+A,MYS,WLD,84-85_MachElec,RCA,Annual,Malaysia,World,Mach and Elec,Revealed comparative advantage,2018,1.95,0.3220338983050847
+A,MYS,WLD,86-89_Transport,RCA,Annual,Malaysia,World,Transportation,Revealed comparative advantage,2018,0.13,-0.7699115044247788
+A,MYS,WLD,90-99_Miscellan,RCA,Annual,Malaysia,World,Miscellaneous,Revealed comparative advantage,2018,0.74,-0.14942528735632185
+A,MYS,WLD,01-05_Animal,RCA,Annual,Malaysia,World,Animal,Revealed comparative advantage,2022,0.19,-0.680672268907563
+A,MYS,WLD,06-15_Vegetable,RCA,Annual,Malaysia,World,Vegetable,Revealed comparative advantage,2022,1.65,0.2452830188679245
+A,MYS,WLD,16-24_FoodProd,RCA,Annual,Malaysia,World,Food Products,Revealed comparative advantage,2022,0.54,-0.2987012987012987
+A,MYS,WLD,25-26_Minerals,RCA,Annual,Malaysia,World,Minerals,Revealed comparative advantage,2022,0.24,-0.6129032258064516
+A,MYS,WLD,27-27_Fuels,RCA,Annual,Malaysia,World,Fuels,Revealed comparative advantage,2022,1.34,0.14529914529914534
+A,MYS,WLD,28-38_Chemicals,RCA,Annual,Malaysia,World,Chemicals,Revealed comparative advantage,2022,0.38,-0.44927536231884063
+A,MYS,WLD,39-40_PlastiRub,RCA,Annual,Malaysia,World,Plastic or Rubber,Revealed comparative advantage,2022,0.93,-0.03626943005181344
+A,MYS,WLD,41-43_HidesSkin,RCA,Annual,Malaysia,World,Hides and Skins,Revealed comparative advantage,2022,0.06,-0.8867924528301886
+A,MYS,WLD,44-49_Wood,RCA,Annual,Malaysia,World,Wood,Revealed comparative advantage,2022,0.58,-0.2658227848101266
+A,MYS,WLD,50-63_TextCloth,RCA,Annual,Malaysia,World,Textiles and Clothing,Revealed comparative advantage,2022,0.18,-0.6949152542372882
+A,MYS,WLD,64-67_Footwear,RCA,Annual,Malaysia,World,Footwear,Revealed comparative advantage,2022,0.05,-0.9047619047619047
+A,MYS,WLD,68-71_StoneGlas,RCA,Annual,Malaysia,World,Stone and Glass,Revealed comparative advantage,2022,0.27,-0.5748031496062992
+A,MYS,WLD,72-83_Metals,RCA,Annual,Malaysia,World,Metals,Revealed comparative advantage,2022,0.67,-0.19760479041916165
+A,MYS,WLD,84-85_MachElec,RCA,Annual,Malaysia,World,Mach and Elec,Revealed comparative advantage,2022,1.8,0.28571428571428575
+A,MYS,WLD,86-89_Transport,RCA,Annual,Malaysia,World,Transportation,Revealed comparative advantage,2022,0.12,-0.7857142857142857
+A,MYS,WLD,90-99_Miscellan,RCA,Annual,Malaysia,World,Miscellaneous,Revealed comparative advantage,2022,0.88,-0.06382978723404255
+A,MYS,WLD,01-05_Animal,RCA,Annual,Malaysia,World,Animal,Revealed comparative advantage,2023,0.2,-0.6666666666666667
+A,MYS,WLD,06-15_Vegetable,RCA,Annual,Malaysia,World,Vegetable,Revealed comparative advantage,2023,1.45,0.18367346938775508
+A,MYS,WLD,16-24_FoodProd,RCA,Annual,Malaysia,World,Food Products,Revealed comparative advantage,2023,0.53,-0.3071895424836601
+A,MYS,WLD,25-26_Minerals,RCA,Annual,Malaysia,World,Minerals,Revealed comparative advantage,2023,0.22,-0.639344262295082
+A,MYS,WLD,27-27_Fuels,RCA,Annual,Malaysia,World,Fuels,Revealed comparative advantage,2023,1.79,0.2831541218637993
+A,MYS,WLD,28-38_Chemicals,RCA,Annual,Malaysia,World,Chemicals,Revealed comparative advantage,2023,0.36,-0.4705882352941177
+A,MYS,WLD,39-40_PlastiRub,RCA,Annual,Malaysia,World,Plastic or Rubber,Revealed comparative advantage,2023,0.86,-0.07526881720430109
+A,MYS,WLD,41-43_HidesSkin,RCA,Annual,Malaysia,World,Hides and Skins,Revealed comparative advantage,2023,0.05,-0.9047619047619047
+A,MYS,WLD,44-49_Wood,RCA,Annual,Malaysia,World,Wood,Revealed comparative advantage,2023,0.63,-0.22699386503067487
+A,MYS,WLD,50-63_TextCloth,RCA,Annual,Malaysia,World,Textiles and Clothing,Revealed comparative advantage,2023,0.19,-0.680672268907563
+A,MYS,WLD,64-67_Footwear,RCA,Annual,Malaysia,World,Footwear,Revealed comparative advantage,2023,0.05,-0.9047619047619047
+A,MYS,WLD,68-71_StoneGlas,RCA,Annual,Malaysia,World,Stone and Glass,Revealed comparative advantage,2023,0.3,-0.5384615384615384
+A,MYS,WLD,72-83_Metals,RCA,Annual,Malaysia,World,Metals,Revealed comparative advantage,2023,0.71,-0.16959064327485382
+A,MYS,WLD,84-85_MachElec,RCA,Annual,Malaysia,World,Mach and Elec,Revealed comparative advantage,2023,1.67,0.250936329588015
+A,MYS,WLD,86-89_Transport,RCA,Annual,Malaysia,World,Transportation,Revealed comparative advantage,2023,0.09,-0.8348623853211009
+A,MYS,WLD,90-99_Miscellan,RCA,Annual,Malaysia,World,Miscellaneous,Revealed comparative advantage,2023,0.86,-0.07526881720430109
+A,IDN,WLD,01-05_Animal,RCA,Annual,Indonesia,World,Animal,Revealed comparative advantage,2010,0.99,-0.005025125628140708
+A,IDN,WLD,06-15_Vegetable,RCA,Annual,Indonesia,World,Vegetable,Revealed comparative advantage,2010,3.47,0.5525727069351231
+A,IDN,WLD,16-24_FoodProd,RCA,Annual,Indonesia,World,Food Products,Revealed comparative advantage,2010,0.95,-0.025641025641025664
+A,IDN,WLD,25-26_Minerals,RCA,Annual,Indonesia,World,Minerals,Revealed comparative advantage,2010,3.16,0.5192307692307693
+A,IDN,WLD,27-27_Fuels,RCA,Annual,Indonesia,World,Fuels,Revealed comparative advantage,2010,1.78,0.2805755395683453
+A,IDN,WLD,28-38_Chemicals,RCA,Annual,Indonesia,World,Chemicals,Revealed comparative advantage,2010,0.4,-0.4285714285714286
+A,IDN,WLD,39-40_PlastiRub,RCA,Annual,Indonesia,World,Plastic or Rubber,Revealed comparative advantage,2010,1.55,0.21568627450980396
+A,IDN,WLD,41-43_HidesSkin,RCA,Annual,Indonesia,World,Hides and Skins,Revealed comparative advantage,2010,0.5,-0.3333333333333333
+A,IDN,WLD,44-49_Wood,RCA,Annual,Indonesia,World,Wood,Revealed comparative advantage,2010,2.02,0.33774834437086093
+A,IDN,WLD,50-63_TextCloth,RCA,Annual,Indonesia,World,Textiles and Clothing,Revealed comparative advantage,2010,1.77,0.2779783393501805
+A,IDN,WLD,64-67_Footwear,RCA,Annual,Indonesia,World,Footwear,Revealed comparative advantage,2010,2.66,0.453551912568306
+A,IDN,WLD,68-71_StoneGlas,RCA,Annual,Indonesia,World,Stone and Glass,Revealed comparative advantage,2010,0.71,-0.16959064327485382
+A,IDN,WLD,72-83_Metals,RCA,Annual,Indonesia,World,Metals,Revealed comparative advantage,2010,0.76,-0.13636363636363635
+A,IDN,WLD,84-85_MachElec,RCA,Annual,Indonesia,World,Mach and Elec,Revealed comparative advantage,2010,0.45,-0.37931034482758624
+A,IDN,WLD,86-89_Transport,RCA,Annual,Indonesia,World,Transportation,Revealed comparative advantage,2010,0.22,-0.639344262295082
+A,IDN,WLD,90-99_Miscellan,RCA,Annual,Indonesia,World,Miscellaneous,Revealed comparative advantage,2010,0.65,-0.21212121212121213
+A,IDN,WLD,01-05_Animal,RCA,Annual,Indonesia,World,Animal,Revealed comparative advantage,2013,0.92,-0.04166666666666665
+A,IDN,WLD,06-15_Vegetable,RCA,Annual,Indonesia,World,Vegetable,Revealed comparative advantage,2013,3.83,0.5859213250517599
+A,IDN,WLD,16-24_FoodProd,RCA,Annual,Indonesia,World,Food Products,Revealed comparative advantage,2013,0.95,-0.025641025641025664
+A,IDN,WLD,25-26_Minerals,RCA,Annual,Indonesia,World,Minerals,Revealed comparative advantage,2013,2.85,0.4805194805194805
+A,IDN,WLD,27-27_Fuels,RCA,Annual,Indonesia,World,Fuels,Revealed comparative advantage,2013,1.77,0.2779783393501805
+A,IDN,WLD,28-38_Chemicals,RCA,Annual,Indonesia,World,Chemicals,Revealed comparative advantage,2013,0.44,-0.38888888888888895
+A,IDN,WLD,39-40_PlastiRub,RCA,Annual,Indonesia,World,Plastic or Rubber,Revealed comparative advantage,2013,1.41,0.17012448132780078
+A,IDN,WLD,41-43_HidesSkin,RCA,Annual,Indonesia,World,Hides and Skins,Revealed comparative advantage,2013,0.54,-0.2987012987012987
+A,IDN,WLD,44-49_Wood,RCA,Annual,Indonesia,World,Wood,Revealed comparative advantage,2013,2.23,0.38080495356037153
+A,IDN,WLD,50-63_TextCloth,RCA,Annual,Indonesia,World,Textiles and Clothing,Revealed comparative advantage,2013,1.93,0.3174061433447099
+A,IDN,WLD,64-67_Footwear,RCA,Annual,Indonesia,World,Footwear,Revealed comparative advantage,2013,3.59,0.5642701525054467
+A,IDN,WLD,68-71_StoneGlas,RCA,Annual,Indonesia,World,Stone and Glass,Revealed comparative advantage,2013,0.39,-0.4388489208633093
+A,IDN,WLD,72-83_Metals,RCA,Annual,Indonesia,World,Metals,Revealed comparative advantage,2013,0.66,-0.2048192771084337
+A,IDN,WLD,84-85_MachElec,RCA,Annual,Indonesia,World,Mach and Elec,Revealed comparative advantage,2013,0.4,-0.4285714285714286
+A,IDN,WLD,86-89_Transport,RCA,Annual,Indonesia,World,Transportation,Revealed comparative advantage,2013,0.31,-0.5267175572519084
+A,IDN,WLD,90-99_Miscellan,RCA,Annual,Indonesia,World,Miscellaneous,Revealed comparative advantage,2013,0.42,-0.4084507042253522
+A,IDN,WLD,01-05_Animal,RCA,Annual,Indonesia,World,Animal,Revealed comparative advantage,2018,0.95,-0.025641025641025664
+A,IDN,WLD,06-15_Vegetable,RCA,Annual,Indonesia,World,Vegetable,Revealed comparative advantage,2018,3.99,0.5991983967935872
+A,IDN,WLD,16-24_FoodProd,RCA,Annual,Indonesia,World,Food Products,Revealed comparative advantage,2018,1.36,0.15254237288135594
+A,IDN,WLD,25-26_Minerals,RCA,Annual,Indonesia,World,Minerals,Revealed comparative advantage,2018,1.93,0.3174061433447099
+A,IDN,WLD,27-27_Fuels,RCA,Annual,Indonesia,World,Fuels,Revealed comparative advantage,2018,1.77,0.2779783393501805
+A,IDN,WLD,28-38_Chemicals,RCA,Annual,Indonesia,World,Chemicals,Revealed comparative advantage,2018,0.49,-0.3422818791946309
+A,IDN,WLD,39-40_PlastiRub,RCA,Annual,Indonesia,World,Plastic or Rubber,Revealed comparative advantage,2018,1.09,0.04306220095693784
+A,IDN,WLD,41-43_HidesSkin,RCA,Annual,Indonesia,World,Hides and Skins,Revealed comparative advantage,2018,0.8,-0.11111111111111108
+A,IDN,WLD,44-49_Wood,RCA,Annual,Indonesia,World,Wood,Revealed comparative advantage,2018,2.76,0.4680851063829787
+A,IDN,WLD,50-63_TextCloth,RCA,Annual,Indonesia,World,Textiles and Clothing,Revealed comparative advantage,2018,1.9,0.31034482758620685
+A,IDN,WLD,64-67_Footwear,RCA,Annual,Indonesia,World,Footwear,Revealed comparative advantage,2018,4.38,0.6282527881040892
+A,IDN,WLD,68-71_StoneGlas,RCA,Annual,Indonesia,World,Stone and Glass,Revealed comparative advantage,2018,0.78,-0.12359550561797751
+A,IDN,WLD,72-83_Metals,RCA,Annual,Indonesia,World,Metals,Revealed comparative advantage,2018,0.94,-0.03092783505154642
+A,IDN,WLD,84-85_MachElec,RCA,Annual,Indonesia,World,Mach and Elec,Revealed comparative advantage,2018,0.38,-0.44927536231884063
+A,IDN,WLD,86-89_Transport,RCA,Annual,Indonesia,World,Transportation,Revealed comparative advantage,2018,0.42,-0.4084507042253522
+A,IDN,WLD,90-99_Miscellan,RCA,Annual,Indonesia,World,Miscellaneous,Revealed comparative advantage,2018,0.42,-0.4084507042253522
+A,IDN,WLD,01-05_Animal,RCA,Annual,Indonesia,World,Animal,Revealed comparative advantage,2022,0.79,-0.11731843575418992
+A,IDN,WLD,06-15_Vegetable,RCA,Annual,Indonesia,World,Vegetable,Revealed comparative advantage,2022,3.91,0.5926680244399185
+A,IDN,WLD,16-24_FoodProd,RCA,Annual,Indonesia,World,Food Products,Revealed comparative advantage,2022,1.24,0.10714285714285712
+A,IDN,WLD,25-26_Minerals,RCA,Annual,Indonesia,World,Minerals,Revealed comparative advantage,2022,1.8,0.28571428571428575
+A,IDN,WLD,27-27_Fuels,RCA,Annual,Indonesia,World,Fuels,Revealed comparative advantage,2022,1.49,0.1967871485943775
+A,IDN,WLD,28-38_Chemicals,RCA,Annual,Indonesia,World,Chemicals,Revealed comparative advantage,2022,0.43,-0.39860139860139865
+A,IDN,WLD,39-40_PlastiRub,RCA,Annual,Indonesia,World,Plastic or Rubber,Revealed comparative advantage,2022,0.75,-0.14285714285714285
+A,IDN,WLD,41-43_HidesSkin,RCA,Annual,Indonesia,World,Hides and Skins,Revealed comparative advantage,2022,1.33,0.14163090128755368
+A,IDN,WLD,44-49_Wood,RCA,Annual,Indonesia,World,Wood,Revealed comparative advantage,2022,2.22,0.3788819875776398
+A,IDN,WLD,50-63_TextCloth,RCA,Annual,Indonesia,World,Textiles and Clothing,Revealed comparative advantage,2022,1.41,0.17012448132780078
+A,IDN,WLD,64-67_Footwear,RCA,Annual,Indonesia,World,Footwear,Revealed comparative advantage,2022,4.16,0.6124031007751938
+A,IDN,WLD,68-71_StoneGlas,RCA,Annual,Indonesia,World,Stone and Glass,Revealed comparative advantage,2022,0.49,-0.3422818791946309
+A,IDN,WLD,72-83_Metals,RCA,Annual,Indonesia,World,Metals,Revealed comparative advantage,2022,1.9,0.31034482758620685
+A,IDN,WLD,84-85_MachElec,RCA,Annual,Indonesia,World,Mach and Elec,Revealed comparative advantage,2022,0.35,-0.48148148148148145
+A,IDN,WLD,86-89_Transport,RCA,Annual,Indonesia,World,Transportation,Revealed comparative advantage,2022,0.5,-0.3333333333333333
+A,IDN,WLD,90-99_Miscellan,RCA,Annual,Indonesia,World,Miscellaneous,Revealed comparative advantage,2022,0.43,-0.39860139860139865
+A,IDN,WLD,01-05_Animal,RCA,Annual,Indonesia,World,Animal,Revealed comparative advantage,2023,0.79,-0.11731843575418992
+A,IDN,WLD,06-15_Vegetable,RCA,Annual,Indonesia,World,Vegetable,Revealed comparative advantage,2023,3.69,0.5735607675906184
+A,IDN,WLD,16-24_FoodProd,RCA,Annual,Indonesia,World,Food Products,Revealed comparative advantage,2023,1.2,0.09090909090909088
+A,IDN,WLD,25-26_Minerals,RCA,Annual,Indonesia,World,Minerals,Revealed comparative advantage,2023,1.75,0.2727272727272727
+A,IDN,WLD,27-27_Fuels,RCA,Annual,Indonesia,World,Fuels,Revealed comparative advantage,2023,1.62,0.23664122137404583
+A,IDN,WLD,28-38_Chemicals,RCA,Annual,Indonesia,World,Chemicals,Revealed comparative advantage,2023,0.41,-0.41843971631205684
+A,IDN,WLD,39-40_PlastiRub,RCA,Annual,Indonesia,World,Plastic or Rubber,Revealed comparative advantage,2023,0.74,-0.14942528735632185
+A,IDN,WLD,41-43_HidesSkin,RCA,Annual,Indonesia,World,Hides and Skins,Revealed comparative advantage,2023,1.35,0.14893617021276598
+A,IDN,WLD,44-49_Wood,RCA,Annual,Indonesia,World,Wood,Revealed comparative advantage,2023,2.5,0.42857142857142855
+A,IDN,WLD,50-63_TextCloth,RCA,Annual,Indonesia,World,Textiles and Clothing,Revealed comparative advantage,2023,1.39,0.1631799163179916
+A,IDN,WLD,64-67_Footwear,RCA,Annual,Indonesia,World,Footwear,Revealed comparative advantage,2023,4.4,0.6296296296296297
+A,IDN,WLD,68-71_StoneGlas,RCA,Annual,Indonesia,World,Stone and Glass,Revealed comparative advantage,2023,0.61,-0.24223602484472054
+A,IDN,WLD,72-83_Metals,RCA,Annual,Indonesia,World,Metals,Revealed comparative advantage,2023,2.14,0.36305732484076436
+A,IDN,WLD,84-85_MachElec,RCA,Annual,Indonesia,World,Mach and Elec,Revealed comparative advantage,2023,0.37,-0.45985401459854014
+A,IDN,WLD,86-89_Transport,RCA,Annual,Indonesia,World,Transportation,Revealed comparative advantage,2023,0.49,-0.3422818791946309
+A,IDN,WLD,90-99_Miscellan,RCA,Annual,Indonesia,World,Miscellaneous,Revealed comparative advantage,2023,0.39,-0.4388489208633093
+A,CHN,WLD,01-05_Animal,RCA,Annual,China,World,Animal,Revealed comparative advantage,2010,0.32,-0.515151515151515
+A,CHN,WLD,06-15_Vegetable,RCA,Annual,China,World,Vegetable,Revealed comparative advantage,2010,0.25,-0.6
+A,CHN,WLD,16-24_FoodProd,RCA,Annual,China,World,Food Products,Revealed comparative advantage,2010,0.31,-0.5267175572519084
+A,CHN,WLD,25-26_Minerals,RCA,Annual,China,World,Minerals,Revealed comparative advantage,2010,0.15,-0.7391304347826088
+A,CHN,WLD,27-27_Fuels,RCA,Annual,China,World,Fuels,Revealed comparative advantage,2010,0.07,-0.8691588785046728
+A,CHN,WLD,28-38_Chemicals,RCA,Annual,China,World,Chemicals,Revealed comparative advantage,2010,0.46,-0.36986301369863017
+A,CHN,WLD,39-40_PlastiRub,RCA,Annual,China,World,Plastic or Rubber,Revealed comparative advantage,2010,0.73,-0.15606936416184972
+A,CHN,WLD,41-43_HidesSkin,RCA,Annual,China,World,Hides and Skins,Revealed comparative advantage,2010,2.93,0.4910941475826972
+A,CHN,WLD,44-49_Wood,RCA,Annual,China,World,Wood,Revealed comparative advantage,2010,0.64,-0.2195121951219512
+A,CHN,WLD,50-63_TextCloth,RCA,Annual,China,World,Textiles and Clothing,Revealed comparative advantage,2010,2.71,0.4609164420485175
+A,CHN,WLD,64-67_Footwear,RCA,Annual,China,World,Footwear,Revealed comparative advantage,2010,4.04,0.6031746031746031
+A,CHN,WLD,68-71_StoneGlas,RCA,Annual,China,World,Stone and Glass,Revealed comparative advantage,2010,0.65,-0.21212121212121213
+A,CHN,WLD,72-83_Metals,RCA,Annual,China,World,Metals,Revealed comparative advantage,2010,0.86,-0.07526881720430109
+A,CHN,WLD,84-85_MachElec,RCA,Annual,China,World,Mach and Elec,Revealed comparative advantage,2010,1.9,0.31034482758620685
+A,CHN,WLD,86-89_Transport,RCA,Annual,China,World,Transportation,Revealed comparative advantage,2010,0.32,-0.515151515151515
+A,CHN,WLD,90-99_Miscellan,RCA,Annual,China,World,Miscellaneous,Revealed comparative advantage,2010,1.35,0.14893617021276598
+A,CHN,WLD,01-05_Animal,RCA,Annual,China,World,Animal,Revealed comparative advantage,2013,0.31,-0.5267175572519084
+A,CHN,WLD,06-15_Vegetable,RCA,Annual,China,World,Vegetable,Revealed comparative advantage,2013,0.24,-0.6129032258064516
+A,CHN,WLD,16-24_FoodProd,RCA,Annual,China,World,Food Products,Revealed comparative advantage,2013,0.32,-0.515151515151515
+A,CHN,WLD,25-26_Minerals,RCA,Annual,China,World,Minerals,Revealed comparative advantage,2013,0.12,-0.7857142857142857
+A,CHN,WLD,27-27_Fuels,RCA,Annual,China,World,Fuels,Revealed comparative advantage,2013,0.05,-0.9047619047619047
+A,CHN,WLD,28-38_Chemicals,RCA,Annual,China,World,Chemicals,Revealed comparative advantage,2013,0.5,-0.3333333333333333
+A,CHN,WLD,39-40_PlastiRub,RCA,Annual,China,World,Plastic or Rubber,Revealed comparative advantage,2013,0.84,-0.08695652173913046
+A,CHN,WLD,41-43_HidesSkin,RCA,Annual,China,World,Hides and Skins,Revealed comparative advantage,2013,2.54,0.4350282485875706
+A,CHN,WLD,44-49_Wood,RCA,Annual,China,World,Wood,Revealed comparative advantage,2013,0.7,-0.17647058823529416
+A,CHN,WLD,50-63_TextCloth,RCA,Annual,China,World,Textiles and Clothing,Revealed comparative advantage,2013,2.58,0.44134078212290506
+A,CHN,WLD,64-67_Footwear,RCA,Annual,China,World,Footwear,Revealed comparative advantage,2013,3.69,0.5735607675906184
+A,CHN,WLD,68-71_StoneGlas,RCA,Annual,China,World,Stone and Glass,Revealed comparative advantage,2013,0.63,-0.22699386503067487
+A,CHN,WLD,72-83_Metals,RCA,Annual,China,World,Metals,Revealed comparative advantage,2013,0.99,-0.005025125628140708
+A,CHN,WLD,84-85_MachElec,RCA,Annual,China,World,Mach and Elec,Revealed comparative advantage,2013,2.09,0.35275080906148865
+A,CHN,WLD,86-89_Transport,RCA,Annual,China,World,Transportation,Revealed comparative advantage,2013,0.32,-0.515151515151515
+A,CHN,WLD,90-99_Miscellan,RCA,Annual,China,World,Miscellaneous,Revealed comparative advantage,2013,1.3,0.13043478260869568
+A,CHN,WLD,01-05_Animal,RCA,Annual,China,World,Animal,Revealed comparative advantage,2018,0.27,-0.5748031496062992
+A,CHN,WLD,06-15_Vegetable,RCA,Annual,China,World,Vegetable,Revealed comparative advantage,2018,0.23,-0.6260162601626017
+A,CHN,WLD,16-24_FoodProd,RCA,Annual,China,World,Food Products,Revealed comparative advantage,2018,0.3,-0.5384615384615384
+A,CHN,WLD,25-26_Minerals,RCA,Annual,China,World,Minerals,Revealed comparative advantage,2018,0.12,-0.7857142857142857
+A,CHN,WLD,27-27_Fuels,RCA,Annual,China,World,Fuels,Revealed comparative advantage,2018,0.08,-0.8518518518518519
+A,CHN,WLD,28-38_Chemicals,RCA,Annual,China,World,Chemicals,Revealed comparative advantage,2018,0.54,-0.2987012987012987
+A,CHN,WLD,39-40_PlastiRub,RCA,Annual,China,World,Plastic or Rubber,Revealed comparative advantage,2018,0.86,-0.07526881720430109
+A,CHN,WLD,41-43_HidesSkin,RCA,Annual,China,World,Hides and Skins,Revealed comparative advantage,2018,2.03,0.3399339933993399
+A,CHN,WLD,44-49_Wood,RCA,Annual,China,World,Wood,Revealed comparative advantage,2018,0.64,-0.2195121951219512
+A,CHN,WLD,50-63_TextCloth,RCA,Annual,China,World,Textiles and Clothing,Revealed comparative advantage,2018,2.12,0.358974358974359
+A,CHN,WLD,64-67_Footwear,RCA,Annual,China,World,Footwear,Revealed comparative advantage,2018,2.61,0.445983379501385
+A,CHN,WLD,68-71_StoneGlas,RCA,Annual,China,World,Stone and Glass,Revealed comparative advantage,2018,0.52,-0.3157894736842105
+A,CHN,WLD,72-83_Metals,RCA,Annual,China,World,Metals,Revealed comparative advantage,2018,0.98,-0.01010101010101011
+A,CHN,WLD,84-85_MachElec,RCA,Annual,China,World,Mach and Elec,Revealed comparative advantage,2018,1.93,0.3174061433447099
+A,CHN,WLD,86-89_Transport,RCA,Annual,China,World,Transportation,Revealed comparative advantage,2018,0.32,-0.515151515151515
+A,CHN,WLD,90-99_Miscellan,RCA,Annual,China,World,Miscellaneous,Revealed comparative advantage,2018,1.38,0.15966386554621845
+A,CHN,WLD,01-05_Animal,RCA,Annual,China,World,Animal,Revealed comparative advantage,2022,0.22,-0.639344262295082
+A,CHN,WLD,06-15_Vegetable,RCA,Annual,China,World,Vegetable,Revealed comparative advantage,2022,0.2,-0.6666666666666667
+A,CHN,WLD,16-24_FoodProd,RCA,Annual,China,World,Food Products,Revealed comparative advantage,2022,0.28,-0.5625
+A,CHN,WLD,25-26_Minerals,RCA,Annual,China,World,Minerals,Revealed comparative advantage,2022,0.1,-0.8181818181818181
+A,CHN,WLD,27-27_Fuels,RCA,Annual,China,World,Fuels,Revealed comparative advantage,2022,0.07,-0.8691588785046728
+A,CHN,WLD,28-38_Chemicals,RCA,Annual,China,World,Chemicals,Revealed comparative advantage,2022,0.8,-0.11111111111111108
+A,CHN,WLD,39-40_PlastiRub,RCA,Annual,China,World,Plastic or Rubber,Revealed comparative advantage,2022,1.08,0.03846153846153849
+A,CHN,WLD,41-43_HidesSkin,RCA,Annual,China,World,Hides and Skins,Revealed comparative advantage,2022,1.76,0.2753623188405797
+A,CHN,WLD,44-49_Wood,RCA,Annual,China,World,Wood,Revealed comparative advantage,2022,0.71,-0.16959064327485382
+A,CHN,WLD,50-63_TextCloth,RCA,Annual,China,World,Textiles and Clothing,Revealed comparative advantage,2022,1.99,0.33110367892976583
+A,CHN,WLD,64-67_Footwear,RCA,Annual,China,World,Footwear,Revealed comparative advantage,2022,2.42,0.4152046783625731
+A,CHN,WLD,68-71_StoneGlas,RCA,Annual,China,World,Stone and Glass,Revealed comparative advantage,2022,0.48,-0.35135135135135137
+A,CHN,WLD,72-83_Metals,RCA,Annual,China,World,Metals,Revealed comparative advantage,2022,1.05,0.02439024390243905
+A,CHN,WLD,84-85_MachElec,RCA,Annual,China,World,Mach and Elec,Revealed comparative advantage,2022,1.95,0.3220338983050847
+A,CHN,WLD,86-89_Transport,RCA,Annual,China,World,Transportation,Revealed comparative advantage,2022,0.53,-0.3071895424836601
+A,CHN,WLD,90-99_Miscellan,RCA,Annual,China,World,Miscellaneous,Revealed comparative advantage,2022,1.37,0.15611814345991565
+A,CHN,WLD,01-05_Animal,RCA,Annual,China,World,Animal,Revealed comparative advantage,2023,0.21,-0.6528925619834711
+A,CHN,WLD,06-15_Vegetable,RCA,Annual,China,World,Vegetable,Revealed comparative advantage,2023,0.21,-0.6528925619834711
+A,CHN,WLD,16-24_FoodProd,RCA,Annual,China,World,Food Products,Revealed comparative advantage,2023,0.28,-0.5625
+A,CHN,WLD,25-26_Minerals,RCA,Annual,China,World,Minerals,Revealed comparative advantage,2023,0.09,-0.8348623853211009
+A,CHN,WLD,27-27_Fuels,RCA,Annual,China,World,Fuels,Revealed comparative advantage,2023,0.1,-0.8181818181818181
+A,CHN,WLD,28-38_Chemicals,RCA,Annual,China,World,Chemicals,Revealed comparative advantage,2023,0.7,-0.17647058823529416
+A,CHN,WLD,39-40_PlastiRub,RCA,Annual,China,World,Plastic or Rubber,Revealed comparative advantage,2023,1.05,0.02439024390243905
+A,CHN,WLD,41-43_HidesSkin,RCA,Annual,China,World,Hides and Skins,Revealed comparative advantage,2023,1.78,0.2805755395683453
+A,CHN,WLD,44-49_Wood,RCA,Annual,China,World,Wood,Revealed comparative advantage,2023,0.73,-0.15606936416184972
+A,CHN,WLD,50-63_TextCloth,RCA,Annual,China,World,Textiles and Clothing,Revealed comparative advantage,2023,1.98,0.32885906040268453
+A,CHN,WLD,64-67_Footwear,RCA,Annual,China,World,Footwear,Revealed comparative advantage,2023,2.25,0.38461538461538464
+A,CHN,WLD,68-71_StoneGlas,RCA,Annual,China,World,Stone and Glass,Revealed comparative advantage,2023,0.46,-0.36986301369863017
+A,CHN,WLD,72-83_Metals,RCA,Annual,China,World,Metals,Revealed comparative advantage,2023,1.09,0.04306220095693784
+A,CHN,WLD,84-85_MachElec,RCA,Annual,China,World,Mach and Elec,Revealed comparative advantage,2023,1.93,0.3174061433447099
+A,CHN,WLD,86-89_Transport,RCA,Annual,China,World,Transportation,Revealed comparative advantage,2023,0.53,-0.3071895424836601
+A,CHN,WLD,90-99_Miscellan,RCA,Annual,China,World,Miscellaneous,Revealed comparative advantage,2023,1.28,0.12280701754385964
+A,PHL,WLD,01-05_Animal,RCA,Annual,Philippines,World,Animal,Revealed comparative advantage,2010,0.43,-0.39860139860139865
+A,PHL,WLD,06-15_Vegetable,RCA,Annual,Philippines,World,Vegetable,Revealed comparative advantage,2010,1.7,0.25925925925925924
+A,PHL,WLD,16-24_FoodProd,RCA,Annual,Philippines,World,Food Products,Revealed comparative advantage,2010,0.84,-0.08695652173913046
+A,PHL,WLD,25-26_Minerals,RCA,Annual,Philippines,World,Minerals,Revealed comparative advantage,2010,1.21,0.09502262443438912
+A,PHL,WLD,27-27_Fuels,RCA,Annual,Philippines,World,Fuels,Revealed comparative advantage,2010,0.12,-0.7857142857142857
+A,PHL,WLD,28-38_Chemicals,RCA,Annual,Philippines,World,Chemicals,Revealed comparative advantage,2010,0.16,-0.7241379310344828
+A,PHL,WLD,39-40_PlastiRub,RCA,Annual,Philippines,World,Plastic or Rubber,Revealed comparative advantage,2010,0.46,-0.36986301369863017
+A,PHL,WLD,41-43_HidesSkin,RCA,Annual,Philippines,World,Hides and Skins,Revealed comparative advantage,2010,0.47,-0.36054421768707484
+A,PHL,WLD,44-49_Wood,RCA,Annual,Philippines,World,Wood,Revealed comparative advantage,2010,0.51,-0.32450331125827814
+A,PHL,WLD,50-63_TextCloth,RCA,Annual,Philippines,World,Textiles and Clothing,Revealed comparative advantage,2010,0.64,-0.2195121951219512
+A,PHL,WLD,64-67_Footwear,RCA,Annual,Philippines,World,Footwear,Revealed comparative advantage,2010,0.11,-0.8018018018018017
+A,PHL,WLD,68-71_StoneGlas,RCA,Annual,Philippines,World,Stone and Glass,Revealed comparative advantage,2010,0.5,-0.3333333333333333
+A,PHL,WLD,72-83_Metals,RCA,Annual,Philippines,World,Metals,Revealed comparative advantage,2010,0.61,-0.24223602484472054
+A,PHL,WLD,84-85_MachElec,RCA,Annual,Philippines,World,Mach and Elec,Revealed comparative advantage,2010,2.55,0.43661971830985913
+A,PHL,WLD,86-89_Transport,RCA,Annual,Philippines,World,Transportation,Revealed comparative advantage,2010,0.23,-0.6260162601626017
+A,PHL,WLD,90-99_Miscellan,RCA,Annual,Philippines,World,Miscellaneous,Revealed comparative advantage,2010,0.65,-0.21212121212121213
+A,PHL,WLD,01-05_Animal,RCA,Annual,Philippines,World,Animal,Revealed comparative advantage,2013,0.5,-0.3333333333333333
+A,PHL,WLD,06-15_Vegetable,RCA,Annual,Philippines,World,Vegetable,Revealed comparative advantage,2013,1.68,0.2537313432835821
+A,PHL,WLD,16-24_FoodProd,RCA,Annual,Philippines,World,Food Products,Revealed comparative advantage,2013,1.08,0.03846153846153849
+A,PHL,WLD,25-26_Minerals,RCA,Annual,Philippines,World,Minerals,Revealed comparative advantage,2013,2.05,0.34426229508196715
+A,PHL,WLD,27-27_Fuels,RCA,Annual,Philippines,World,Fuels,Revealed comparative advantage,2013,0.11,-0.8018018018018017
+A,PHL,WLD,28-38_Chemicals,RCA,Annual,Philippines,World,Chemicals,Revealed comparative advantage,2013,0.16,-0.7241379310344828
+A,PHL,WLD,39-40_PlastiRub,RCA,Annual,Philippines,World,Plastic or Rubber,Revealed comparative advantage,2013,0.47,-0.36054421768707484
+A,PHL,WLD,41-43_HidesSkin,RCA,Annual,Philippines,World,Hides and Skins,Revealed comparative advantage,2013,0.75,-0.14285714285714285
+A,PHL,WLD,44-49_Wood,RCA,Annual,Philippines,World,Wood,Revealed comparative advantage,2013,0.76,-0.13636363636363635
+A,PHL,WLD,50-63_TextCloth,RCA,Annual,Philippines,World,Textiles and Clothing,Revealed comparative advantage,2013,0.82,-0.09890109890109894
+A,PHL,WLD,64-67_Footwear,RCA,Annual,Philippines,World,Footwear,Revealed comparative advantage,2013,0.17,-0.7094017094017094
+A,PHL,WLD,68-71_StoneGlas,RCA,Annual,Philippines,World,Stone and Glass,Revealed comparative advantage,2013,0.49,-0.3422818791946309
+A,PHL,WLD,72-83_Metals,RCA,Annual,Philippines,World,Metals,Revealed comparative advantage,2013,0.63,-0.22699386503067487
+A,PHL,WLD,84-85_MachElec,RCA,Annual,Philippines,World,Mach and Elec,Revealed comparative advantage,2013,2.53,0.43342776203966005
+A,PHL,WLD,86-89_Transport,RCA,Annual,Philippines,World,Transportation,Revealed comparative advantage,2013,0.21,-0.6528925619834711
+A,PHL,WLD,90-99_Miscellan,RCA,Annual,Philippines,World,Miscellaneous,Revealed comparative advantage,2013,0.79,-0.11731843575418992
+A,PHL,WLD,01-05_Animal,RCA,Annual,Philippines,World,Animal,Revealed comparative advantage,2018,0.26,-0.5873015873015873
+A,PHL,WLD,06-15_Vegetable,RCA,Annual,Philippines,World,Vegetable,Revealed comparative advantage,2018,1.52,0.20634920634920637
+A,PHL,WLD,16-24_FoodProd,RCA,Annual,Philippines,World,Food Products,Revealed comparative advantage,2018,0.85,-0.08108108108108109
+A,PHL,WLD,25-26_Minerals,RCA,Annual,Philippines,World,Minerals,Revealed comparative advantage,2018,1.42,0.17355371900826444
+A,PHL,WLD,27-27_Fuels,RCA,Annual,Philippines,World,Fuels,Revealed comparative advantage,2018,0.13,-0.7699115044247788
+A,PHL,WLD,28-38_Chemicals,RCA,Annual,Philippines,World,Chemicals,Revealed comparative advantage,2018,0.16,-0.7241379310344828
+A,PHL,WLD,39-40_PlastiRub,RCA,Annual,Philippines,World,Plastic or Rubber,Revealed comparative advantage,2018,0.32,-0.515151515151515
+A,PHL,WLD,41-43_HidesSkin,RCA,Annual,Philippines,World,Hides and Skins,Revealed comparative advantage,2018,1.44,0.180327868852459
+A,PHL,WLD,44-49_Wood,RCA,Annual,Philippines,World,Wood,Revealed comparative advantage,2018,0.62,-0.2345679012345679
+A,PHL,WLD,50-63_TextCloth,RCA,Annual,Philippines,World,Textiles and Clothing,Revealed comparative advantage,2018,0.54,-0.2987012987012987
+A,PHL,WLD,64-67_Footwear,RCA,Annual,Philippines,World,Footwear,Revealed comparative advantage,2018,0.36,-0.4705882352941177
+A,PHL,WLD,68-71_StoneGlas,RCA,Annual,Philippines,World,Stone and Glass,Revealed comparative advantage,2018,0.5,-0.3333333333333333
+A,PHL,WLD,72-83_Metals,RCA,Annual,Philippines,World,Metals,Revealed comparative advantage,2018,0.5,-0.3333333333333333
+A,PHL,WLD,84-85_MachElec,RCA,Annual,Philippines,World,Mach and Elec,Revealed comparative advantage,2018,2.51,0.4301994301994302
+A,PHL,WLD,86-89_Transport,RCA,Annual,Philippines,World,Transportation,Revealed comparative advantage,2018,0.18,-0.6949152542372882
+A,PHL,WLD,90-99_Miscellan,RCA,Annual,Philippines,World,Miscellaneous,Revealed comparative advantage,2018,0.7,-0.17647058823529416
+A,PHL,WLD,01-05_Animal,RCA,Annual,Philippines,World,Animal,Revealed comparative advantage,2022,0.17,-0.7094017094017094
+A,PHL,WLD,06-15_Vegetable,RCA,Annual,Philippines,World,Vegetable,Revealed comparative advantage,2022,1.19,0.08675799086757989
+A,PHL,WLD,16-24_FoodProd,RCA,Annual,Philippines,World,Food Products,Revealed comparative advantage,2022,0.79,-0.11731843575418992
+A,PHL,WLD,25-26_Minerals,RCA,Annual,Philippines,World,Minerals,Revealed comparative advantage,2022,1.52,0.20634920634920637
+A,PHL,WLD,27-27_Fuels,RCA,Annual,Philippines,World,Fuels,Revealed comparative advantage,2022,0.08,-0.8518518518518519
+A,PHL,WLD,28-38_Chemicals,RCA,Annual,Philippines,World,Chemicals,Revealed comparative advantage,2022,0.16,-0.7241379310344828
+A,PHL,WLD,39-40_PlastiRub,RCA,Annual,Philippines,World,Plastic or Rubber,Revealed comparative advantage,2022,0.31,-0.5267175572519084
+A,PHL,WLD,41-43_HidesSkin,RCA,Annual,Philippines,World,Hides and Skins,Revealed comparative advantage,2022,2.01,0.33554817275747506
+A,PHL,WLD,44-49_Wood,RCA,Annual,Philippines,World,Wood,Revealed comparative advantage,2022,0.6,-0.25
+A,PHL,WLD,50-63_TextCloth,RCA,Annual,Philippines,World,Textiles and Clothing,Revealed comparative advantage,2022,0.47,-0.36054421768707484
+A,PHL,WLD,64-67_Footwear,RCA,Annual,Philippines,World,Footwear,Revealed comparative advantage,2022,0.4,-0.4285714285714286
+A,PHL,WLD,68-71_StoneGlas,RCA,Annual,Philippines,World,Stone and Glass,Revealed comparative advantage,2022,1.75,0.2727272727272727
+A,PHL,WLD,72-83_Metals,RCA,Annual,Philippines,World,Metals,Revealed comparative advantage,2022,0.52,-0.3157894736842105
+A,PHL,WLD,84-85_MachElec,RCA,Annual,Philippines,World,Mach and Elec,Revealed comparative advantage,2022,2.48,0.42528735632183906
+A,PHL,WLD,86-89_Transport,RCA,Annual,Philippines,World,Transportation,Revealed comparative advantage,2022,0.15,-0.7391304347826088
+A,PHL,WLD,90-99_Miscellan,RCA,Annual,Philippines,World,Miscellaneous,Revealed comparative advantage,2022,0.78,-0.12359550561797751
+A,PHL,WLD,01-05_Animal,RCA,Annual,Philippines,World,Animal,Revealed comparative advantage,2023,0.2,-0.6666666666666667
+A,PHL,WLD,06-15_Vegetable,RCA,Annual,Philippines,World,Vegetable,Revealed comparative advantage,2023,1.09,0.04306220095693784
+A,PHL,WLD,16-24_FoodProd,RCA,Annual,Philippines,World,Food Products,Revealed comparative advantage,2023,0.77,-0.12994350282485875
+A,PHL,WLD,25-26_Minerals,RCA,Annual,Philippines,World,Minerals,Revealed comparative advantage,2023,1.48,0.1935483870967742
+A,PHL,WLD,27-27_Fuels,RCA,Annual,Philippines,World,Fuels,Revealed comparative advantage,2023,0.09,-0.8348623853211009
+A,PHL,WLD,28-38_Chemicals,RCA,Annual,Philippines,World,Chemicals,Revealed comparative advantage,2023,0.16,-0.7241379310344828
+A,PHL,WLD,39-40_PlastiRub,RCA,Annual,Philippines,World,Plastic or Rubber,Revealed comparative advantage,2023,0.35,-0.48148148148148145
+A,PHL,WLD,41-43_HidesSkin,RCA,Annual,Philippines,World,Hides and Skins,Revealed comparative advantage,2023,2.06,0.3464052287581699
+A,PHL,WLD,44-49_Wood,RCA,Annual,Philippines,World,Wood,Revealed comparative advantage,2023,0.73,-0.15606936416184972
+A,PHL,WLD,50-63_TextCloth,RCA,Annual,Philippines,World,Textiles and Clothing,Revealed comparative advantage,2023,0.46,-0.36986301369863017
+A,PHL,WLD,64-67_Footwear,RCA,Annual,Philippines,World,Footwear,Revealed comparative advantage,2023,0.44,-0.38888888888888895
+A,PHL,WLD,68-71_StoneGlas,RCA,Annual,Philippines,World,Stone and Glass,Revealed comparative advantage,2023,0.95,-0.025641025641025664
+A,PHL,WLD,72-83_Metals,RCA,Annual,Philippines,World,Metals,Revealed comparative advantage,2023,0.68,-0.19047619047619044
+A,PHL,WLD,84-85_MachElec,RCA,Annual,Philippines,World,Mach and Elec,Revealed comparative advantage,2023,2.48,0.42528735632183906
+A,PHL,WLD,86-89_Transport,RCA,Annual,Philippines,World,Transportation,Revealed comparative advantage,2023,0.13,-0.7699115044247788
+A,PHL,WLD,90-99_Miscellan,RCA,Annual,Philippines,World,Miscellaneous,Revealed comparative advantage,2023,0.71,-0.16959064327485382

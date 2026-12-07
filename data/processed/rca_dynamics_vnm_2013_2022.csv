@@ -1,0 +1,17 @@
+product_code,product_name,rca_2013,rca_2022,delta,direction
+01-05_Animal,Animal,1.7,0.91,-0.7899999999999999,lost
+06-15_Vegetable,Vegetable,1.97,0.87,-1.1,lost
+16-24_FoodProd,Food Products,0.63,0.6,-0.030000000000000027,stable
+25-26_Minerals,Minerals,0.8,0.32,-0.48000000000000004,lost
+27-27_Fuels,Fuels,0.34,0.05,-0.29000000000000004,lost
+28-38_Chemicals,Chemicals,0.16,0.17,0.010000000000000009,stable
+39-40_PlastiRub,Plastic or Rubber,0.77,0.79,0.020000000000000018,stable
+41-43_HidesSkin,Hides and Skins,3.0,2.63,-0.3700000000000001,lost
+44-49_Wood,Wood,0.94,0.99,0.050000000000000044,stable
+50-63_TextCloth,Textiles and Clothing,4.24,3.4,-0.8400000000000003,lost
+64-67_Footwear,Footwear,11.19,9.21,-1.9799999999999986,lost
+68-71_StoneGlas,Stone and Glass,0.31,0.2,-0.10999999999999999,stable
+72-83_Metals,Metals,0.44,0.62,0.18,gained
+84-85_MachElec,Mach and Elec,1.54,1.95,0.4099999999999999,gained
+86-89_Transport,Transportation,0.13,0.18,0.04999999999999999,stable
+90-99_Miscellan,Miscellaneous,0.75,1.19,0.43999999999999995,gained

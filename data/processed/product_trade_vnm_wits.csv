@@ -1,0 +1,225 @@
+FREQ,reporter_iso3,PARTNER,product_code,INDICATOR,FREQ_name,REPORTER_name,PARTNER_name,product_name,INDICATOR_name,year,value,indicator,value_usd
+A,VNM,WLD,01-05_Animal,XPRT-TRD-VL,Annual,Vietnam,World,Animal,Export Trade Value (US$ Thousand),2013,5350068.072,XPRT-TRD-VL,5350068072.0
+A,VNM,WLD,06-15_Vegetable,XPRT-TRD-VL,Annual,Vietnam,World,Vegetable,Export Trade Value (US$ Thousand),2013,10454703.157,XPRT-TRD-VL,10454703157.0
+A,VNM,WLD,16-24_FoodProd,XPRT-TRD-VL,Annual,Vietnam,World,Food Products,Export Trade Value (US$ Thousand),2013,4165408.401,XPRT-TRD-VL,4165408401.0
+A,VNM,WLD,25-26_Minerals,XPRT-TRD-VL,Annual,Vietnam,World,Minerals,Export Trade Value (US$ Thousand),2013,1180556.411,XPRT-TRD-VL,1180556411.0
+A,VNM,WLD,27-27_Fuels,XPRT-TRD-VL,Annual,Vietnam,World,Fuels,Export Trade Value (US$ Thousand),2013,9685332.539,XPRT-TRD-VL,9685332539.0
+A,VNM,WLD,28-38_Chemicals,XPRT-TRD-VL,Annual,Vietnam,World,Chemicals,Export Trade Value (US$ Thousand),2013,2327235.722,XPRT-TRD-VL,2327235722.0
+A,VNM,WLD,39-40_PlastiRub,XPRT-TRD-VL,Annual,Vietnam,World,Plastic or Rubber,Export Trade Value (US$ Thousand),2013,5731075.233,XPRT-TRD-VL,5731075233.0
+A,VNM,WLD,41-43_HidesSkin,XPRT-TRD-VL,Annual,Vietnam,World,Hides and Skins,Export Trade Value (US$ Thousand),2013,2064019.084,XPRT-TRD-VL,2064019084.0
+A,VNM,WLD,44-49_Wood,XPRT-TRD-VL,Annual,Vietnam,World,Wood,Export Trade Value (US$ Thousand),2013,2816267.769,XPRT-TRD-VL,2816267769.0
+A,VNM,WLD,50-63_TextCloth,XPRT-TRD-VL,Annual,Vietnam,World,Textiles and Clothing,Export Trade Value (US$ Thousand),2013,21535484.089,XPRT-TRD-VL,21535484089.0
+A,VNM,WLD,64-67_Footwear,XPRT-TRD-VL,Annual,Vietnam,World,Footwear,Export Trade Value (US$ Thousand),2013,8985556.921,XPRT-TRD-VL,8985556921.0
+A,VNM,WLD,68-71_StoneGlas,XPRT-TRD-VL,Annual,Vietnam,World,Stone and Glass,Export Trade Value (US$ Thousand),2013,1889840.918,XPRT-TRD-VL,1889840918.0
+A,VNM,WLD,72-83_Metals,XPRT-TRD-VL,Annual,Vietnam,World,Metals,Export Trade Value (US$ Thousand),2013,4781528.33,XPRT-TRD-VL,4781528330.0
+A,VNM,WLD,84-85_MachElec,XPRT-TRD-VL,Annual,Vietnam,World,Mach and Elec,Export Trade Value (US$ Thousand),2013,40517160.991,XPRT-TRD-VL,40517160991.0
+A,VNM,WLD,86-89_Transport,XPRT-TRD-VL,Annual,Vietnam,World,Transportation,Export Trade Value (US$ Thousand),2013,2494978.195,XPRT-TRD-VL,2494978195.0
+A,VNM,WLD,90-99_Miscellan,XPRT-TRD-VL,Annual,Vietnam,World,Miscellaneous,Export Trade Value (US$ Thousand),2013,8053638.164,XPRT-TRD-VL,8053638164.0
+A,VNM,WLD,AgrRaw,XPRT-TRD-VL,Annual,Vietnam,World,Agricultural Raw Materials,Export Trade Value (US$ Thousand),2013,4220712.838,XPRT-TRD-VL,4220712838.0000005
+A,VNM,WLD,Chemical,XPRT-TRD-VL,Annual,Vietnam,World,Chemical,Export Trade Value (US$ Thousand),2013,3766290.779,XPRT-TRD-VL,3766290779.0
+A,VNM,WLD,Food,XPRT-TRD-VL,Annual,Vietnam,World,Food,Export Trade Value (US$ Thousand),2013,19067383.607,XPRT-TRD-VL,19067383607.0
+A,VNM,WLD,Fuels,XPRT-TRD-VL,Annual,Vietnam,World,Fuel,Export Trade Value (US$ Thousand),2013,9698531.286,XPRT-TRD-VL,9698531286.0
+A,VNM,WLD,manuf,XPRT-TRD-VL,Annual,Vietnam,World,Manufactures,Export Trade Value (US$ Thousand),2013,97498283.859,XPRT-TRD-VL,97498283859.0
+A,VNM,WLD,OresMtls,XPRT-TRD-VL,Annual,Vietnam,World,Ores and Metals,Export Trade Value (US$ Thousand),2013,938202.161,XPRT-TRD-VL,938202161.0
+A,VNM,WLD,Textiles,XPRT-TRD-VL,Annual,Vietnam,World,Textiles,Export Trade Value (US$ Thousand),2013,21998174.589,XPRT-TRD-VL,21998174589.0
+A,VNM,WLD,Transp,XPRT-TRD-VL,Annual,Vietnam,World,Machinery and Transport Equipment,Export Trade Value (US$ Thousand),2013,42997659.013,XPRT-TRD-VL,42997659013.0
+A,VNM,WLD,UNCTAD-SoP1,XPRT-TRD-VL,Annual,Vietnam,World,Raw materials,Export Trade Value (US$ Thousand),2013,22530353.555,XPRT-TRD-VL,22530353555.0
+A,VNM,WLD,UNCTAD-SoP2,XPRT-TRD-VL,Annual,Vietnam,World,Intermediate goods,Export Trade Value (US$ Thousand),2013,16978313.188,XPRT-TRD-VL,16978313188.000002
+A,VNM,WLD,UNCTAD-SoP3,XPRT-TRD-VL,Annual,Vietnam,World,Consumer goods,Export Trade Value (US$ Thousand),2013,52461856.106,XPRT-TRD-VL,52461856106.0
+A,VNM,WLD,UNCTAD-SoP4,XPRT-TRD-VL,Annual,Vietnam,World,Capital goods,Export Trade Value (US$ Thousand),2013,39534629.582,XPRT-TRD-VL,39534629582.0
+A,VNM,WLD,01-05_Animal,MPRT-TRD-VL,Annual,Vietnam,World,Animal,Import Trade Value (US$ Thousand),2013,1865926.029,MPRT-TRD-VL,1865926029.0
+A,VNM,WLD,06-15_Vegetable,MPRT-TRD-VL,Annual,Vietnam,World,Vegetable,Import Trade Value (US$ Thousand),2013,4649577.5,MPRT-TRD-VL,4649577500.0
+A,VNM,WLD,16-24_FoodProd,MPRT-TRD-VL,Annual,Vietnam,World,Food Products,Import Trade Value (US$ Thousand),2013,4857016.635,MPRT-TRD-VL,4857016635.0
+A,VNM,WLD,25-26_Minerals,MPRT-TRD-VL,Annual,Vietnam,World,Minerals,Import Trade Value (US$ Thousand),2013,512120.609,MPRT-TRD-VL,512120609.0
+A,VNM,WLD,27-27_Fuels,MPRT-TRD-VL,Annual,Vietnam,World,Fuels,Import Trade Value (US$ Thousand),2013,10174170.911,MPRT-TRD-VL,10174170911.0
+A,VNM,WLD,28-38_Chemicals,MPRT-TRD-VL,Annual,Vietnam,World,Chemicals,Import Trade Value (US$ Thousand),2013,11197602.048,MPRT-TRD-VL,11197602048.0
+A,VNM,WLD,39-40_PlastiRub,MPRT-TRD-VL,Annual,Vietnam,World,Plastic or Rubber,Import Trade Value (US$ Thousand),2013,10026933.452,MPRT-TRD-VL,10026933452.0
+A,VNM,WLD,41-43_HidesSkin,MPRT-TRD-VL,Annual,Vietnam,World,Hides and Skins,Import Trade Value (US$ Thousand),2013,1376654.893,MPRT-TRD-VL,1376654893.0
+A,VNM,WLD,44-49_Wood,MPRT-TRD-VL,Annual,Vietnam,World,Wood,Import Trade Value (US$ Thousand),2013,3698396.684,MPRT-TRD-VL,3698396684.0
+A,VNM,WLD,50-63_TextCloth,MPRT-TRD-VL,Annual,Vietnam,World,Textiles and Clothing,Import Trade Value (US$ Thousand),2013,12846646.052,MPRT-TRD-VL,12846646052.0
+A,VNM,WLD,64-67_Footwear,MPRT-TRD-VL,Annual,Vietnam,World,Footwear,Import Trade Value (US$ Thousand),2013,492301.692,MPRT-TRD-VL,492301692.0
+A,VNM,WLD,68-71_StoneGlas,MPRT-TRD-VL,Annual,Vietnam,World,Stone and Glass,Import Trade Value (US$ Thousand),2013,1469587.233,MPRT-TRD-VL,1469587233.0
+A,VNM,WLD,72-83_Metals,MPRT-TRD-VL,Annual,Vietnam,World,Metals,Import Trade Value (US$ Thousand),2013,15339324.007,MPRT-TRD-VL,15339324007.0
+A,VNM,WLD,84-85_MachElec,MPRT-TRD-VL,Annual,Vietnam,World,Mach and Elec,Import Trade Value (US$ Thousand),2013,46055440.345,MPRT-TRD-VL,46055440345.0
+A,VNM,WLD,86-89_Transport,MPRT-TRD-VL,Annual,Vietnam,World,Transportation,Import Trade Value (US$ Thousand),2013,3211370.229,MPRT-TRD-VL,3211370229.0
+A,VNM,WLD,90-99_Miscellan,MPRT-TRD-VL,Annual,Vietnam,World,Miscellaneous,Import Trade Value (US$ Thousand),2013,4259462.858,MPRT-TRD-VL,4259462858.0
+A,VNM,WLD,AgrRaw,MPRT-TRD-VL,Annual,Vietnam,World,Agricultural Raw Materials,Import Trade Value (US$ Thousand),2013,4323071.17,MPRT-TRD-VL,4323071170.0
+A,VNM,WLD,Chemical,MPRT-TRD-VL,Annual,Vietnam,World,Chemical,Import Trade Value (US$ Thousand),2013,17692376.744,MPRT-TRD-VL,17692376744.0
+A,VNM,WLD,Food,MPRT-TRD-VL,Annual,Vietnam,World,Food,Import Trade Value (US$ Thousand),2013,10896476.52,MPRT-TRD-VL,10896476520.0
+A,VNM,WLD,Fuels,MPRT-TRD-VL,Annual,Vietnam,World,Fuel,Import Trade Value (US$ Thousand),2013,10204160.383,MPRT-TRD-VL,10204160383.0
+A,VNM,WLD,manuf,MPRT-TRD-VL,Annual,Vietnam,World,Manufactures,Import Trade Value (US$ Thousand),2013,100926319.525,MPRT-TRD-VL,100926319525.0
+A,VNM,WLD,OresMtls,MPRT-TRD-VL,Annual,Vietnam,World,Ores and Metals,Import Trade Value (US$ Thousand),2013,4906076.084,MPRT-TRD-VL,4906076084.0
+A,VNM,WLD,Textiles,MPRT-TRD-VL,Annual,Vietnam,World,Textiles,Import Trade Value (US$ Thousand),2013,13081261.208,MPRT-TRD-VL,13081261208.0
+A,VNM,WLD,Transp,MPRT-TRD-VL,Annual,Vietnam,World,Machinery and Transport Equipment,Import Trade Value (US$ Thousand),2013,49428505.117,MPRT-TRD-VL,49428505117.0
+A,VNM,WLD,UNCTAD-SoP1,MPRT-TRD-VL,Annual,Vietnam,World,Raw materials,Import Trade Value (US$ Thousand),2013,10507487.594,MPRT-TRD-VL,10507487594.0
+A,VNM,WLD,UNCTAD-SoP2,MPRT-TRD-VL,Annual,Vietnam,World,Intermediate goods,Import Trade Value (US$ Thousand),2013,48538646.313,MPRT-TRD-VL,48538646313.0
+A,VNM,WLD,UNCTAD-SoP3,MPRT-TRD-VL,Annual,Vietnam,World,Consumer goods,Import Trade Value (US$ Thousand),2013,23926403.828,MPRT-TRD-VL,23926403828.0
+A,VNM,WLD,UNCTAD-SoP4,MPRT-TRD-VL,Annual,Vietnam,World,Capital goods,Import Trade Value (US$ Thousand),2013,48403118.403,MPRT-TRD-VL,48403118403.0
+A,VNM,WLD,01-05_Animal,XPRT-TRD-VL,Annual,Vietnam,World,Animal,Export Trade Value (US$ Thousand),2018,6384279.81649,XPRT-TRD-VL,6384279816.49
+A,VNM,WLD,06-15_Vegetable,XPRT-TRD-VL,Annual,Vietnam,World,Vegetable,Export Trade Value (US$ Thousand),2018,14652736.09394,XPRT-TRD-VL,14652736093.939999
+A,VNM,WLD,16-24_FoodProd,XPRT-TRD-VL,Annual,Vietnam,World,Food Products,Export Trade Value (US$ Thousand),2018,5887489.26843,XPRT-TRD-VL,5887489268.43
+A,VNM,WLD,25-26_Minerals,XPRT-TRD-VL,Annual,Vietnam,World,Minerals,Export Trade Value (US$ Thousand),2018,1640807.61404,XPRT-TRD-VL,1640807614.04
+A,VNM,WLD,27-27_Fuels,XPRT-TRD-VL,Annual,Vietnam,World,Fuels,Export Trade Value (US$ Thousand),2018,3938320.61631,XPRT-TRD-VL,3938320616.31
+A,VNM,WLD,28-38_Chemicals,XPRT-TRD-VL,Annual,Vietnam,World,Chemicals,Export Trade Value (US$ Thousand),2018,3982160.19735,XPRT-TRD-VL,3982160197.35
+A,VNM,WLD,39-40_PlastiRub,XPRT-TRD-VL,Annual,Vietnam,World,Plastic or Rubber,Export Trade Value (US$ Thousand),2018,8050993.79075,XPRT-TRD-VL,8050993790.75
+A,VNM,WLD,41-43_HidesSkin,XPRT-TRD-VL,Annual,Vietnam,World,Hides and Skins,Export Trade Value (US$ Thousand),2018,3701835.40725,XPRT-TRD-VL,3701835407.25
+A,VNM,WLD,44-49_Wood,XPRT-TRD-VL,Annual,Vietnam,World,Wood,Export Trade Value (US$ Thousand),2018,4522601.95788,XPRT-TRD-VL,4522601957.88
+A,VNM,WLD,50-63_TextCloth,XPRT-TRD-VL,Annual,Vietnam,World,Textiles and Clothing,Export Trade Value (US$ Thousand),2018,36664153.04647,XPRT-TRD-VL,36664153046.47
+A,VNM,WLD,64-67_Footwear,XPRT-TRD-VL,Annual,Vietnam,World,Footwear,Export Trade Value (US$ Thousand),2018,17275196.80308,XPRT-TRD-VL,17275196803.08
+A,VNM,WLD,68-71_StoneGlas,XPRT-TRD-VL,Annual,Vietnam,World,Stone and Glass,Export Trade Value (US$ Thousand),2018,2674759.00111,XPRT-TRD-VL,2674759001.11
+A,VNM,WLD,72-83_Metals,XPRT-TRD-VL,Annual,Vietnam,World,Metals,Export Trade Value (US$ Thousand),2018,11053540.36154,XPRT-TRD-VL,11053540361.54
+A,VNM,WLD,84-85_MachElec,XPRT-TRD-VL,Annual,Vietnam,World,Mach and Elec,Export Trade Value (US$ Thousand),2018,98260970.24688,XPRT-TRD-VL,98260970246.87999
+A,VNM,WLD,86-89_Transport,XPRT-TRD-VL,Annual,Vietnam,World,Transportation,Export Trade Value (US$ Thousand),2018,4047906.89971,XPRT-TRD-VL,4047906899.71
+A,VNM,WLD,90-99_Miscellan,XPRT-TRD-VL,Annual,Vietnam,World,Miscellaneous,Export Trade Value (US$ Thousand),2018,20960947.2031,XPRT-TRD-VL,20960947203.1
+A,VNM,WLD,AgrRaw,XPRT-TRD-VL,Annual,Vietnam,World,Agricultural Raw Materials,Export Trade Value (US$ Thousand),2018,3388289.66158,XPRT-TRD-VL,3388289661.58
+A,VNM,WLD,Chemical,XPRT-TRD-VL,Annual,Vietnam,World,Chemical,Export Trade Value (US$ Thousand),2018,5654732.2697,XPRT-TRD-VL,5654732269.7
+A,VNM,WLD,Food,XPRT-TRD-VL,Annual,Vietnam,World,Food,Export Trade Value (US$ Thousand),2018,25901499.06652,XPRT-TRD-VL,25901499066.52
+A,VNM,WLD,Fuels,XPRT-TRD-VL,Annual,Vietnam,World,Fuel,Export Trade Value (US$ Thousand),2018,3935458.22535,XPRT-TRD-VL,3935458225.35
+A,VNM,WLD,manuf,XPRT-TRD-VL,Annual,Vietnam,World,Manufactures,Export Trade Value (US$ Thousand),2018,203827184.22532,XPRT-TRD-VL,203827184225.32
+A,VNM,WLD,OresMtls,XPRT-TRD-VL,Annual,Vietnam,World,Ores and Metals,Export Trade Value (US$ Thousand),2018,2743103.84414,XPRT-TRD-VL,2743103844.1400003
+A,VNM,WLD,Textiles,XPRT-TRD-VL,Annual,Vietnam,World,Textiles,Export Trade Value (US$ Thousand),2018,37467003.79987,XPRT-TRD-VL,37467003799.87
+A,VNM,WLD,Transp,XPRT-TRD-VL,Annual,Vietnam,World,Machinery and Transport Equipment,Export Trade Value (US$ Thousand),2018,103696379.34861,XPRT-TRD-VL,103696379348.61
+A,VNM,WLD,UNCTAD-SoP1,XPRT-TRD-VL,Annual,Vietnam,World,Raw materials,Export Trade Value (US$ Thousand),2018,21349867.75514,XPRT-TRD-VL,21349867755.14
+A,VNM,WLD,UNCTAD-SoP2,XPRT-TRD-VL,Annual,Vietnam,World,Intermediate goods,Export Trade Value (US$ Thousand),2018,32893165.38765,XPRT-TRD-VL,32893165387.65
+A,VNM,WLD,UNCTAD-SoP3,XPRT-TRD-VL,Annual,Vietnam,World,Consumer goods,Export Trade Value (US$ Thousand),2018,87790825.7048199,XPRT-TRD-VL,87790825704.8199
+A,VNM,WLD,UNCTAD-SoP4,XPRT-TRD-VL,Annual,Vietnam,World,Capital goods,Export Trade Value (US$ Thousand),2018,97779857.50536,XPRT-TRD-VL,97779857505.36
+A,VNM,WLD,01-05_Animal,MPRT-TRD-VL,Annual,Vietnam,World,Animal,Import Trade Value (US$ Thousand),2018,3373862.37279,MPRT-TRD-VL,3373862372.79
+A,VNM,WLD,06-15_Vegetable,MPRT-TRD-VL,Annual,Vietnam,World,Vegetable,Import Trade Value (US$ Thousand),2018,9718533.27315,MPRT-TRD-VL,9718533273.150002
+A,VNM,WLD,16-24_FoodProd,MPRT-TRD-VL,Annual,Vietnam,World,Food Products,Import Trade Value (US$ Thousand),2018,6445919.04632,MPRT-TRD-VL,6445919046.32
+A,VNM,WLD,25-26_Minerals,MPRT-TRD-VL,Annual,Vietnam,World,Minerals,Import Trade Value (US$ Thousand),2018,1270016.30404,MPRT-TRD-VL,1270016304.04
+A,VNM,WLD,27-27_Fuels,MPRT-TRD-VL,Annual,Vietnam,World,Fuels,Import Trade Value (US$ Thousand),2018,15010022.25972,MPRT-TRD-VL,15010022259.72
+A,VNM,WLD,28-38_Chemicals,MPRT-TRD-VL,Annual,Vietnam,World,Chemicals,Import Trade Value (US$ Thousand),2018,16514616.38445,MPRT-TRD-VL,16514616384.449999
+A,VNM,WLD,39-40_PlastiRub,MPRT-TRD-VL,Annual,Vietnam,World,Plastic or Rubber,Import Trade Value (US$ Thousand),2018,17723524.89486,MPRT-TRD-VL,17723524894.86
+A,VNM,WLD,41-43_HidesSkin,MPRT-TRD-VL,Annual,Vietnam,World,Hides and Skins,Import Trade Value (US$ Thousand),2018,2106451.05057,MPRT-TRD-VL,2106451050.57
+A,VNM,WLD,44-49_Wood,MPRT-TRD-VL,Annual,Vietnam,World,Wood,Import Trade Value (US$ Thousand),2018,5416483.9703,MPRT-TRD-VL,5416483970.3
+A,VNM,WLD,50-63_TextCloth,MPRT-TRD-VL,Annual,Vietnam,World,Textiles and Clothing,Import Trade Value (US$ Thousand),2018,20467986.97604,MPRT-TRD-VL,20467986976.039997
+A,VNM,WLD,64-67_Footwear,MPRT-TRD-VL,Annual,Vietnam,World,Footwear,Import Trade Value (US$ Thousand),2018,1052741.33814,MPRT-TRD-VL,1052741338.1399999
+A,VNM,WLD,68-71_StoneGlas,MPRT-TRD-VL,Annual,Vietnam,World,Stone and Glass,Import Trade Value (US$ Thousand),2018,2483948.01943,MPRT-TRD-VL,2483948019.43
+A,VNM,WLD,72-83_Metals,MPRT-TRD-VL,Annual,Vietnam,World,Metals,Import Trade Value (US$ Thousand),2018,25972399.33936,MPRT-TRD-VL,25972399339.36
+A,VNM,WLD,84-85_MachElec,MPRT-TRD-VL,Annual,Vietnam,World,Mach and Elec,Import Trade Value (US$ Thousand),2018,89403247.84432,MPRT-TRD-VL,89403247844.31999
+A,VNM,WLD,86-89_Transport,MPRT-TRD-VL,Annual,Vietnam,World,Transportation,Import Trade Value (US$ Thousand),2018,5224037.01824,MPRT-TRD-VL,5224037018.24
+A,VNM,WLD,90-99_Miscellan,MPRT-TRD-VL,Annual,Vietnam,World,Miscellaneous,Import Trade Value (US$ Thousand),2018,14685032.67005,MPRT-TRD-VL,14685032670.050001
+A,VNM,WLD,AgrRaw,MPRT-TRD-VL,Annual,Vietnam,World,Agricultural Raw Materials,Import Trade Value (US$ Thousand),2018,6774263.86252,MPRT-TRD-VL,6774263862.5199995
+A,VNM,WLD,Chemical,MPRT-TRD-VL,Annual,Vietnam,World,Chemical,Import Trade Value (US$ Thousand),2018,27611609.78324,MPRT-TRD-VL,27611609783.24
+A,VNM,WLD,Food,MPRT-TRD-VL,Annual,Vietnam,World,Food,Import Trade Value (US$ Thousand),2018,18755496.3191,MPRT-TRD-VL,18755496319.1
+A,VNM,WLD,Fuels,MPRT-TRD-VL,Annual,Vietnam,World,Fuel,Import Trade Value (US$ Thousand),2018,15061530.71912,MPRT-TRD-VL,15061530719.119999
+A,VNM,WLD,manuf,MPRT-TRD-VL,Annual,Vietnam,World,Manufactures,Import Trade Value (US$ Thousand),2018,182370091.97745,MPRT-TRD-VL,182370091977.45
+A,VNM,WLD,OresMtls,MPRT-TRD-VL,Annual,Vietnam,World,Ores and Metals,Import Trade Value (US$ Thousand),2018,10492528.6599,MPRT-TRD-VL,10492528659.9
+A,VNM,WLD,Textiles,MPRT-TRD-VL,Annual,Vietnam,World,Textiles,Import Trade Value (US$ Thousand),2018,20879957.40781,MPRT-TRD-VL,20879957407.809998
+A,VNM,WLD,Transp,MPRT-TRD-VL,Annual,Vietnam,World,Machinery and Transport Equipment,Import Trade Value (US$ Thousand),2018,95523915.4766101,MPRT-TRD-VL,95523915476.61009
+A,VNM,WLD,UNCTAD-SoP1,MPRT-TRD-VL,Annual,Vietnam,World,Raw materials,Import Trade Value (US$ Thousand),2018,24268462.5364,MPRT-TRD-VL,24268462536.4
+A,VNM,WLD,UNCTAD-SoP2,MPRT-TRD-VL,Annual,Vietnam,World,Intermediate goods,Import Trade Value (US$ Thousand),2018,75835480.0761699,MPRT-TRD-VL,75835480076.16989
+A,VNM,WLD,UNCTAD-SoP3,MPRT-TRD-VL,Annual,Vietnam,World,Consumer goods,Import Trade Value (US$ Thousand),2018,37416066.76165,MPRT-TRD-VL,37416066761.65
+A,VNM,WLD,UNCTAD-SoP4,MPRT-TRD-VL,Annual,Vietnam,World,Capital goods,Import Trade Value (US$ Thousand),2018,96088894.88016,MPRT-TRD-VL,96088894880.16
+A,VNM,WLD,01-05_Animal,XPRT-TRD-VL,Annual,Vietnam,World,Animal,Export Trade Value (US$ Thousand),2022,7995718.705418,XPRT-TRD-VL,7995718705.418
+A,VNM,WLD,06-15_Vegetable,XPRT-TRD-VL,Annual,Vietnam,World,Vegetable,Export Trade Value (US$ Thousand),2022,15372765.910671,XPRT-TRD-VL,15372765910.671
+A,VNM,WLD,16-24_FoodProd,XPRT-TRD-VL,Annual,Vietnam,World,Food Products,Export Trade Value (US$ Thousand),2022,8497811.866672,XPRT-TRD-VL,8497811866.672
+A,VNM,WLD,25-26_Minerals,XPRT-TRD-VL,Annual,Vietnam,World,Minerals,Export Trade Value (US$ Thousand),2022,1754320.089003,XPRT-TRD-VL,1754320089.003
+A,VNM,WLD,27-27_Fuels,XPRT-TRD-VL,Annual,Vietnam,World,Fuels,Export Trade Value (US$ Thousand),2022,4330294.484756,XPRT-TRD-VL,4330294484.7560005
+A,VNM,WLD,28-38_Chemicals,XPRT-TRD-VL,Annual,Vietnam,World,Chemicals,Export Trade Value (US$ Thousand),2022,7513595.682525,XPRT-TRD-VL,7513595682.525
+A,VNM,WLD,39-40_PlastiRub,XPRT-TRD-VL,Annual,Vietnam,World,Plastic or Rubber,Export Trade Value (US$ Thousand),2022,14525854.723694,XPRT-TRD-VL,14525854723.694
+A,VNM,WLD,41-43_HidesSkin,XPRT-TRD-VL,Annual,Vietnam,World,Hides and Skins,Export Trade Value (US$ Thousand),2022,3927102.517882,XPRT-TRD-VL,3927102517.882
+A,VNM,WLD,44-49_Wood,XPRT-TRD-VL,Annual,Vietnam,World,Wood,Export Trade Value (US$ Thousand),2022,8384718.52726,XPRT-TRD-VL,8384718527.26
+A,VNM,WLD,50-63_TextCloth,XPRT-TRD-VL,Annual,Vietnam,World,Textiles and Clothing,Export Trade Value (US$ Thousand),2022,45427901.371504,XPRT-TRD-VL,45427901371.504
+A,VNM,WLD,64-67_Footwear,XPRT-TRD-VL,Annual,Vietnam,World,Footwear,Export Trade Value (US$ Thousand),2022,25426105.599612,XPRT-TRD-VL,25426105599.612
+A,VNM,WLD,68-71_StoneGlas,XPRT-TRD-VL,Annual,Vietnam,World,Stone and Glass,Export Trade Value (US$ Thousand),2022,3559099.689211,XPRT-TRD-VL,3559099689.2110004
+A,VNM,WLD,72-83_Metals,XPRT-TRD-VL,Annual,Vietnam,World,Metals,Export Trade Value (US$ Thousand),2022,19580683.879445,XPRT-TRD-VL,19580683879.445
+A,VNM,WLD,84-85_MachElec,XPRT-TRD-VL,Annual,Vietnam,World,Mach and Elec,Export Trade Value (US$ Thousand),2022,169774480.580226,XPRT-TRD-VL,169774480580.226
+A,VNM,WLD,86-89_Transport,XPRT-TRD-VL,Annual,Vietnam,World,Transportation,Export Trade Value (US$ Thousand),2022,6278582.76552,XPRT-TRD-VL,6278582765.5199995
+A,VNM,WLD,90-99_Miscellan,XPRT-TRD-VL,Annual,Vietnam,World,Miscellaneous,Export Trade Value (US$ Thousand),2022,28560121.045594,XPRT-TRD-VL,28560121045.593998
+A,VNM,WLD,AgrRaw,XPRT-TRD-VL,Annual,Vietnam,World,Agricultural Raw Materials,Export Trade Value (US$ Thousand),2022,5611981.318136,XPRT-TRD-VL,5611981318.136
+A,VNM,WLD,Chemical,XPRT-TRD-VL,Annual,Vietnam,World,Chemical,Export Trade Value (US$ Thousand),2022,10918089.798053,XPRT-TRD-VL,10918089798.053
+A,VNM,WLD,Food,XPRT-TRD-VL,Annual,Vietnam,World,Food,Export Trade Value (US$ Thousand),2022,30274063.813235,XPRT-TRD-VL,30274063813.235
+A,VNM,WLD,Fuels,XPRT-TRD-VL,Annual,Vietnam,World,Fuel,Export Trade Value (US$ Thousand),2022,4337341.037333,XPRT-TRD-VL,4337341037.333
+A,VNM,WLD,manuf,XPRT-TRD-VL,Annual,Vietnam,World,Manufactures,Export Trade Value (US$ Thousand),2022,320672028.687275,XPRT-TRD-VL,320672028687.27496
+A,VNM,WLD,OresMtls,XPRT-TRD-VL,Annual,Vietnam,World,Ores and Metals,Export Trade Value (US$ Thousand),2022,4272626.061531,XPRT-TRD-VL,4272626061.5309997
+A,VNM,WLD,Textiles,XPRT-TRD-VL,Annual,Vietnam,World,Textiles,Export Trade Value (US$ Thousand),2022,46207790.239892,XPRT-TRD-VL,46207790239.892
+A,VNM,WLD,Transp,XPRT-TRD-VL,Annual,Vietnam,World,Machinery and Transport Equipment,Export Trade Value (US$ Thousand),2022,176891520.0917,XPRT-TRD-VL,176891520091.69998
+A,VNM,WLD,UNCTAD-SoP1,XPRT-TRD-VL,Annual,Vietnam,World,Raw materials,Export Trade Value (US$ Thousand),2022,23564652.86574,XPRT-TRD-VL,23564652865.74
+A,VNM,WLD,UNCTAD-SoP2,XPRT-TRD-VL,Annual,Vietnam,World,Intermediate goods,Export Trade Value (US$ Thousand),2022,49358444.705307,XPRT-TRD-VL,49358444705.307
+A,VNM,WLD,UNCTAD-SoP3,XPRT-TRD-VL,Annual,Vietnam,World,Consumer goods,Export Trade Value (US$ Thousand),2022,130395386.917108,XPRT-TRD-VL,130395386917.108
+A,VNM,WLD,UNCTAD-SoP4,XPRT-TRD-VL,Annual,Vietnam,World,Capital goods,Export Trade Value (US$ Thousand),2022,161880139.710268,XPRT-TRD-VL,161880139710.268
+A,VNM,WLD,01-05_Animal,MPRT-TRD-VL,Annual,Vietnam,World,Animal,Import Trade Value (US$ Thousand),2022,5489254.162153,MPRT-TRD-VL,5489254162.153
+A,VNM,WLD,06-15_Vegetable,MPRT-TRD-VL,Annual,Vietnam,World,Vegetable,Import Trade Value (US$ Thousand),2022,15744238.50445,MPRT-TRD-VL,15744238504.45
+A,VNM,WLD,16-24_FoodProd,MPRT-TRD-VL,Annual,Vietnam,World,Food Products,Import Trade Value (US$ Thousand),2022,10151789.931021,MPRT-TRD-VL,10151789931.021
+A,VNM,WLD,25-26_Minerals,MPRT-TRD-VL,Annual,Vietnam,World,Minerals,Import Trade Value (US$ Thousand),2022,2683475.72839,MPRT-TRD-VL,2683475728.39
+A,VNM,WLD,27-27_Fuels,MPRT-TRD-VL,Annual,Vietnam,World,Fuels,Import Trade Value (US$ Thousand),2022,26884109.704882,MPRT-TRD-VL,26884109704.882
+A,VNM,WLD,28-38_Chemicals,MPRT-TRD-VL,Annual,Vietnam,World,Chemicals,Import Trade Value (US$ Thousand),2022,24772484.621961,MPRT-TRD-VL,24772484621.961002
+A,VNM,WLD,39-40_PlastiRub,MPRT-TRD-VL,Annual,Vietnam,World,Plastic or Rubber,Import Trade Value (US$ Thousand),2022,26262753.18801,MPRT-TRD-VL,26262753188.01
+A,VNM,WLD,41-43_HidesSkin,MPRT-TRD-VL,Annual,Vietnam,World,Hides and Skins,Import Trade Value (US$ Thousand),2022,2134421.534075,MPRT-TRD-VL,2134421534.0749998
+A,VNM,WLD,44-49_Wood,MPRT-TRD-VL,Annual,Vietnam,World,Wood,Import Trade Value (US$ Thousand),2022,6951633.264016,MPRT-TRD-VL,6951633264.016
+A,VNM,WLD,50-63_TextCloth,MPRT-TRD-VL,Annual,Vietnam,World,Textiles and Clothing,Import Trade Value (US$ Thousand),2022,24086950.196346,MPRT-TRD-VL,24086950196.346
+A,VNM,WLD,64-67_Footwear,MPRT-TRD-VL,Annual,Vietnam,World,Footwear,Import Trade Value (US$ Thousand),2022,1771194.926166,MPRT-TRD-VL,1771194926.1660001
+A,VNM,WLD,68-71_StoneGlas,MPRT-TRD-VL,Annual,Vietnam,World,Stone and Glass,Import Trade Value (US$ Thousand),2022,4142708.124426,MPRT-TRD-VL,4142708124.4259996
+A,VNM,WLD,72-83_Metals,MPRT-TRD-VL,Annual,Vietnam,World,Metals,Import Trade Value (US$ Thousand),2022,33477101.816037,MPRT-TRD-VL,33477101816.037
+A,VNM,WLD,84-85_MachElec,MPRT-TRD-VL,Annual,Vietnam,World,Mach and Elec,Import Trade Value (US$ Thousand),2022,148330729.68704,MPRT-TRD-VL,148330729687.04
+A,VNM,WLD,86-89_Transport,MPRT-TRD-VL,Annual,Vietnam,World,Transportation,Import Trade Value (US$ Thousand),2022,9269421.408385,MPRT-TRD-VL,9269421408.384998
+A,VNM,WLD,90-99_Miscellan,MPRT-TRD-VL,Annual,Vietnam,World,Miscellaneous,Import Trade Value (US$ Thousand),2022,16636045.747797,MPRT-TRD-VL,16636045747.796999
+A,VNM,WLD,AgrRaw,MPRT-TRD-VL,Annual,Vietnam,World,Agricultural Raw Materials,Import Trade Value (US$ Thousand),2022,8892481.930591,MPRT-TRD-VL,8892481930.591
+A,VNM,WLD,Chemical,MPRT-TRD-VL,Annual,Vietnam,World,Chemical,Import Trade Value (US$ Thousand),2022,40685842.856157,MPRT-TRD-VL,40685842856.157
+A,VNM,WLD,Food,MPRT-TRD-VL,Annual,Vietnam,World,Food,Import Trade Value (US$ Thousand),2022,30404519.983868,MPRT-TRD-VL,30404519983.868
+A,VNM,WLD,Fuels,MPRT-TRD-VL,Annual,Vietnam,World,Fuel,Import Trade Value (US$ Thousand),2022,26943905.857775,MPRT-TRD-VL,26943905857.774998
+A,VNM,WLD,manuf,MPRT-TRD-VL,Annual,Vietnam,World,Manufactures,Import Trade Value (US$ Thousand),2022,271686361.439961,MPRT-TRD-VL,271686361439.96103
+A,VNM,WLD,OresMtls,MPRT-TRD-VL,Annual,Vietnam,World,Ores and Metals,Import Trade Value (US$ Thousand),2022,14208299.34804,MPRT-TRD-VL,14208299348.039999
+A,VNM,WLD,Textiles,MPRT-TRD-VL,Annual,Vietnam,World,Textiles,Import Trade Value (US$ Thousand),2022,24603562.182255,MPRT-TRD-VL,24603562182.255
+A,VNM,WLD,Transp,MPRT-TRD-VL,Annual,Vietnam,World,Machinery and Transport Equipment,Import Trade Value (US$ Thousand),2022,158275825.136188,MPRT-TRD-VL,158275825136.188
+A,VNM,WLD,UNCTAD-SoP1,MPRT-TRD-VL,Annual,Vietnam,World,Raw materials,Import Trade Value (US$ Thousand),2022,44156709.563849,MPRT-TRD-VL,44156709563.849
+A,VNM,WLD,UNCTAD-SoP2,MPRT-TRD-VL,Annual,Vietnam,World,Intermediate goods,Import Trade Value (US$ Thousand),2022,100340392.64629,MPRT-TRD-VL,100340392646.29001
+A,VNM,WLD,UNCTAD-SoP3,MPRT-TRD-VL,Annual,Vietnam,World,Consumer goods,Import Trade Value (US$ Thousand),2022,55711126.207026,MPRT-TRD-VL,55711126207.026
+A,VNM,WLD,UNCTAD-SoP4,MPRT-TRD-VL,Annual,Vietnam,World,Capital goods,Import Trade Value (US$ Thousand),2022,152199790.998989,MPRT-TRD-VL,152199790998.98898
+A,VNM,WLD,01-05_Animal,XPRT-TRD-VL,Annual,Vietnam,World,Animal,Export Trade Value (US$ Thousand),2023,6601795.852351,XPRT-TRD-VL,6601795852.351
+A,VNM,WLD,06-15_Vegetable,XPRT-TRD-VL,Annual,Vietnam,World,Vegetable,Export Trade Value (US$ Thousand),2023,19120003.941547,XPRT-TRD-VL,19120003941.546997
+A,VNM,WLD,16-24_FoodProd,XPRT-TRD-VL,Annual,Vietnam,World,Food Products,Export Trade Value (US$ Thousand),2023,8753260.468,XPRT-TRD-VL,8753260468.0
+A,VNM,WLD,25-26_Minerals,XPRT-TRD-VL,Annual,Vietnam,World,Minerals,Export Trade Value (US$ Thousand),2023,1676162.441139,XPRT-TRD-VL,1676162441.139
+A,VNM,WLD,27-27_Fuels,XPRT-TRD-VL,Annual,Vietnam,World,Fuels,Export Trade Value (US$ Thousand),2023,3367457.162036,XPRT-TRD-VL,3367457162.036
+A,VNM,WLD,28-38_Chemicals,XPRT-TRD-VL,Annual,Vietnam,World,Chemicals,Export Trade Value (US$ Thousand),2023,6410718.613771,XPRT-TRD-VL,6410718613.771
+A,VNM,WLD,39-40_PlastiRub,XPRT-TRD-VL,Annual,Vietnam,World,Plastic or Rubber,Export Trade Value (US$ Thousand),2023,13765246.396996,XPRT-TRD-VL,13765246396.996
+A,VNM,WLD,41-43_HidesSkin,XPRT-TRD-VL,Annual,Vietnam,World,Hides and Skins,Export Trade Value (US$ Thousand),2023,3617308.326165,XPRT-TRD-VL,3617308326.165
+A,VNM,WLD,44-49_Wood,XPRT-TRD-VL,Annual,Vietnam,World,Wood,Export Trade Value (US$ Thousand),2023,7768369.515137,XPRT-TRD-VL,7768369515.137
+A,VNM,WLD,50-63_TextCloth,XPRT-TRD-VL,Annual,Vietnam,World,Textiles and Clothing,Export Trade Value (US$ Thousand),2023,40319954.353153,XPRT-TRD-VL,40319954353.153
+A,VNM,WLD,64-67_Footwear,XPRT-TRD-VL,Annual,Vietnam,World,Footwear,Export Trade Value (US$ Thousand),2023,21579947.468109,XPRT-TRD-VL,21579947468.109
+A,VNM,WLD,68-71_StoneGlas,XPRT-TRD-VL,Annual,Vietnam,World,Stone and Glass,Export Trade Value (US$ Thousand),2023,3192472.698061,XPRT-TRD-VL,3192472698.061
+A,VNM,WLD,72-83_Metals,XPRT-TRD-VL,Annual,Vietnam,World,Metals,Export Trade Value (US$ Thousand),2023,18405493.025787,XPRT-TRD-VL,18405493025.787
+A,VNM,WLD,84-85_MachElec,XPRT-TRD-VL,Annual,Vietnam,World,Mach and Elec,Export Trade Value (US$ Thousand),2023,164981929.461462,XPRT-TRD-VL,164981929461.462
+A,VNM,WLD,86-89_Transport,XPRT-TRD-VL,Annual,Vietnam,World,Transportation,Export Trade Value (US$ Thousand),2023,6671283.07578,XPRT-TRD-VL,6671283075.78
+A,VNM,WLD,90-99_Miscellan,XPRT-TRD-VL,Annual,Vietnam,World,Miscellaneous,Export Trade Value (US$ Thousand),2023,26846110.496505,XPRT-TRD-VL,26846110496.505
+A,VNM,WLD,AgrRaw,XPRT-TRD-VL,Annual,Vietnam,World,Agricultural Raw Materials,Export Trade Value (US$ Thousand),2023,4629069.206538,XPRT-TRD-VL,4629069206.538
+A,VNM,WLD,Chemical,XPRT-TRD-VL,Annual,Vietnam,World,Chemical,Export Trade Value (US$ Thousand),2023,9470528.81851,XPRT-TRD-VL,9470528818.51
+A,VNM,WLD,Food,XPRT-TRD-VL,Annual,Vietnam,World,Food,Export Trade Value (US$ Thousand),2023,32990633.090057,XPRT-TRD-VL,32990633090.057
+A,VNM,WLD,Fuels,XPRT-TRD-VL,Annual,Vietnam,World,Fuel,Export Trade Value (US$ Thousand),2023,3371953.822464,XPRT-TRD-VL,3371953822.4639997
+A,VNM,WLD,manuf,XPRT-TRD-VL,Annual,Vietnam,World,Manufactures,Export Trade Value (US$ Thousand),2023,302222818.540393,XPRT-TRD-VL,302222818540.393
+A,VNM,WLD,OresMtls,XPRT-TRD-VL,Annual,Vietnam,World,Ores and Metals,Export Trade Value (US$ Thousand),2023,3841921.388388,XPRT-TRD-VL,3841921388.388
+A,VNM,WLD,Textiles,XPRT-TRD-VL,Annual,Vietnam,World,Textiles,Export Trade Value (US$ Thousand),2023,40977794.89825,XPRT-TRD-VL,40977794898.25
+A,VNM,WLD,Transp,XPRT-TRD-VL,Annual,Vietnam,World,Machinery and Transport Equipment,Export Trade Value (US$ Thousand),2023,153238924.958264,XPRT-TRD-VL,153238924958.264
+A,VNM,WLD,UNCTAD-SoP1,XPRT-TRD-VL,Annual,Vietnam,World,Raw materials,Export Trade Value (US$ Thousand),2023,23292388.550796,XPRT-TRD-VL,23292388550.795998
+A,VNM,WLD,UNCTAD-SoP2,XPRT-TRD-VL,Annual,Vietnam,World,Intermediate goods,Export Trade Value (US$ Thousand),2023,45204646.666969,XPRT-TRD-VL,45204646666.969
+A,VNM,WLD,UNCTAD-SoP3,XPRT-TRD-VL,Annual,Vietnam,World,Consumer goods,Export Trade Value (US$ Thousand),2023,121448791.236486,XPRT-TRD-VL,121448791236.48601
+A,VNM,WLD,UNCTAD-SoP4,XPRT-TRD-VL,Annual,Vietnam,World,Capital goods,Export Trade Value (US$ Thousand),2023,157147867.684621,XPRT-TRD-VL,157147867684.621
+A,VNM,WLD,01-05_Animal,MPRT-TRD-VL,Annual,Vietnam,World,Animal,Import Trade Value (US$ Thousand),2023,5244343.171643,MPRT-TRD-VL,5244343171.643
+A,VNM,WLD,06-15_Vegetable,MPRT-TRD-VL,Annual,Vietnam,World,Vegetable,Import Trade Value (US$ Thousand),2023,14968383.543698,MPRT-TRD-VL,14968383543.698
+A,VNM,WLD,16-24_FoodProd,MPRT-TRD-VL,Annual,Vietnam,World,Food Products,Import Trade Value (US$ Thousand),2023,9221905.452805,MPRT-TRD-VL,9221905452.805
+A,VNM,WLD,25-26_Minerals,MPRT-TRD-VL,Annual,Vietnam,World,Minerals,Import Trade Value (US$ Thousand),2023,2491500.68766,MPRT-TRD-VL,2491500687.66
+A,VNM,WLD,27-27_Fuels,MPRT-TRD-VL,Annual,Vietnam,World,Fuels,Import Trade Value (US$ Thousand),2023,25685316.504324,MPRT-TRD-VL,25685316504.324
+A,VNM,WLD,28-38_Chemicals,MPRT-TRD-VL,Annual,Vietnam,World,Chemicals,Import Trade Value (US$ Thousand),2023,22461220.769335,MPRT-TRD-VL,22461220769.335003
+A,VNM,WLD,39-40_PlastiRub,MPRT-TRD-VL,Annual,Vietnam,World,Plastic or Rubber,Import Trade Value (US$ Thousand),2023,21418529.100067,MPRT-TRD-VL,21418529100.067
+A,VNM,WLD,41-43_HidesSkin,MPRT-TRD-VL,Annual,Vietnam,World,Hides and Skins,Import Trade Value (US$ Thousand),2023,2011649.948934,MPRT-TRD-VL,2011649948.934
+A,VNM,WLD,44-49_Wood,MPRT-TRD-VL,Annual,Vietnam,World,Wood,Import Trade Value (US$ Thousand),2023,5934521.954661,MPRT-TRD-VL,5934521954.660999
+A,VNM,WLD,50-63_TextCloth,MPRT-TRD-VL,Annual,Vietnam,World,Textiles and Clothing,Import Trade Value (US$ Thousand),2023,20668969.291387,MPRT-TRD-VL,20668969291.387
+A,VNM,WLD,64-67_Footwear,MPRT-TRD-VL,Annual,Vietnam,World,Footwear,Import Trade Value (US$ Thousand),2023,1344297.464046,MPRT-TRD-VL,1344297464.046
+A,VNM,WLD,68-71_StoneGlas,MPRT-TRD-VL,Annual,Vietnam,World,Stone and Glass,Import Trade Value (US$ Thousand),2023,3587455.525959,MPRT-TRD-VL,3587455525.959
+A,VNM,WLD,72-83_Metals,MPRT-TRD-VL,Annual,Vietnam,World,Metals,Import Trade Value (US$ Thousand),2023,30139186.203914,MPRT-TRD-VL,30139186203.914
+A,VNM,WLD,84-85_MachElec,MPRT-TRD-VL,Annual,Vietnam,World,Mach and Elec,Import Trade Value (US$ Thousand),2023,135988317.209389,MPRT-TRD-VL,135988317209.389
+A,VNM,WLD,86-89_Transport,MPRT-TRD-VL,Annual,Vietnam,World,Transportation,Import Trade Value (US$ Thousand),2023,6836577.704754,MPRT-TRD-VL,6836577704.754
+A,VNM,WLD,90-99_Miscellan,MPRT-TRD-VL,Annual,Vietnam,World,Miscellaneous,Import Trade Value (US$ Thousand),2023,17441514.666424,MPRT-TRD-VL,17441514666.424
+A,VNM,WLD,AgrRaw,MPRT-TRD-VL,Annual,Vietnam,World,Agricultural Raw Materials,Import Trade Value (US$ Thousand),2023,6692016.919721,MPRT-TRD-VL,6692016919.721
+A,VNM,WLD,Chemical,MPRT-TRD-VL,Annual,Vietnam,World,Chemical,Import Trade Value (US$ Thousand),2023,35002771.447415,MPRT-TRD-VL,35002771447.415
+A,VNM,WLD,Food,MPRT-TRD-VL,Annual,Vietnam,World,Food,Import Trade Value (US$ Thousand),2023,28559895.079179,MPRT-TRD-VL,28559895079.179
+A,VNM,WLD,Fuels,MPRT-TRD-VL,Annual,Vietnam,World,Fuel,Import Trade Value (US$ Thousand),2023,25737522.914357,MPRT-TRD-VL,25737522914.357
+A,VNM,WLD,manuf,MPRT-TRD-VL,Annual,Vietnam,World,Manufactures,Import Trade Value (US$ Thousand),2023,244694956.142637,MPRT-TRD-VL,244694956142.63702
+A,VNM,WLD,OresMtls,MPRT-TRD-VL,Annual,Vietnam,World,Ores and Metals,Import Trade Value (US$ Thousand),2023,12165103.879334,MPRT-TRD-VL,12165103879.334002
+A,VNM,WLD,Textiles,MPRT-TRD-VL,Annual,Vietnam,World,Textiles,Import Trade Value (US$ Thousand),2023,21130717.086161,MPRT-TRD-VL,21130717086.161
+A,VNM,WLD,Transp,MPRT-TRD-VL,Annual,Vietnam,World,Machinery and Transport Equipment,Import Trade Value (US$ Thousand),2023,127021769.837019,MPRT-TRD-VL,127021769837.019
+A,VNM,WLD,UNCTAD-SoP1,MPRT-TRD-VL,Annual,Vietnam,World,Raw materials,Import Trade Value (US$ Thousand),2023,40562150.053774,MPRT-TRD-VL,40562150053.774
+A,VNM,WLD,UNCTAD-SoP2,MPRT-TRD-VL,Annual,Vietnam,World,Intermediate goods,Import Trade Value (US$ Thousand),2023,86653669.159352,MPRT-TRD-VL,86653669159.352
+A,VNM,WLD,UNCTAD-SoP3,MPRT-TRD-VL,Annual,Vietnam,World,Consumer goods,Import Trade Value (US$ Thousand),2023,51710769.4899419,MPRT-TRD-VL,51710769489.9419
+A,VNM,WLD,UNCTAD-SoP4,MPRT-TRD-VL,Annual,Vietnam,World,Capital goods,Import Trade Value (US$ Thousand),2023,139203271.525228,MPRT-TRD-VL,139203271525.228

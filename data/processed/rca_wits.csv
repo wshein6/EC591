@@ -1,0 +1,871 @@
+iso3,country,year,product_code,product_name,rca,rsca
+VNM,Vietnam,2010,01-05_Animal,Animal,2.79,0.47229551451187335
+VNM,Vietnam,2010,06-15_Vegetable,Vegetable,2.98,0.49748743718592964
+VNM,Vietnam,2010,16-24_FoodProd,Food Products,0.75,-0.14285714285714285
+VNM,Vietnam,2010,25-26_Minerals,Minerals,0.56,-0.282051282051282
+VNM,Vietnam,2010,27-27_Fuels,Fuels,0.64,-0.2195121951219512
+VNM,Vietnam,2010,28-38_Chemicals,Chemicals,0.17,-0.7094017094017094
+VNM,Vietnam,2010,39-40_PlastiRub,Plastic or Rubber,0.92,-0.04166666666666665
+VNM,Vietnam,2010,41-43_HidesSkin,Hides and Skins,3.2,0.5238095238095238
+VNM,Vietnam,2010,44-49_Wood,Wood,0.81,-0.1049723756906077
+VNM,Vietnam,2010,50-63_TextCloth,Textiles and Clothing,4.67,0.6472663139329806
+VNM,Vietnam,2010,64-67_Footwear,Footwear,14.47,0.8707175177763413
+VNM,Vietnam,2010,68-71_StoneGlas,Stone and Glass,1.34,0.14529914529914534
+VNM,Vietnam,2010,72-83_Metals,Metals,0.44,-0.38888888888888895
+VNM,Vietnam,2010,84-85_MachElec,Mach and Elec,0.66,-0.2048192771084337
+VNM,Vietnam,2010,86-89_Transport,Transportation,0.17,-0.7094017094017094
+VNM,Vietnam,2010,90-99_Miscellan,Miscellaneous,0.95,-0.025641025641025664
+VNM,Vietnam,2010,AgrRaw,Agricultural Raw Materials,1.88,0.3055555555555555
+VNM,Vietnam,2010,Chemical,Chemical,0.17,-0.7094017094017094
+VNM,Vietnam,2010,Food,Food,2.16,0.3670886075949367
+VNM,Vietnam,2010,Fuels,Fuel,0.63,-0.22699386503067487
+VNM,Vietnam,2010,manuf,Manufactures,1.04,0.01960784313725492
+VNM,Vietnam,2010,OresMtls,Ores and Metals,0.3,-0.5384615384615384
+VNM,Vietnam,2010,Textiles,Textiles,4.57,0.6409335727109515
+VNM,Vietnam,2010,Total,All Products,1.0,0.0
+VNM,Vietnam,2010,Transp,Machinery and Transport Equipment,0.53,-0.3071895424836601
+VNM,Vietnam,2010,UNCTAD-SoP1,Raw materials,1.41,0.17012448132780078
+VNM,Vietnam,2010,UNCTAD-SoP2,Intermediate goods,0.5,-0.3333333333333333
+VNM,Vietnam,2010,UNCTAD-SoP3,Consumer goods,1.71,0.26199261992619927
+VNM,Vietnam,2010,UNCTAD-SoP4,Capital goods,0.53,-0.3071895424836601
+VNM,Vietnam,2013,01-05_Animal,Animal,1.7,0.25925925925925924
+VNM,Vietnam,2013,06-15_Vegetable,Vegetable,1.97,0.3265993265993266
+VNM,Vietnam,2013,16-24_FoodProd,Food Products,0.63,-0.22699386503067487
+VNM,Vietnam,2013,25-26_Minerals,Minerals,0.8,-0.11111111111111108
+VNM,Vietnam,2013,27-27_Fuels,Fuels,0.34,-0.49253731343283574
+VNM,Vietnam,2013,28-38_Chemicals,Chemicals,0.16,-0.7241379310344828
+VNM,Vietnam,2013,39-40_PlastiRub,Plastic or Rubber,0.77,-0.12994350282485875
+VNM,Vietnam,2013,41-43_HidesSkin,Hides and Skins,3.0,0.5
+VNM,Vietnam,2013,44-49_Wood,Wood,0.94,-0.03092783505154642
+VNM,Vietnam,2013,50-63_TextCloth,Textiles and Clothing,4.24,0.6183206106870229
+VNM,Vietnam,2013,64-67_Footwear,Footwear,11.19,0.8359310910582445
+VNM,Vietnam,2013,68-71_StoneGlas,Stone and Glass,0.31,-0.5267175572519084
+VNM,Vietnam,2013,72-83_Metals,Metals,0.44,-0.38888888888888895
+VNM,Vietnam,2013,84-85_MachElec,Mach and Elec,1.54,0.2125984251968504
+VNM,Vietnam,2013,86-89_Transport,Transportation,0.13,-0.7699115044247788
+VNM,Vietnam,2013,90-99_Miscellan,Miscellaneous,0.75,-0.14285714285714285
+VNM,Vietnam,2013,AgrRaw,Agricultural Raw Materials,1.77,0.2779783393501805
+VNM,Vietnam,2013,Chemical,Chemical,0.18,-0.6949152542372882
+VNM,Vietnam,2013,Food,Food,1.44,0.180327868852459
+VNM,Vietnam,2013,Fuels,Fuel,0.34,-0.49253731343283574
+VNM,Vietnam,2013,manuf,Manufactures,1.23,0.10313901345291479
+VNM,Vietnam,2013,OresMtls,Ores and Metals,0.27,-0.5748031496062992
+VNM,Vietnam,2013,Textiles,Textiles,4.14,0.6108949416342412
+VNM,Vietnam,2013,Total,All Products,1.0,0.0
+VNM,Vietnam,2013,Transp,Machinery and Transport Equipment,1.16,0.07407407407407403
+VNM,Vietnam,2013,UNCTAD-SoP1,Raw materials,0.94,-0.03092783505154642
+VNM,Vietnam,2013,UNCTAD-SoP2,Intermediate goods,0.47,-0.36054421768707484
+VNM,Vietnam,2013,UNCTAD-SoP3,Consumer goods,1.26,0.11504424778761063
+VNM,Vietnam,2013,UNCTAD-SoP4,Capital goods,1.23,0.10313901345291479
+VNM,Vietnam,2018,01-05_Animal,Animal,1.01,0.004975124378109458
+VNM,Vietnam,2018,06-15_Vegetable,Vegetable,1.29,0.12663755458515286
+VNM,Vietnam,2018,16-24_FoodProd,Food Products,0.59,-0.25786163522012584
+VNM,Vietnam,2018,25-26_Minerals,Minerals,0.41,-0.41843971631205684
+VNM,Vietnam,2018,27-27_Fuels,Fuels,0.1,-0.8181818181818181
+VNM,Vietnam,2018,28-38_Chemicals,Chemicals,0.16,-0.7241379310344828
+VNM,Vietnam,2018,39-40_PlastiRub,Plastic or Rubber,0.63,-0.22699386503067487
+VNM,Vietnam,2018,41-43_HidesSkin,Hides and Skins,2.85,0.4805194805194805
+VNM,Vietnam,2018,44-49_Wood,Wood,0.73,-0.15606936416184972
+VNM,Vietnam,2018,50-63_TextCloth,Textiles and Clothing,3.54,0.5594713656387665
+VNM,Vietnam,2018,64-67_Footwear,Footwear,9.59,0.8111425873465533
+VNM,Vietnam,2018,68-71_StoneGlas,Stone and Glass,0.21,-0.6528925619834711
+VNM,Vietnam,2018,72-83_Metals,Metals,0.51,-0.32450331125827814
+VNM,Vietnam,2018,84-85_MachElec,Mach and Elec,1.68,0.2537313432835821
+VNM,Vietnam,2018,86-89_Transport,Transportation,0.13,-0.7699115044247788
+VNM,Vietnam,2018,90-99_Miscellan,Miscellaneous,1.34,0.14529914529914534
+VNM,Vietnam,2018,AgrRaw,Agricultural Raw Materials,0.99,-0.005025125628140708
+VNM,Vietnam,2018,Chemical,Chemical,0.16,-0.7241379310344828
+VNM,Vietnam,2018,Food,Food,0.99,-0.005025125628140708
+VNM,Vietnam,2018,Fuels,Fuel,0.1,-0.8181818181818181
+VNM,Vietnam,2018,manuf,Manufactures,1.22,0.0990990990990991
+VNM,Vietnam,2018,OresMtls,Ores and Metals,0.25,-0.6
+VNM,Vietnam,2018,Textiles,Textiles,3.45,0.550561797752809
+VNM,Vietnam,2018,Total,All Products,1.0,0.0
+VNM,Vietnam,2018,Transp,Machinery and Transport Equipment,1.27,0.11894273127753305
+VNM,Vietnam,2018,UNCTAD-SoP1,Raw materials,0.5,-0.3333333333333333
+VNM,Vietnam,2018,UNCTAD-SoP2,Intermediate goods,0.47,-0.36054421768707484
+VNM,Vietnam,2018,UNCTAD-SoP3,Consumer goods,1.13,0.06103286384976521
+VNM,Vietnam,2018,UNCTAD-SoP4,Capital goods,1.37,0.15611814345991565
+VNM,Vietnam,2022,01-05_Animal,Animal,0.91,-0.04712041884816752
+VNM,Vietnam,2022,06-15_Vegetable,Vegetable,0.87,-0.06951871657754011
+VNM,Vietnam,2022,16-24_FoodProd,Food Products,0.6,-0.25
+VNM,Vietnam,2022,25-26_Minerals,Minerals,0.32,-0.515151515151515
+VNM,Vietnam,2022,27-27_Fuels,Fuels,0.05,-0.9047619047619047
+VNM,Vietnam,2022,28-38_Chemicals,Chemicals,0.17,-0.7094017094017094
+VNM,Vietnam,2022,39-40_PlastiRub,Plastic or Rubber,0.79,-0.11731843575418992
+VNM,Vietnam,2022,41-43_HidesSkin,Hides and Skins,2.63,0.4490358126721763
+VNM,Vietnam,2022,44-49_Wood,Wood,0.99,-0.005025125628140708
+VNM,Vietnam,2022,50-63_TextCloth,Textiles and Clothing,3.4,0.5454545454545454
+VNM,Vietnam,2022,64-67_Footwear,Footwear,9.21,0.8041136141038198
+VNM,Vietnam,2022,68-71_StoneGlas,Stone and Glass,0.2,-0.6666666666666667
+VNM,Vietnam,2022,72-83_Metals,Metals,0.62,-0.2345679012345679
+VNM,Vietnam,2022,84-85_MachElec,Mach and Elec,1.95,0.3220338983050847
+VNM,Vietnam,2022,86-89_Transport,Transportation,0.18,-0.6949152542372882
+VNM,Vietnam,2022,90-99_Miscellan,Miscellaneous,1.19,0.08675799086757989
+VNM,Vietnam,2022,AgrRaw,Agricultural Raw Materials,1.41,0.17012448132780078
+VNM,Vietnam,2022,Chemical,Chemical,0.19,-0.680672268907563
+VNM,Vietnam,2022,Food,Food,0.78,-0.12359550561797751
+VNM,Vietnam,2022,Fuels,Fuel,0.05,-0.9047619047619047
+VNM,Vietnam,2022,manuf,Manufactures,1.37,0.15611814345991565
+VNM,Vietnam,2022,OresMtls,Ores and Metals,0.23,-0.6260162601626017
+VNM,Vietnam,2022,Textiles,Textiles,3.3,0.5348837209302325
+VNM,Vietnam,2022,Total,All Products,1.0,0.0
+VNM,Vietnam,2022,Transp,Machinery and Transport Equipment,1.39,0.1631799163179916
+VNM,Vietnam,2022,UNCTAD-SoP1,Raw materials,0.37,-0.45985401459854014
+VNM,Vietnam,2022,UNCTAD-SoP2,Intermediate goods,0.48,-0.35135135135135137
+VNM,Vietnam,2022,UNCTAD-SoP3,Consumer goods,1.13,0.06103286384976521
+VNM,Vietnam,2022,UNCTAD-SoP4,Capital goods,1.6,0.23076923076923078
+VNM,Vietnam,2023,01-05_Animal,Animal,0.64,-0.2195121951219512
+VNM,Vietnam,2023,06-15_Vegetable,Vegetable,1.02,0.00990099009900991
+VNM,Vietnam,2023,16-24_FoodProd,Food Products,0.53,-0.3071895424836601
+VNM,Vietnam,2023,25-26_Minerals,Minerals,0.29,-0.5503875968992248
+VNM,Vietnam,2023,27-27_Fuels,Fuels,0.05,-0.9047619047619047
+VNM,Vietnam,2023,28-38_Chemicals,Chemicals,0.15,-0.7391304347826088
+VNM,Vietnam,2023,39-40_PlastiRub,Plastic or Rubber,0.76,-0.13636363636363635
+VNM,Vietnam,2023,41-43_HidesSkin,Hides and Skins,2.34,0.40119760479041916
+VNM,Vietnam,2023,44-49_Wood,Wood,1.0,0.0
+VNM,Vietnam,2023,50-63_TextCloth,Textiles and Clothing,3.24,0.5283018867924528
+VNM,Vietnam,2023,64-67_Footwear,Footwear,9.01,0.8001998001998002
+VNM,Vietnam,2023,68-71_StoneGlas,Stone and Glass,0.16,-0.7241379310344828
+VNM,Vietnam,2023,72-83_Metals,Metals,0.6,-0.25
+VNM,Vietnam,2023,84-85_MachElec,Mach and Elec,2.0,0.3333333333333333
+VNM,Vietnam,2023,86-89_Transport,Transportation,0.15,-0.7391304347826088
+VNM,Vietnam,2023,90-99_Miscellan,Miscellaneous,1.12,0.05660377358490571
+VNM,Vietnam,2023,AgrRaw,Agricultural Raw Materials,1.28,0.12280701754385964
+VNM,Vietnam,2023,Chemical,Chemical,0.17,-0.7094017094017094
+VNM,Vietnam,2023,Food,Food,0.76,-0.13636363636363635
+VNM,Vietnam,2023,Fuels,Fuel,0.05,-0.9047619047619047
+VNM,Vietnam,2023,manuf,Manufactures,1.32,0.13793103448275862
+VNM,Vietnam,2023,OresMtls,Ores and Metals,0.23,-0.6260162601626017
+VNM,Vietnam,2023,Textiles,Textiles,3.16,0.5192307692307693
+VNM,Vietnam,2023,Total,All Products,1.0,0.0
+VNM,Vietnam,2023,Transp,Machinery and Transport Equipment,1.37,0.15611814345991565
+VNM,Vietnam,2023,UNCTAD-SoP1,Raw materials,0.37,-0.45985401459854014
+VNM,Vietnam,2023,UNCTAD-SoP2,Intermediate goods,0.45,-0.37931034482758624
+VNM,Vietnam,2023,UNCTAD-SoP3,Consumer goods,1.05,0.02439024390243905
+VNM,Vietnam,2023,UNCTAD-SoP4,Capital goods,1.61,0.23371647509578544
+THA,Thailand,2010,01-05_Animal,Animal,0.9,-0.05263157894736841
+THA,Thailand,2010,06-15_Vegetable,Vegetable,1.4,0.16666666666666663
+THA,Thailand,2010,16-24_FoodProd,Food Products,2.15,0.36507936507936506
+THA,Thailand,2010,25-26_Minerals,Minerals,0.58,-0.2658227848101266
+THA,Thailand,2010,27-27_Fuels,Fuels,0.23,-0.6260162601626017
+THA,Thailand,2010,28-38_Chemicals,Chemicals,0.45,-0.37931034482758624
+THA,Thailand,2010,39-40_PlastiRub,Plastic or Rubber,2.59,0.4428969359331476
+THA,Thailand,2010,41-43_HidesSkin,Hides and Skins,0.74,-0.14942528735632185
+THA,Thailand,2010,44-49_Wood,Wood,0.62,-0.2345679012345679
+THA,Thailand,2010,50-63_TextCloth,Textiles and Clothing,0.93,-0.03626943005181344
+THA,Thailand,2010,64-67_Footwear,Footwear,0.64,-0.2195121951219512
+THA,Thailand,2010,68-71_StoneGlas,Stone and Glass,1.32,0.13793103448275862
+THA,Thailand,2010,72-83_Metals,Metals,0.46,-0.36986301369863017
+THA,Thailand,2010,84-85_MachElec,Mach and Elec,1.52,0.20634920634920637
+THA,Thailand,2010,86-89_Transport,Transportation,1.08,0.03846153846153849
+THA,Thailand,2010,90-99_Miscellan,Miscellaneous,0.54,-0.2987012987012987
+THA,Thailand,2010,AgrRaw,Agricultural Raw Materials,3.13,0.5157384987893462
+THA,Thailand,2010,Chemical,Chemical,0.73,-0.15606936416184972
+THA,Thailand,2010,Food,Food,1.55,0.21568627450980396
+THA,Thailand,2010,Fuels,Fuel,0.23,-0.6260162601626017
+THA,Thailand,2010,manuf,Manufactures,1.14,0.06542056074766352
+THA,Thailand,2010,OresMtls,Ores and Metals,0.3,-0.5384615384615384
+THA,Thailand,2010,Textiles,Textiles,1.03,0.01477832512315272
+THA,Thailand,2010,Total,All Products,1.0,0.0
+THA,Thailand,2010,Transp,Machinery and Transport Equipment,1.41,0.17012448132780078
+THA,Thailand,2010,UNCTAD-SoP1,Raw materials,0.53,-0.3071895424836601
+THA,Thailand,2010,UNCTAD-SoP2,Intermediate goods,0.83,-0.092896174863388
+THA,Thailand,2010,UNCTAD-SoP3,Consumer goods,0.97,-0.0152284263959391
+THA,Thailand,2010,UNCTAD-SoP4,Capital goods,1.44,0.180327868852459
+THA,Thailand,2013,01-05_Animal,Animal,0.64,-0.2195121951219512
+THA,Thailand,2013,06-15_Vegetable,Vegetable,1.41,0.17012448132780078
+THA,Thailand,2013,16-24_FoodProd,Food Products,2.24,0.3827160493827161
+THA,Thailand,2013,25-26_Minerals,Minerals,0.3,-0.5384615384615384
+THA,Thailand,2013,27-27_Fuels,Fuels,0.25,-0.6
+THA,Thailand,2013,28-38_Chemicals,Chemicals,0.6,-0.25
+THA,Thailand,2013,39-40_PlastiRub,Plastic or Rubber,2.93,0.4910941475826972
+THA,Thailand,2013,41-43_HidesSkin,Hides and Skins,0.86,-0.07526881720430109
+THA,Thailand,2013,44-49_Wood,Wood,0.75,-0.14285714285714285
+THA,Thailand,2013,50-63_TextCloth,Textiles and Clothing,0.85,-0.08108108108108109
+THA,Thailand,2013,64-67_Footwear,Footwear,0.51,-0.32450331125827814
+THA,Thailand,2013,68-71_StoneGlas,Stone and Glass,0.97,-0.0152284263959391
+THA,Thailand,2013,72-83_Metals,Metals,0.59,-0.25786163522012584
+THA,Thailand,2013,84-85_MachElec,Mach and Elec,1.43,0.17695473251028807
+THA,Thailand,2013,86-89_Transport,Transportation,1.27,0.11894273127753305
+THA,Thailand,2013,90-99_Miscellan,Miscellaneous,0.6,-0.25
+THA,Thailand,2013,AgrRaw,Agricultural Raw Materials,3.2,0.5238095238095238
+THA,Thailand,2013,Chemical,Chemical,0.95,-0.025641025641025664
+THA,Thailand,2013,Food,Food,1.52,0.20634920634920637
+THA,Thailand,2013,Fuels,Fuel,0.25,-0.6
+THA,Thailand,2013,manuf,Manufactures,1.19,0.08675799086757989
+THA,Thailand,2013,OresMtls,Ores and Metals,0.34,-0.49253731343283574
+THA,Thailand,2013,Textiles,Textiles,0.97,-0.0152284263959391
+THA,Thailand,2013,Total,All Products,1.0,0.0
+THA,Thailand,2013,Transp,Machinery and Transport Equipment,1.38,0.15966386554621845
+THA,Thailand,2013,UNCTAD-SoP1,Raw materials,0.49,-0.3422818791946309
+THA,Thailand,2013,UNCTAD-SoP2,Intermediate goods,0.93,-0.03626943005181344
+THA,Thailand,2013,UNCTAD-SoP3,Consumer goods,1.0,0.0
+THA,Thailand,2013,UNCTAD-SoP4,Capital goods,1.4,0.16666666666666663
+THA,Thailand,2018,01-05_Animal,Animal,0.57,-0.2738853503184714
+THA,Thailand,2018,06-15_Vegetable,Vegetable,1.57,0.22178988326848248
+THA,Thailand,2018,16-24_FoodProd,Food Products,2.19,0.3730407523510972
+THA,Thailand,2018,25-26_Minerals,Minerals,0.24,-0.6129032258064516
+THA,Thailand,2018,27-27_Fuels,Fuels,0.22,-0.639344262295082
+THA,Thailand,2018,28-38_Chemicals,Chemicals,0.51,-0.32450331125827814
+THA,Thailand,2018,39-40_PlastiRub,Plastic or Rubber,2.48,0.42528735632183906
+THA,Thailand,2018,41-43_HidesSkin,Hides and Skins,0.93,-0.03626943005181344
+THA,Thailand,2018,44-49_Wood,Wood,0.79,-0.11731843575418992
+THA,Thailand,2018,50-63_TextCloth,Textiles and Clothing,0.69,-0.18343195266272194
+THA,Thailand,2018,64-67_Footwear,Footwear,0.39,-0.4388489208633093
+THA,Thailand,2018,68-71_StoneGlas,Stone and Glass,1.01,0.004975124378109458
+THA,Thailand,2018,72-83_Metals,Metals,0.57,-0.2738853503184714
+THA,Thailand,2018,84-85_MachElec,Mach and Elec,1.38,0.15966386554621845
+THA,Thailand,2018,86-89_Transport,Transportation,1.22,0.0990990990990991
+THA,Thailand,2018,90-99_Miscellan,Miscellaneous,0.68,-0.19047619047619044
+THA,Thailand,2018,AgrRaw,Agricultural Raw Materials,2.24,0.3827160493827161
+THA,Thailand,2018,Chemical,Chemical,0.83,-0.092896174863388
+THA,Thailand,2018,Food,Food,1.56,0.21875000000000003
+THA,Thailand,2018,Fuels,Fuel,0.23,-0.6260162601626017
+THA,Thailand,2018,manuf,Manufactures,1.12,0.05660377358490571
+THA,Thailand,2018,OresMtls,Ores and Metals,0.39,-0.4388489208633093
+THA,Thailand,2018,Textiles,Textiles,0.79,-0.11731843575418992
+THA,Thailand,2018,Total,All Products,1.0,0.0
+THA,Thailand,2018,Transp,Machinery and Transport Equipment,1.32,0.13793103448275862
+THA,Thailand,2018,UNCTAD-SoP1,Raw materials,0.44,-0.38888888888888895
+THA,Thailand,2018,UNCTAD-SoP2,Intermediate goods,0.89,-0.05820105820105819
+THA,Thailand,2018,UNCTAD-SoP3,Consumer goods,0.96,-0.02040816326530614
+THA,Thailand,2018,UNCTAD-SoP4,Capital goods,1.38,0.15966386554621845
+THA,Thailand,2022,01-05_Animal,Animal,0.58,-0.2658227848101266
+THA,Thailand,2022,06-15_Vegetable,Vegetable,1.51,0.20318725099601595
+THA,Thailand,2022,16-24_FoodProd,Food Products,2.25,0.38461538461538464
+THA,Thailand,2022,25-26_Minerals,Minerals,0.2,-0.6666666666666667
+THA,Thailand,2022,27-27_Fuels,Fuels,0.15,-0.7391304347826088
+THA,Thailand,2022,28-38_Chemicals,Chemicals,0.44,-0.38888888888888895
+THA,Thailand,2022,39-40_PlastiRub,Plastic or Rubber,2.45,0.4202898550724638
+THA,Thailand,2022,41-43_HidesSkin,Hides and Skins,1.09,0.04306220095693784
+THA,Thailand,2022,44-49_Wood,Wood,0.82,-0.09890109890109894
+THA,Thailand,2022,50-63_TextCloth,Textiles and Clothing,0.68,-0.19047619047619044
+THA,Thailand,2022,64-67_Footwear,Footwear,0.34,-0.49253731343283574
+THA,Thailand,2022,68-71_StoneGlas,Stone and Glass,1.01,0.004975124378109458
+THA,Thailand,2022,72-83_Metals,Metals,0.7,-0.17647058823529416
+THA,Thailand,2022,84-85_MachElec,Mach and Elec,1.55,0.21568627450980396
+THA,Thailand,2022,86-89_Transport,Transportation,1.31,0.1341991341991342
+THA,Thailand,2022,90-99_Miscellan,Miscellaneous,0.68,-0.19047619047619044
+THA,Thailand,2022,AgrRaw,Agricultural Raw Materials,2.64,0.45054945054945056
+THA,Thailand,2022,Chemical,Chemical,0.72,-0.16279069767441862
+THA,Thailand,2022,Food,Food,1.55,0.21568627450980396
+THA,Thailand,2022,Fuels,Fuel,0.16,-0.7241379310344828
+THA,Thailand,2022,manuf,Manufactures,1.19,0.08675799086757989
+THA,Thailand,2022,OresMtls,Ores and Metals,0.56,-0.282051282051282
+THA,Thailand,2022,Textiles,Textiles,0.83,-0.092896174863388
+THA,Thailand,2022,Total,All Products,1.0,0.0
+THA,Thailand,2022,Transp,Machinery and Transport Equipment,1.49,0.1967871485943775
+THA,Thailand,2022,UNCTAD-SoP1,Raw materials,0.49,-0.3422818791946309
+THA,Thailand,2022,UNCTAD-SoP2,Intermediate goods,0.84,-0.08695652173913046
+THA,Thailand,2022,UNCTAD-SoP3,Consumer goods,0.9,-0.05263157894736841
+THA,Thailand,2022,UNCTAD-SoP4,Capital goods,1.53,0.20948616600790512
+THA,Thailand,2023,01-05_Animal,Animal,0.59,-0.25786163522012584
+THA,Thailand,2023,06-15_Vegetable,Vegetable,1.57,0.22178988326848248
+THA,Thailand,2023,16-24_FoodProd,Food Products,2.01,0.33554817275747506
+THA,Thailand,2023,25-26_Minerals,Minerals,0.15,-0.7391304347826088
+THA,Thailand,2023,27-27_Fuels,Fuels,0.18,-0.6949152542372882
+THA,Thailand,2023,28-38_Chemicals,Chemicals,0.4,-0.4285714285714286
+THA,Thailand,2023,39-40_PlastiRub,Plastic or Rubber,2.28,0.39024390243902435
+THA,Thailand,2023,41-43_HidesSkin,Hides and Skins,1.11,0.05213270142180099
+THA,Thailand,2023,44-49_Wood,Wood,0.91,-0.04712041884816752
+THA,Thailand,2023,50-63_TextCloth,Textiles and Clothing,0.63,-0.22699386503067487
+THA,Thailand,2023,64-67_Footwear,Footwear,0.33,-0.5037593984962405
+THA,Thailand,2023,68-71_StoneGlas,Stone and Glass,0.96,-0.02040816326530614
+THA,Thailand,2023,72-83_Metals,Metals,0.7,-0.17647058823529416
+THA,Thailand,2023,84-85_MachElec,Mach and Elec,1.5,0.2
+THA,Thailand,2023,86-89_Transport,Transportation,1.24,0.10714285714285712
+THA,Thailand,2023,90-99_Miscellan,Miscellaneous,0.67,-0.19760479041916165
+THA,Thailand,2023,AgrRaw,Agricultural Raw Materials,2.41,0.41348973607038125
+THA,Thailand,2023,Chemical,Chemical,0.64,-0.2195121951219512
+THA,Thailand,2023,Food,Food,1.51,0.20318725099601595
+THA,Thailand,2023,Fuels,Fuel,0.18,-0.6949152542372882
+THA,Thailand,2023,manuf,Manufactures,1.15,0.06976744186046507
+THA,Thailand,2023,OresMtls,Ores and Metals,0.54,-0.2987012987012987
+THA,Thailand,2023,Textiles,Textiles,0.76,-0.13636363636363635
+THA,Thailand,2023,Total,All Products,1.0,0.0
+THA,Thailand,2023,Transp,Machinery and Transport Equipment,1.45,0.18367346938775508
+THA,Thailand,2023,UNCTAD-SoP1,Raw materials,0.5,-0.3333333333333333
+THA,Thailand,2023,UNCTAD-SoP2,Intermediate goods,0.81,-0.1049723756906077
+THA,Thailand,2023,UNCTAD-SoP3,Consumer goods,0.9,-0.05263157894736841
+THA,Thailand,2023,UNCTAD-SoP4,Capital goods,1.49,0.1967871485943775
+MYS,Malaysia,2010,01-05_Animal,Animal,0.27,-0.5748031496062992
+MYS,Malaysia,2010,06-15_Vegetable,Vegetable,2.23,0.38080495356037153
+MYS,Malaysia,2010,16-24_FoodProd,Food Products,0.54,-0.2987012987012987
+MYS,Malaysia,2010,25-26_Minerals,Minerals,0.2,-0.6666666666666667
+MYS,Malaysia,2010,27-27_Fuels,Fuels,1.12,0.05660377358490571
+MYS,Malaysia,2010,28-38_Chemicals,Chemicals,0.34,-0.49253731343283574
+MYS,Malaysia,2010,39-40_PlastiRub,Plastic or Rubber,1.3,0.13043478260869568
+MYS,Malaysia,2010,41-43_HidesSkin,Hides and Skins,0.06,-0.8867924528301886
+MYS,Malaysia,2010,44-49_Wood,Wood,0.97,-0.0152284263959391
+MYS,Malaysia,2010,50-63_TextCloth,Textiles and Clothing,0.28,-0.5625
+MYS,Malaysia,2010,64-67_Footwear,Footwear,0.12,-0.7857142857142857
+MYS,Malaysia,2010,68-71_StoneGlas,Stone and Glass,0.51,-0.32450331125827814
+MYS,Malaysia,2010,72-83_Metals,Metals,0.48,-0.35135135135135137
+MYS,Malaysia,2010,84-85_MachElec,Mach and Elec,1.92,0.3150684931506849
+MYS,Malaysia,2010,86-89_Transport,Transportation,0.1,-0.8181818181818181
+MYS,Malaysia,2010,90-99_Miscellan,Miscellaneous,0.56,-0.282051282051282
+MYS,Malaysia,2010,AgrRaw,Agricultural Raw Materials,1.51,0.20318725099601595
+MYS,Malaysia,2010,Chemical,Chemical,0.44,-0.38888888888888895
+MYS,Malaysia,2010,Food,Food,1.14,0.06542056074766352
+MYS,Malaysia,2010,Fuels,Fuel,1.12,0.05660377358490571
+MYS,Malaysia,2010,manuf,Manufactures,1.02,0.00990099009900991
+MYS,Malaysia,2010,OresMtls,Ores and Metals,0.46,-0.36986301369863017
+MYS,Malaysia,2010,Textiles,Textiles,0.56,-0.282051282051282
+MYS,Malaysia,2010,Total,All Products,1.0,0.0
+MYS,Malaysia,2010,Transp,Machinery and Transport Equipment,1.46,0.18699186991869918
+MYS,Malaysia,2010,UNCTAD-SoP1,Raw materials,0.54,-0.2987012987012987
+MYS,Malaysia,2010,UNCTAD-SoP2,Intermediate goods,0.62,-0.2345679012345679
+MYS,Malaysia,2010,UNCTAD-SoP3,Consumer goods,0.94,-0.03092783505154642
+MYS,Malaysia,2010,UNCTAD-SoP4,Capital goods,1.59,0.22779922779922784
+MYS,Malaysia,2013,01-05_Animal,Animal,0.22,-0.639344262295082
+MYS,Malaysia,2013,06-15_Vegetable,Vegetable,1.94,0.31972789115646255
+MYS,Malaysia,2013,16-24_FoodProd,Food Products,0.61,-0.24223602484472054
+MYS,Malaysia,2013,25-26_Minerals,Minerals,0.35,-0.48148148148148145
+MYS,Malaysia,2013,27-27_Fuels,Fuels,1.26,0.11504424778761063
+MYS,Malaysia,2013,28-38_Chemicals,Chemicals,0.4,-0.4285714285714286
+MYS,Malaysia,2013,39-40_PlastiRub,Plastic or Rubber,1.26,0.11504424778761063
+MYS,Malaysia,2013,41-43_HidesSkin,Hides and Skins,0.07,-0.8691588785046728
+MYS,Malaysia,2013,44-49_Wood,Wood,0.95,-0.025641025641025664
+MYS,Malaysia,2013,50-63_TextCloth,Textiles and Clothing,0.28,-0.5625
+MYS,Malaysia,2013,64-67_Footwear,Footwear,0.09,-0.8348623853211009
+MYS,Malaysia,2013,68-71_StoneGlas,Stone and Glass,0.39,-0.4388489208633093
+MYS,Malaysia,2013,72-83_Metals,Metals,0.52,-0.3157894736842105
+MYS,Malaysia,2013,84-85_MachElec,Mach and Elec,1.88,0.3055555555555555
+MYS,Malaysia,2013,86-89_Transport,Transportation,0.11,-0.8018018018018017
+MYS,Malaysia,2013,90-99_Miscellan,Miscellaneous,0.61,-0.24223602484472054
+MYS,Malaysia,2013,AgrRaw,Agricultural Raw Materials,1.22,0.0990990990990991
+MYS,Malaysia,2013,Chemical,Chemical,0.49,-0.3422818791946309
+MYS,Malaysia,2013,Food,Food,1.06,0.029126213592233035
+MYS,Malaysia,2013,Fuels,Fuel,1.28,0.12280701754385964
+MYS,Malaysia,2013,manuf,Manufactures,1.01,0.004975124378109458
+MYS,Malaysia,2013,OresMtls,Ores and Metals,0.58,-0.2658227848101266
+MYS,Malaysia,2013,Textiles,Textiles,0.6,-0.25
+MYS,Malaysia,2013,Total,All Products,1.0,0.0
+MYS,Malaysia,2013,Transp,Machinery and Transport Equipment,1.4,0.16666666666666663
+MYS,Malaysia,2013,UNCTAD-SoP1,Raw materials,0.44,-0.38888888888888895
+MYS,Malaysia,2013,UNCTAD-SoP2,Intermediate goods,0.63,-0.22699386503067487
+MYS,Malaysia,2013,UNCTAD-SoP3,Consumer goods,1.12,0.05660377358490571
+MYS,Malaysia,2013,UNCTAD-SoP4,Capital goods,1.53,0.20948616600790512
+MYS,Malaysia,2018,01-05_Animal,Animal,0.2,-0.6666666666666667
+MYS,Malaysia,2018,06-15_Vegetable,Vegetable,1.45,0.18367346938775508
+MYS,Malaysia,2018,16-24_FoodProd,Food Products,0.56,-0.282051282051282
+MYS,Malaysia,2018,25-26_Minerals,Minerals,0.28,-0.5625
+MYS,Malaysia,2018,27-27_Fuels,Fuels,1.25,0.1111111111111111
+MYS,Malaysia,2018,28-38_Chemicals,Chemicals,0.38,-0.44927536231884063
+MYS,Malaysia,2018,39-40_PlastiRub,Plastic or Rubber,1.12,0.05660377358490571
+MYS,Malaysia,2018,41-43_HidesSkin,Hides and Skins,0.07,-0.8691588785046728
+MYS,Malaysia,2018,44-49_Wood,Wood,0.67,-0.19760479041916165
+MYS,Malaysia,2018,50-63_TextCloth,Textiles and Clothing,0.24,-0.6129032258064516
+MYS,Malaysia,2018,64-67_Footwear,Footwear,0.07,-0.8691588785046728
+MYS,Malaysia,2018,68-71_StoneGlas,Stone and Glass,0.35,-0.48148148148148145
+MYS,Malaysia,2018,72-83_Metals,Metals,0.55,-0.29032258064516125
+MYS,Malaysia,2018,84-85_MachElec,Mach and Elec,1.95,0.3220338983050847
+MYS,Malaysia,2018,86-89_Transport,Transportation,0.13,-0.7699115044247788
+MYS,Malaysia,2018,90-99_Miscellan,Miscellaneous,0.74,-0.14942528735632185
+MYS,Malaysia,2018,AgrRaw,Agricultural Raw Materials,0.74,-0.14942528735632185
+MYS,Malaysia,2018,Chemical,Chemical,0.47,-0.36054421768707484
+MYS,Malaysia,2018,Food,Food,0.84,-0.08695652173913046
+MYS,Malaysia,2018,Fuels,Fuel,1.26,0.11504424778761063
+MYS,Malaysia,2018,manuf,Manufactures,1.04,0.01960784313725492
+MYS,Malaysia,2018,OresMtls,Ores and Metals,0.56,-0.282051282051282
+MYS,Malaysia,2018,Textiles,Textiles,0.62,-0.2345679012345679
+MYS,Malaysia,2018,Total,All Products,1.0,0.0
+MYS,Malaysia,2018,Transp,Machinery and Transport Equipment,1.45,0.18367346938775508
+MYS,Malaysia,2018,UNCTAD-SoP1,Raw materials,0.49,-0.3422818791946309
+MYS,Malaysia,2018,UNCTAD-SoP2,Intermediate goods,0.68,-0.19047619047619044
+MYS,Malaysia,2018,UNCTAD-SoP3,Consumer goods,0.84,-0.08695652173913046
+MYS,Malaysia,2018,UNCTAD-SoP4,Capital goods,1.6,0.23076923076923078
+MYS,Malaysia,2022,01-05_Animal,Animal,0.19,-0.680672268907563
+MYS,Malaysia,2022,06-15_Vegetable,Vegetable,1.65,0.2452830188679245
+MYS,Malaysia,2022,16-24_FoodProd,Food Products,0.54,-0.2987012987012987
+MYS,Malaysia,2022,25-26_Minerals,Minerals,0.24,-0.6129032258064516
+MYS,Malaysia,2022,27-27_Fuels,Fuels,1.34,0.14529914529914534
+MYS,Malaysia,2022,28-38_Chemicals,Chemicals,0.38,-0.44927536231884063
+MYS,Malaysia,2022,39-40_PlastiRub,Plastic or Rubber,0.93,-0.03626943005181344
+MYS,Malaysia,2022,41-43_HidesSkin,Hides and Skins,0.06,-0.8867924528301886
+MYS,Malaysia,2022,44-49_Wood,Wood,0.58,-0.2658227848101266
+MYS,Malaysia,2022,50-63_TextCloth,Textiles and Clothing,0.18,-0.6949152542372882
+MYS,Malaysia,2022,64-67_Footwear,Footwear,0.05,-0.9047619047619047
+MYS,Malaysia,2022,68-71_StoneGlas,Stone and Glass,0.27,-0.5748031496062992
+MYS,Malaysia,2022,72-83_Metals,Metals,0.67,-0.19760479041916165
+MYS,Malaysia,2022,84-85_MachElec,Mach and Elec,1.8,0.28571428571428575
+MYS,Malaysia,2022,86-89_Transport,Transportation,0.12,-0.7857142857142857
+MYS,Malaysia,2022,90-99_Miscellan,Miscellaneous,0.88,-0.06382978723404255
+MYS,Malaysia,2022,AgrRaw,Agricultural Raw Materials,0.61,-0.24223602484472054
+MYS,Malaysia,2022,Chemical,Chemical,0.43,-0.39860139860139865
+MYS,Malaysia,2022,Food,Food,0.96,-0.02040816326530614
+MYS,Malaysia,2022,Fuels,Fuel,1.38,0.15966386554621845
+MYS,Malaysia,2022,manuf,Manufactures,1.0,0.0
+MYS,Malaysia,2022,OresMtls,Ores and Metals,0.63,-0.22699386503067487
+MYS,Malaysia,2022,Textiles,Textiles,0.54,-0.2987012987012987
+MYS,Malaysia,2022,Total,All Products,1.0,0.0
+MYS,Malaysia,2022,Transp,Machinery and Transport Equipment,1.42,0.17355371900826444
+MYS,Malaysia,2022,UNCTAD-SoP1,Raw materials,0.59,-0.25786163522012584
+MYS,Malaysia,2022,UNCTAD-SoP2,Intermediate goods,0.7,-0.17647058823529416
+MYS,Malaysia,2022,UNCTAD-SoP3,Consumer goods,0.93,-0.03626943005181344
+MYS,Malaysia,2022,UNCTAD-SoP4,Capital goods,1.56,0.21875000000000003
+MYS,Malaysia,2023,01-05_Animal,Animal,0.2,-0.6666666666666667
+MYS,Malaysia,2023,06-15_Vegetable,Vegetable,1.45,0.18367346938775508
+MYS,Malaysia,2023,16-24_FoodProd,Food Products,0.53,-0.3071895424836601
+MYS,Malaysia,2023,25-26_Minerals,Minerals,0.22,-0.639344262295082
+MYS,Malaysia,2023,27-27_Fuels,Fuels,1.79,0.2831541218637993
+MYS,Malaysia,2023,28-38_Chemicals,Chemicals,0.36,-0.4705882352941177
+MYS,Malaysia,2023,39-40_PlastiRub,Plastic or Rubber,0.86,-0.07526881720430109
+MYS,Malaysia,2023,41-43_HidesSkin,Hides and Skins,0.05,-0.9047619047619047
+MYS,Malaysia,2023,44-49_Wood,Wood,0.63,-0.22699386503067487
+MYS,Malaysia,2023,50-63_TextCloth,Textiles and Clothing,0.19,-0.680672268907563
+MYS,Malaysia,2023,64-67_Footwear,Footwear,0.05,-0.9047619047619047
+MYS,Malaysia,2023,68-71_StoneGlas,Stone and Glass,0.3,-0.5384615384615384
+MYS,Malaysia,2023,72-83_Metals,Metals,0.71,-0.16959064327485382
+MYS,Malaysia,2023,84-85_MachElec,Mach and Elec,1.67,0.250936329588015
+MYS,Malaysia,2023,86-89_Transport,Transportation,0.09,-0.8348623853211009
+MYS,Malaysia,2023,90-99_Miscellan,Miscellaneous,0.86,-0.07526881720430109
+MYS,Malaysia,2023,AgrRaw,Agricultural Raw Materials,0.59,-0.25786163522012584
+MYS,Malaysia,2023,Chemical,Chemical,0.41,-0.41843971631205684
+MYS,Malaysia,2023,Food,Food,0.85,-0.08108108108108109
+MYS,Malaysia,2023,Fuels,Fuel,1.82,0.2907801418439716
+MYS,Malaysia,2023,manuf,Manufactures,0.93,-0.03626943005181344
+MYS,Malaysia,2023,OresMtls,Ores and Metals,0.69,-0.18343195266272194
+MYS,Malaysia,2023,Textiles,Textiles,0.43,-0.39860139860139865
+MYS,Malaysia,2023,Total,All Products,1.0,0.0
+MYS,Malaysia,2023,Transp,Machinery and Transport Equipment,1.27,0.11894273127753305
+MYS,Malaysia,2023,UNCTAD-SoP1,Raw materials,0.81,-0.1049723756906077
+MYS,Malaysia,2023,UNCTAD-SoP2,Intermediate goods,0.7,-0.17647058823529416
+MYS,Malaysia,2023,UNCTAD-SoP3,Consumer goods,0.91,-0.04712041884816752
+MYS,Malaysia,2023,UNCTAD-SoP4,Capital goods,1.42,0.17355371900826444
+IDN,Indonesia,2010,01-05_Animal,Animal,0.99,-0.005025125628140708
+IDN,Indonesia,2010,06-15_Vegetable,Vegetable,3.47,0.5525727069351231
+IDN,Indonesia,2010,16-24_FoodProd,Food Products,0.95,-0.025641025641025664
+IDN,Indonesia,2010,25-26_Minerals,Minerals,3.16,0.5192307692307693
+IDN,Indonesia,2010,27-27_Fuels,Fuels,1.78,0.2805755395683453
+IDN,Indonesia,2010,28-38_Chemicals,Chemicals,0.4,-0.4285714285714286
+IDN,Indonesia,2010,39-40_PlastiRub,Plastic or Rubber,1.55,0.21568627450980396
+IDN,Indonesia,2010,41-43_HidesSkin,Hides and Skins,0.5,-0.3333333333333333
+IDN,Indonesia,2010,44-49_Wood,Wood,2.02,0.33774834437086093
+IDN,Indonesia,2010,50-63_TextCloth,Textiles and Clothing,1.77,0.2779783393501805
+IDN,Indonesia,2010,64-67_Footwear,Footwear,2.66,0.453551912568306
+IDN,Indonesia,2010,68-71_StoneGlas,Stone and Glass,0.71,-0.16959064327485382
+IDN,Indonesia,2010,72-83_Metals,Metals,0.76,-0.13636363636363635
+IDN,Indonesia,2010,84-85_MachElec,Mach and Elec,0.45,-0.37931034482758624
+IDN,Indonesia,2010,86-89_Transport,Transportation,0.22,-0.639344262295082
+IDN,Indonesia,2010,90-99_Miscellan,Miscellaneous,0.65,-0.21212121212121213
+IDN,Indonesia,2010,AgrRaw,Agricultural Raw Materials,4.14,0.6108949416342412
+IDN,Indonesia,2010,Chemical,Chemical,0.42,-0.4084507042253522
+IDN,Indonesia,2010,Food,Food,1.97,0.3265993265993266
+IDN,Indonesia,2010,Fuels,Fuel,1.78,0.2805755395683453
+IDN,Indonesia,2010,manuf,Manufactures,0.57,-0.2738853503184714
+IDN,Indonesia,2010,OresMtls,Ores and Metals,2.11,0.35691318327974275
+IDN,Indonesia,2010,Textiles,Textiles,1.74,0.27007299270072993
+IDN,Indonesia,2010,Total,All Products,1.0,0.0
+IDN,Indonesia,2010,Transp,Machinery and Transport Equipment,0.4,-0.4285714285714286
+IDN,Indonesia,2010,UNCTAD-SoP1,Raw materials,2.06,0.3464052287581699
+IDN,Indonesia,2010,UNCTAD-SoP2,Intermediate goods,1.18,0.08256880733944952
+IDN,Indonesia,2010,UNCTAD-SoP3,Consumer goods,0.97,-0.0152284263959391
+IDN,Indonesia,2010,UNCTAD-SoP4,Capital goods,0.38,-0.44927536231884063
+IDN,Indonesia,2013,01-05_Animal,Animal,0.92,-0.04166666666666665
+IDN,Indonesia,2013,06-15_Vegetable,Vegetable,3.83,0.5859213250517599
+IDN,Indonesia,2013,16-24_FoodProd,Food Products,0.95,-0.025641025641025664
+IDN,Indonesia,2013,25-26_Minerals,Minerals,2.85,0.4805194805194805
+IDN,Indonesia,2013,27-27_Fuels,Fuels,1.77,0.2779783393501805
+IDN,Indonesia,2013,28-38_Chemicals,Chemicals,0.44,-0.38888888888888895
+IDN,Indonesia,2013,39-40_PlastiRub,Plastic or Rubber,1.41,0.17012448132780078
+IDN,Indonesia,2013,41-43_HidesSkin,Hides and Skins,0.54,-0.2987012987012987
+IDN,Indonesia,2013,44-49_Wood,Wood,2.23,0.38080495356037153
+IDN,Indonesia,2013,50-63_TextCloth,Textiles and Clothing,1.93,0.3174061433447099
+IDN,Indonesia,2013,64-67_Footwear,Footwear,3.59,0.5642701525054467
+IDN,Indonesia,2013,68-71_StoneGlas,Stone and Glass,0.39,-0.4388489208633093
+IDN,Indonesia,2013,72-83_Metals,Metals,0.66,-0.2048192771084337
+IDN,Indonesia,2013,84-85_MachElec,Mach and Elec,0.4,-0.4285714285714286
+IDN,Indonesia,2013,86-89_Transport,Transportation,0.31,-0.5267175572519084
+IDN,Indonesia,2013,90-99_Miscellan,Miscellaneous,0.42,-0.4084507042253522
+IDN,Indonesia,2013,AgrRaw,Agricultural Raw Materials,3.85,0.5876288659793815
+IDN,Indonesia,2013,Chemical,Chemical,0.47,-0.36054421768707484
+IDN,Indonesia,2013,Food,Food,2.12,0.358974358974359
+IDN,Indonesia,2013,Fuels,Fuel,1.79,0.2831541218637993
+IDN,Indonesia,2013,manuf,Manufactures,0.59,-0.25786163522012584
+IDN,Indonesia,2013,OresMtls,Ores and Metals,1.91,0.31271477663230235
+IDN,Indonesia,2013,Textiles,Textiles,1.89,0.3079584775086505
+IDN,Indonesia,2013,Total,All Products,1.0,0.0
+IDN,Indonesia,2013,Transp,Machinery and Transport Equipment,0.38,-0.44927536231884063
+IDN,Indonesia,2013,UNCTAD-SoP1,Raw materials,1.93,0.3174061433447099
+IDN,Indonesia,2013,UNCTAD-SoP2,Intermediate goods,1.07,0.03381642512077297
+IDN,Indonesia,2013,UNCTAD-SoP3,Consumer goods,1.17,0.07834101382488476
+IDN,Indonesia,2013,UNCTAD-SoP4,Capital goods,0.34,-0.49253731343283574
+IDN,Indonesia,2018,01-05_Animal,Animal,0.95,-0.025641025641025664
+IDN,Indonesia,2018,06-15_Vegetable,Vegetable,3.99,0.5991983967935872
+IDN,Indonesia,2018,16-24_FoodProd,Food Products,1.36,0.15254237288135594
+IDN,Indonesia,2018,25-26_Minerals,Minerals,1.93,0.3174061433447099
+IDN,Indonesia,2018,27-27_Fuels,Fuels,1.77,0.2779783393501805
+IDN,Indonesia,2018,28-38_Chemicals,Chemicals,0.49,-0.3422818791946309
+IDN,Indonesia,2018,39-40_PlastiRub,Plastic or Rubber,1.09,0.04306220095693784
+IDN,Indonesia,2018,41-43_HidesSkin,Hides and Skins,0.8,-0.11111111111111108
+IDN,Indonesia,2018,44-49_Wood,Wood,2.76,0.4680851063829787
+IDN,Indonesia,2018,50-63_TextCloth,Textiles and Clothing,1.9,0.31034482758620685
+IDN,Indonesia,2018,64-67_Footwear,Footwear,4.38,0.6282527881040892
+IDN,Indonesia,2018,68-71_StoneGlas,Stone and Glass,0.78,-0.12359550561797751
+IDN,Indonesia,2018,72-83_Metals,Metals,0.94,-0.03092783505154642
+IDN,Indonesia,2018,84-85_MachElec,Mach and Elec,0.38,-0.44927536231884063
+IDN,Indonesia,2018,86-89_Transport,Transportation,0.42,-0.4084507042253522
+IDN,Indonesia,2018,90-99_Miscellan,Miscellaneous,0.42,-0.4084507042253522
+IDN,Indonesia,2018,AgrRaw,Agricultural Raw Materials,3.69,0.5735607675906184
+IDN,Indonesia,2018,Chemical,Chemical,0.49,-0.3422818791946309
+IDN,Indonesia,2018,Food,Food,2.33,0.3993993993993994
+IDN,Indonesia,2018,Fuels,Fuel,1.8,0.28571428571428575
+IDN,Indonesia,2018,manuf,Manufactures,0.64,-0.2195121951219512
+IDN,Indonesia,2018,OresMtls,Ores and Metals,1.63,0.2395437262357414
+IDN,Indonesia,2018,Textiles,Textiles,1.86,0.3006993006993007
+IDN,Indonesia,2018,Total,All Products,1.0,0.0
+IDN,Indonesia,2018,Transp,Machinery and Transport Equipment,0.39,-0.4388489208633093
+IDN,Indonesia,2018,UNCTAD-SoP1,Raw materials,1.96,0.32432432432432434
+IDN,Indonesia,2018,UNCTAD-SoP2,Intermediate goods,1.26,0.11504424778761063
+IDN,Indonesia,2018,UNCTAD-SoP3,Consumer goods,1.16,0.07407407407407403
+IDN,Indonesia,2018,UNCTAD-SoP4,Capital goods,0.33,-0.5037593984962405
+IDN,Indonesia,2022,01-05_Animal,Animal,0.79,-0.11731843575418992
+IDN,Indonesia,2022,06-15_Vegetable,Vegetable,3.91,0.5926680244399185
+IDN,Indonesia,2022,16-24_FoodProd,Food Products,1.24,0.10714285714285712
+IDN,Indonesia,2022,25-26_Minerals,Minerals,1.8,0.28571428571428575
+IDN,Indonesia,2022,27-27_Fuels,Fuels,1.49,0.1967871485943775
+IDN,Indonesia,2022,28-38_Chemicals,Chemicals,0.43,-0.39860139860139865
+IDN,Indonesia,2022,39-40_PlastiRub,Plastic or Rubber,0.75,-0.14285714285714285
+IDN,Indonesia,2022,41-43_HidesSkin,Hides and Skins,1.33,0.14163090128755368
+IDN,Indonesia,2022,44-49_Wood,Wood,2.22,0.3788819875776398
+IDN,Indonesia,2022,50-63_TextCloth,Textiles and Clothing,1.41,0.17012448132780078
+IDN,Indonesia,2022,64-67_Footwear,Footwear,4.16,0.6124031007751938
+IDN,Indonesia,2022,68-71_StoneGlas,Stone and Glass,0.49,-0.3422818791946309
+IDN,Indonesia,2022,72-83_Metals,Metals,1.9,0.31034482758620685
+IDN,Indonesia,2022,84-85_MachElec,Mach and Elec,0.35,-0.48148148148148145
+IDN,Indonesia,2022,86-89_Transport,Transportation,0.5,-0.3333333333333333
+IDN,Indonesia,2022,90-99_Miscellan,Miscellaneous,0.43,-0.39860139860139865
+IDN,Indonesia,2022,AgrRaw,Agricultural Raw Materials,3.54,0.5594713656387665
+IDN,Indonesia,2022,Chemical,Chemical,0.42,-0.4084507042253522
+IDN,Indonesia,2022,Food,Food,2.28,0.39024390243902435
+IDN,Indonesia,2022,Fuels,Fuel,1.54,0.2125984251968504
+IDN,Indonesia,2022,manuf,Manufactures,0.67,-0.19760479041916165
+IDN,Indonesia,2022,OresMtls,Ores and Metals,1.67,0.250936329588015
+IDN,Indonesia,2022,Textiles,Textiles,1.41,0.17012448132780078
+IDN,Indonesia,2022,Total,All Products,1.0,0.0
+IDN,Indonesia,2022,Transp,Machinery and Transport Equipment,0.38,-0.44927536231884063
+IDN,Indonesia,2022,UNCTAD-SoP1,Raw materials,1.9,0.31034482758620685
+IDN,Indonesia,2022,UNCTAD-SoP2,Intermediate goods,1.32,0.13793103448275862
+IDN,Indonesia,2022,UNCTAD-SoP3,Consumer goods,1.08,0.03846153846153849
+IDN,Indonesia,2022,UNCTAD-SoP4,Capital goods,0.3,-0.5384615384615384
+IDN,Indonesia,2023,01-05_Animal,Animal,0.79,-0.11731843575418992
+IDN,Indonesia,2023,06-15_Vegetable,Vegetable,3.69,0.5735607675906184
+IDN,Indonesia,2023,16-24_FoodProd,Food Products,1.2,0.09090909090909088
+IDN,Indonesia,2023,25-26_Minerals,Minerals,1.75,0.2727272727272727
+IDN,Indonesia,2023,27-27_Fuels,Fuels,1.62,0.23664122137404583
+IDN,Indonesia,2023,28-38_Chemicals,Chemicals,0.41,-0.41843971631205684
+IDN,Indonesia,2023,39-40_PlastiRub,Plastic or Rubber,0.74,-0.14942528735632185
+IDN,Indonesia,2023,41-43_HidesSkin,Hides and Skins,1.35,0.14893617021276598
+IDN,Indonesia,2023,44-49_Wood,Wood,2.5,0.42857142857142855
+IDN,Indonesia,2023,50-63_TextCloth,Textiles and Clothing,1.39,0.1631799163179916
+IDN,Indonesia,2023,64-67_Footwear,Footwear,4.4,0.6296296296296297
+IDN,Indonesia,2023,68-71_StoneGlas,Stone and Glass,0.61,-0.24223602484472054
+IDN,Indonesia,2023,72-83_Metals,Metals,2.14,0.36305732484076436
+IDN,Indonesia,2023,84-85_MachElec,Mach and Elec,0.37,-0.45985401459854014
+IDN,Indonesia,2023,86-89_Transport,Transportation,0.49,-0.3422818791946309
+IDN,Indonesia,2023,90-99_Miscellan,Miscellaneous,0.39,-0.4388489208633093
+IDN,Indonesia,2023,AgrRaw,Agricultural Raw Materials,3.83,0.5859213250517599
+IDN,Indonesia,2023,Chemical,Chemical,0.39,-0.4388489208633093
+IDN,Indonesia,2023,Food,Food,2.13,0.36102236421725237
+IDN,Indonesia,2023,Fuels,Fuel,1.65,0.2452830188679245
+IDN,Indonesia,2023,manuf,Manufactures,0.67,-0.19760479041916165
+IDN,Indonesia,2023,OresMtls,Ores and Metals,1.85,0.29824561403508776
+IDN,Indonesia,2023,Textiles,Textiles,1.38,0.15966386554621845
+IDN,Indonesia,2023,Total,All Products,1.0,0.0
+IDN,Indonesia,2023,Transp,Machinery and Transport Equipment,0.4,-0.4285714285714286
+IDN,Indonesia,2023,UNCTAD-SoP1,Raw materials,1.89,0.3079584775086505
+IDN,Indonesia,2023,UNCTAD-SoP2,Intermediate goods,1.41,0.17012448132780078
+IDN,Indonesia,2023,UNCTAD-SoP3,Consumer goods,1.06,0.029126213592233035
+IDN,Indonesia,2023,UNCTAD-SoP4,Capital goods,0.32,-0.515151515151515
+CHN,China,2010,01-05_Animal,Animal,0.32,-0.515151515151515
+CHN,China,2010,06-15_Vegetable,Vegetable,0.25,-0.6
+CHN,China,2010,16-24_FoodProd,Food Products,0.31,-0.5267175572519084
+CHN,China,2010,25-26_Minerals,Minerals,0.15,-0.7391304347826088
+CHN,China,2010,27-27_Fuels,Fuels,0.07,-0.8691588785046728
+CHN,China,2010,28-38_Chemicals,Chemicals,0.46,-0.36986301369863017
+CHN,China,2010,39-40_PlastiRub,Plastic or Rubber,0.73,-0.15606936416184972
+CHN,China,2010,41-43_HidesSkin,Hides and Skins,2.93,0.4910941475826972
+CHN,China,2010,44-49_Wood,Wood,0.64,-0.2195121951219512
+CHN,China,2010,50-63_TextCloth,Textiles and Clothing,2.71,0.4609164420485175
+CHN,China,2010,64-67_Footwear,Footwear,4.04,0.6031746031746031
+CHN,China,2010,68-71_StoneGlas,Stone and Glass,0.65,-0.21212121212121213
+CHN,China,2010,72-83_Metals,Metals,0.86,-0.07526881720430109
+CHN,China,2010,84-85_MachElec,Mach and Elec,1.9,0.31034482758620685
+CHN,China,2010,86-89_Transport,Transportation,0.32,-0.515151515151515
+CHN,China,2010,90-99_Miscellan,Miscellaneous,1.35,0.14893617021276598
+CHN,China,2010,AgrRaw,Agricultural Raw Materials,0.25,-0.6
+CHN,China,2010,Chemical,Chemical,0.44,-0.38888888888888895
+CHN,China,2010,Food,Food,0.28,-0.5625
+CHN,China,2010,Fuels,Fuel,0.07,-0.8691588785046728
+CHN,China,2010,manuf,Manufactures,1.41,0.17012448132780078
+CHN,China,2010,OresMtls,Ores and Metals,0.26,-0.5873015873015873
+CHN,China,2010,Textiles,Textiles,2.72,0.4623655913978495
+CHN,China,2010,Total,All Products,1.0,0.0
+CHN,China,2010,Transp,Machinery and Transport Equipment,1.5,0.2
+CHN,China,2010,UNCTAD-SoP1,Raw materials,0.11,-0.8018018018018017
+CHN,China,2010,UNCTAD-SoP2,Intermediate goods,0.63,-0.22699386503067487
+CHN,China,2010,UNCTAD-SoP3,Consumer goods,1.23,0.10313901345291479
+CHN,China,2010,UNCTAD-SoP4,Capital goods,1.56,0.21875000000000003
+CHN,China,2013,01-05_Animal,Animal,0.31,-0.5267175572519084
+CHN,China,2013,06-15_Vegetable,Vegetable,0.24,-0.6129032258064516
+CHN,China,2013,16-24_FoodProd,Food Products,0.32,-0.515151515151515
+CHN,China,2013,25-26_Minerals,Minerals,0.12,-0.7857142857142857
+CHN,China,2013,27-27_Fuels,Fuels,0.05,-0.9047619047619047
+CHN,China,2013,28-38_Chemicals,Chemicals,0.5,-0.3333333333333333
+CHN,China,2013,39-40_PlastiRub,Plastic or Rubber,0.84,-0.08695652173913046
+CHN,China,2013,41-43_HidesSkin,Hides and Skins,2.54,0.4350282485875706
+CHN,China,2013,44-49_Wood,Wood,0.7,-0.17647058823529416
+CHN,China,2013,50-63_TextCloth,Textiles and Clothing,2.58,0.44134078212290506
+CHN,China,2013,64-67_Footwear,Footwear,3.69,0.5735607675906184
+CHN,China,2013,68-71_StoneGlas,Stone and Glass,0.63,-0.22699386503067487
+CHN,China,2013,72-83_Metals,Metals,0.99,-0.005025125628140708
+CHN,China,2013,84-85_MachElec,Mach and Elec,2.09,0.35275080906148865
+CHN,China,2013,86-89_Transport,Transportation,0.32,-0.515151515151515
+CHN,China,2013,90-99_Miscellan,Miscellaneous,1.3,0.13043478260869568
+CHN,China,2013,AgrRaw,Agricultural Raw Materials,0.27,-0.5748031496062992
+CHN,China,2013,Chemical,Chemical,0.49,-0.3422818791946309
+CHN,China,2013,Food,Food,0.27,-0.5748031496062992
+CHN,China,2013,Fuels,Fuel,0.05,-0.9047619047619047
+CHN,China,2013,manuf,Manufactures,1.47,0.19028340080971662
+CHN,China,2013,OresMtls,Ores and Metals,0.27,-0.5748031496062992
+CHN,China,2013,Textiles,Textiles,2.6,0.4444444444444445
+CHN,China,2013,Total,All Products,1.0,0.0
+CHN,China,2013,Transp,Machinery and Transport Equipment,1.61,0.23371647509578544
+CHN,China,2013,UNCTAD-SoP1,Raw materials,0.09,-0.8348623853211009
+CHN,China,2013,UNCTAD-SoP2,Intermediate goods,0.68,-0.19047619047619044
+CHN,China,2013,UNCTAD-SoP3,Consumer goods,1.1,0.04761904761904766
+CHN,China,2013,UNCTAD-SoP4,Capital goods,1.71,0.26199261992619927
+CHN,China,2018,01-05_Animal,Animal,0.27,-0.5748031496062992
+CHN,China,2018,06-15_Vegetable,Vegetable,0.23,-0.6260162601626017
+CHN,China,2018,16-24_FoodProd,Food Products,0.3,-0.5384615384615384
+CHN,China,2018,25-26_Minerals,Minerals,0.12,-0.7857142857142857
+CHN,China,2018,27-27_Fuels,Fuels,0.08,-0.8518518518518519
+CHN,China,2018,28-38_Chemicals,Chemicals,0.54,-0.2987012987012987
+CHN,China,2018,39-40_PlastiRub,Plastic or Rubber,0.86,-0.07526881720430109
+CHN,China,2018,41-43_HidesSkin,Hides and Skins,2.03,0.3399339933993399
+CHN,China,2018,44-49_Wood,Wood,0.64,-0.2195121951219512
+CHN,China,2018,50-63_TextCloth,Textiles and Clothing,2.12,0.358974358974359
+CHN,China,2018,64-67_Footwear,Footwear,2.61,0.445983379501385
+CHN,China,2018,68-71_StoneGlas,Stone and Glass,0.52,-0.3157894736842105
+CHN,China,2018,72-83_Metals,Metals,0.98,-0.01010101010101011
+CHN,China,2018,84-85_MachElec,Mach and Elec,1.93,0.3174061433447099
+CHN,China,2018,86-89_Transport,Transportation,0.32,-0.515151515151515
+CHN,China,2018,90-99_Miscellan,Miscellaneous,1.38,0.15966386554621845
+CHN,China,2018,AgrRaw,Agricultural Raw Materials,0.25,-0.6
+CHN,China,2018,Chemical,Chemical,0.53,-0.3071895424836601
+CHN,China,2018,Food,Food,0.25,-0.6
+CHN,China,2018,Fuels,Fuel,0.09,-0.8348623853211009
+CHN,China,2018,manuf,Manufactures,1.35,0.14893617021276598
+CHN,China,2018,OresMtls,Ores and Metals,0.3,-0.5384615384615384
+CHN,China,2018,Textiles,Textiles,2.12,0.358974358974359
+CHN,China,2018,Total,All Products,1.0,0.0
+CHN,China,2018,Transp,Machinery and Transport Equipment,1.52,0.20634920634920637
+CHN,China,2018,UNCTAD-SoP1,Raw materials,0.1,-0.8181818181818181
+CHN,China,2018,UNCTAD-SoP2,Intermediate goods,0.68,-0.19047619047619044
+CHN,China,2018,UNCTAD-SoP3,Consumer goods,1.03,0.01477832512315272
+CHN,China,2018,UNCTAD-SoP4,Capital goods,1.59,0.22779922779922784
+CHN,China,2022,01-05_Animal,Animal,0.22,-0.639344262295082
+CHN,China,2022,06-15_Vegetable,Vegetable,0.2,-0.6666666666666667
+CHN,China,2022,16-24_FoodProd,Food Products,0.28,-0.5625
+CHN,China,2022,25-26_Minerals,Minerals,0.1,-0.8181818181818181
+CHN,China,2022,27-27_Fuels,Fuels,0.07,-0.8691588785046728
+CHN,China,2022,28-38_Chemicals,Chemicals,0.8,-0.11111111111111108
+CHN,China,2022,39-40_PlastiRub,Plastic or Rubber,1.08,0.03846153846153849
+CHN,China,2022,41-43_HidesSkin,Hides and Skins,1.76,0.2753623188405797
+CHN,China,2022,44-49_Wood,Wood,0.71,-0.16959064327485382
+CHN,China,2022,50-63_TextCloth,Textiles and Clothing,1.99,0.33110367892976583
+CHN,China,2022,64-67_Footwear,Footwear,2.42,0.4152046783625731
+CHN,China,2022,68-71_StoneGlas,Stone and Glass,0.48,-0.35135135135135137
+CHN,China,2022,72-83_Metals,Metals,1.05,0.02439024390243905
+CHN,China,2022,84-85_MachElec,Mach and Elec,1.95,0.3220338983050847
+CHN,China,2022,86-89_Transport,Transportation,0.53,-0.3071895424836601
+CHN,China,2022,90-99_Miscellan,Miscellaneous,1.37,0.15611814345991565
+CHN,China,2022,AgrRaw,Agricultural Raw Materials,0.28,-0.5625
+CHN,China,2022,Chemical,Chemical,0.79,-0.11731843575418992
+CHN,China,2022,Food,Food,0.22,-0.639344262295082
+CHN,China,2022,Fuels,Fuel,0.08,-0.8518518518518519
+CHN,China,2022,manuf,Manufactures,1.44,0.180327868852459
+CHN,China,2022,OresMtls,Ores and Metals,0.3,-0.5384615384615384
+CHN,China,2022,Textiles,Textiles,1.99,0.33110367892976583
+CHN,China,2022,Total,All Products,1.0,0.0
+CHN,China,2022,Transp,Machinery and Transport Equipment,1.61,0.23371647509578544
+CHN,China,2022,UNCTAD-SoP1,Raw materials,0.09,-0.8348623853211009
+CHN,China,2022,UNCTAD-SoP2,Intermediate goods,0.78,-0.12359550561797751
+CHN,China,2022,UNCTAD-SoP3,Consumer goods,0.98,-0.01010101010101011
+CHN,China,2022,UNCTAD-SoP4,Capital goods,1.67,0.250936329588015
+CHN,China,2023,01-05_Animal,Animal,0.21,-0.6528925619834711
+CHN,China,2023,06-15_Vegetable,Vegetable,0.21,-0.6528925619834711
+CHN,China,2023,16-24_FoodProd,Food Products,0.28,-0.5625
+CHN,China,2023,25-26_Minerals,Minerals,0.09,-0.8348623853211009
+CHN,China,2023,27-27_Fuels,Fuels,0.1,-0.8181818181818181
+CHN,China,2023,28-38_Chemicals,Chemicals,0.7,-0.17647058823529416
+CHN,China,2023,39-40_PlastiRub,Plastic or Rubber,1.05,0.02439024390243905
+CHN,China,2023,41-43_HidesSkin,Hides and Skins,1.78,0.2805755395683453
+CHN,China,2023,44-49_Wood,Wood,0.73,-0.15606936416184972
+CHN,China,2023,50-63_TextCloth,Textiles and Clothing,1.98,0.32885906040268453
+CHN,China,2023,64-67_Footwear,Footwear,2.25,0.38461538461538464
+CHN,China,2023,68-71_StoneGlas,Stone and Glass,0.46,-0.36986301369863017
+CHN,China,2023,72-83_Metals,Metals,1.09,0.04306220095693784
+CHN,China,2023,84-85_MachElec,Mach and Elec,1.93,0.3174061433447099
+CHN,China,2023,86-89_Transport,Transportation,0.53,-0.3071895424836601
+CHN,China,2023,90-99_Miscellan,Miscellaneous,1.28,0.12280701754385964
+CHN,China,2023,AgrRaw,Agricultural Raw Materials,0.29,-0.5503875968992248
+CHN,China,2023,Chemical,Chemical,0.7,-0.17647058823529416
+CHN,China,2023,Food,Food,0.23,-0.6260162601626017
+CHN,China,2023,Fuels,Fuel,0.1,-0.8181818181818181
+CHN,China,2023,manuf,Manufactures,1.4,0.16666666666666663
+CHN,China,2023,OresMtls,Ores and Metals,0.29,-0.5503875968992248
+CHN,China,2023,Textiles,Textiles,1.98,0.32885906040268453
+CHN,China,2023,Total,All Products,1.0,0.0
+CHN,China,2023,Transp,Machinery and Transport Equipment,1.55,0.21568627450980396
+CHN,China,2023,UNCTAD-SoP1,Raw materials,0.09,-0.8348623853211009
+CHN,China,2023,UNCTAD-SoP2,Intermediate goods,0.77,-0.12994350282485875
+CHN,China,2023,UNCTAD-SoP3,Consumer goods,0.96,-0.02040816326530614
+CHN,China,2023,UNCTAD-SoP4,Capital goods,1.63,0.2395437262357414
+PHL,Philippines,2010,01-05_Animal,Animal,0.43,-0.39860139860139865
+PHL,Philippines,2010,06-15_Vegetable,Vegetable,1.7,0.25925925925925924
+PHL,Philippines,2010,16-24_FoodProd,Food Products,0.84,-0.08695652173913046
+PHL,Philippines,2010,25-26_Minerals,Minerals,1.21,0.09502262443438912
+PHL,Philippines,2010,27-27_Fuels,Fuels,0.12,-0.7857142857142857
+PHL,Philippines,2010,28-38_Chemicals,Chemicals,0.16,-0.7241379310344828
+PHL,Philippines,2010,39-40_PlastiRub,Plastic or Rubber,0.46,-0.36986301369863017
+PHL,Philippines,2010,41-43_HidesSkin,Hides and Skins,0.47,-0.36054421768707484
+PHL,Philippines,2010,44-49_Wood,Wood,0.51,-0.32450331125827814
+PHL,Philippines,2010,50-63_TextCloth,Textiles and Clothing,0.64,-0.2195121951219512
+PHL,Philippines,2010,64-67_Footwear,Footwear,0.11,-0.8018018018018017
+PHL,Philippines,2010,68-71_StoneGlas,Stone and Glass,0.5,-0.3333333333333333
+PHL,Philippines,2010,72-83_Metals,Metals,0.61,-0.24223602484472054
+PHL,Philippines,2010,84-85_MachElec,Mach and Elec,2.55,0.43661971830985913
+PHL,Philippines,2010,86-89_Transport,Transportation,0.23,-0.6260162601626017
+PHL,Philippines,2010,90-99_Miscellan,Miscellaneous,0.65,-0.21212121212121213
+PHL,Philippines,2010,AgrRaw,Agricultural Raw Materials,0.39,-0.4388489208633093
+PHL,Philippines,2010,Chemical,Chemical,0.22,-0.639344262295082
+PHL,Philippines,2010,Food,Food,1.07,0.03381642512077297
+PHL,Philippines,2010,Fuels,Fuel,0.12,-0.7857142857142857
+PHL,Philippines,2010,manuf,Manufactures,1.21,0.09502262443438912
+PHL,Philippines,2010,OresMtls,Ores and Metals,1.25,0.1111111111111111
+PHL,Philippines,2010,Textiles,Textiles,0.64,-0.2195121951219512
+PHL,Philippines,2010,Total,All Products,1.0,0.0
+PHL,Philippines,2010,Transp,Machinery and Transport Equipment,1.97,0.3265993265993266
+PHL,Philippines,2010,UNCTAD-SoP1,Raw materials,0.57,-0.2738853503184714
+PHL,Philippines,2010,UNCTAD-SoP2,Intermediate goods,0.43,-0.39860139860139865
+PHL,Philippines,2010,UNCTAD-SoP3,Consumer goods,0.44,-0.38888888888888895
+PHL,Philippines,2010,UNCTAD-SoP4,Capital goods,2.22,0.3788819875776398
+PHL,Philippines,2013,01-05_Animal,Animal,0.5,-0.3333333333333333
+PHL,Philippines,2013,06-15_Vegetable,Vegetable,1.68,0.2537313432835821
+PHL,Philippines,2013,16-24_FoodProd,Food Products,1.08,0.03846153846153849
+PHL,Philippines,2013,25-26_Minerals,Minerals,2.05,0.34426229508196715
+PHL,Philippines,2013,27-27_Fuels,Fuels,0.11,-0.8018018018018017
+PHL,Philippines,2013,28-38_Chemicals,Chemicals,0.16,-0.7241379310344828
+PHL,Philippines,2013,39-40_PlastiRub,Plastic or Rubber,0.47,-0.36054421768707484
+PHL,Philippines,2013,41-43_HidesSkin,Hides and Skins,0.75,-0.14285714285714285
+PHL,Philippines,2013,44-49_Wood,Wood,0.76,-0.13636363636363635
+PHL,Philippines,2013,50-63_TextCloth,Textiles and Clothing,0.82,-0.09890109890109894
+PHL,Philippines,2013,64-67_Footwear,Footwear,0.17,-0.7094017094017094
+PHL,Philippines,2013,68-71_StoneGlas,Stone and Glass,0.49,-0.3422818791946309
+PHL,Philippines,2013,72-83_Metals,Metals,0.63,-0.22699386503067487
+PHL,Philippines,2013,84-85_MachElec,Mach and Elec,2.53,0.43342776203966005
+PHL,Philippines,2013,86-89_Transport,Transportation,0.21,-0.6528925619834711
+PHL,Philippines,2013,90-99_Miscellan,Miscellaneous,0.79,-0.11731843575418992
+PHL,Philippines,2013,AgrRaw,Agricultural Raw Materials,0.49,-0.3422818791946309
+PHL,Philippines,2013,Chemical,Chemical,0.23,-0.6260162601626017
+PHL,Philippines,2013,Food,Food,1.18,0.08256880733944952
+PHL,Philippines,2013,Fuels,Fuel,0.11,-0.8018018018018017
+PHL,Philippines,2013,manuf,Manufactures,1.23,0.10313901345291479
+PHL,Philippines,2013,OresMtls,Ores and Metals,1.64,0.2424242424242424
+PHL,Philippines,2013,Textiles,Textiles,0.82,-0.09890109890109894
+PHL,Philippines,2013,Total,All Products,1.0,0.0
+PHL,Philippines,2013,Transp,Machinery and Transport Equipment,1.9,0.31034482758620685
+PHL,Philippines,2013,UNCTAD-SoP1,Raw materials,0.66,-0.2048192771084337
+PHL,Philippines,2013,UNCTAD-SoP2,Intermediate goods,0.45,-0.37931034482758624
+PHL,Philippines,2013,UNCTAD-SoP3,Consumer goods,0.57,-0.2738853503184714
+PHL,Philippines,2013,UNCTAD-SoP4,Capital goods,2.1,0.3548387096774194
+PHL,Philippines,2018,01-05_Animal,Animal,0.26,-0.5873015873015873
+PHL,Philippines,2018,06-15_Vegetable,Vegetable,1.52,0.20634920634920637
+PHL,Philippines,2018,16-24_FoodProd,Food Products,0.85,-0.08108108108108109
+PHL,Philippines,2018,25-26_Minerals,Minerals,1.42,0.17355371900826444
+PHL,Philippines,2018,27-27_Fuels,Fuels,0.13,-0.7699115044247788
+PHL,Philippines,2018,28-38_Chemicals,Chemicals,0.16,-0.7241379310344828
+PHL,Philippines,2018,39-40_PlastiRub,Plastic or Rubber,0.32,-0.515151515151515
+PHL,Philippines,2018,41-43_HidesSkin,Hides and Skins,1.44,0.180327868852459
+PHL,Philippines,2018,44-49_Wood,Wood,0.62,-0.2345679012345679
+PHL,Philippines,2018,50-63_TextCloth,Textiles and Clothing,0.54,-0.2987012987012987
+PHL,Philippines,2018,64-67_Footwear,Footwear,0.36,-0.4705882352941177
+PHL,Philippines,2018,68-71_StoneGlas,Stone and Glass,0.5,-0.3333333333333333
+PHL,Philippines,2018,72-83_Metals,Metals,0.5,-0.3333333333333333
+PHL,Philippines,2018,84-85_MachElec,Mach and Elec,2.51,0.4301994301994302
+PHL,Philippines,2018,86-89_Transport,Transportation,0.18,-0.6949152542372882
+PHL,Philippines,2018,90-99_Miscellan,Miscellaneous,0.7,-0.17647058823529416
+PHL,Philippines,2018,AgrRaw,Agricultural Raw Materials,0.41,-0.41843971631205684
+PHL,Philippines,2018,Chemical,Chemical,0.17,-0.7094017094017094
+PHL,Philippines,2018,Food,Food,0.99,-0.005025125628140708
+PHL,Philippines,2018,Fuels,Fuel,0.13,-0.7699115044247788
+PHL,Philippines,2018,manuf,Manufactures,1.18,0.08256880733944952
+PHL,Philippines,2018,OresMtls,Ores and Metals,1.23,0.10313901345291479
+PHL,Philippines,2018,Textiles,Textiles,0.54,-0.2987012987012987
+PHL,Philippines,2018,Total,All Products,1.0,0.0
+PHL,Philippines,2018,Transp,Machinery and Transport Equipment,1.86,0.3006993006993007
+PHL,Philippines,2018,UNCTAD-SoP1,Raw materials,0.58,-0.2658227848101266
+PHL,Philippines,2018,UNCTAD-SoP2,Intermediate goods,0.41,-0.41843971631205684
+PHL,Philippines,2018,UNCTAD-SoP3,Consumer goods,0.56,-0.282051282051282
+PHL,Philippines,2018,UNCTAD-SoP4,Capital goods,2.01,0.33554817275747506
+PHL,Philippines,2022,01-05_Animal,Animal,0.17,-0.7094017094017094
+PHL,Philippines,2022,06-15_Vegetable,Vegetable,1.19,0.08675799086757989
+PHL,Philippines,2022,16-24_FoodProd,Food Products,0.79,-0.11731843575418992
+PHL,Philippines,2022,25-26_Minerals,Minerals,1.52,0.20634920634920637
+PHL,Philippines,2022,27-27_Fuels,Fuels,0.08,-0.8518518518518519
+PHL,Philippines,2022,28-38_Chemicals,Chemicals,0.16,-0.7241379310344828
+PHL,Philippines,2022,39-40_PlastiRub,Plastic or Rubber,0.31,-0.5267175572519084
+PHL,Philippines,2022,41-43_HidesSkin,Hides and Skins,2.01,0.33554817275747506
+PHL,Philippines,2022,44-49_Wood,Wood,0.6,-0.25
+PHL,Philippines,2022,50-63_TextCloth,Textiles and Clothing,0.47,-0.36054421768707484
+PHL,Philippines,2022,64-67_Footwear,Footwear,0.4,-0.4285714285714286
+PHL,Philippines,2022,68-71_StoneGlas,Stone and Glass,1.75,0.2727272727272727
+PHL,Philippines,2022,72-83_Metals,Metals,0.52,-0.3157894736842105
+PHL,Philippines,2022,84-85_MachElec,Mach and Elec,2.48,0.42528735632183906
+PHL,Philippines,2022,86-89_Transport,Transportation,0.15,-0.7391304347826088
+PHL,Philippines,2022,90-99_Miscellan,Miscellaneous,0.78,-0.12359550561797751
+PHL,Philippines,2022,AgrRaw,Agricultural Raw Materials,0.51,-0.32450331125827814
+PHL,Philippines,2022,Chemical,Chemical,0.16,-0.7241379310344828
+PHL,Philippines,2022,Food,Food,0.83,-0.092896174863388
+PHL,Philippines,2022,Fuels,Fuel,0.08,-0.8518518518518519
+PHL,Philippines,2022,manuf,Manufactures,1.18,0.08256880733944952
+PHL,Philippines,2022,OresMtls,Ores and Metals,1.28,0.12280701754385964
+PHL,Philippines,2022,Textiles,Textiles,0.48,-0.35135135135135137
+PHL,Philippines,2022,Total,All Products,1.0,0.0
+PHL,Philippines,2022,Transp,Machinery and Transport Equipment,1.95,0.3220338983050847
+PHL,Philippines,2022,UNCTAD-SoP1,Raw materials,0.57,-0.2738853503184714
+PHL,Philippines,2022,UNCTAD-SoP2,Intermediate goods,0.61,-0.24223602484472054
+PHL,Philippines,2022,UNCTAD-SoP3,Consumer goods,0.57,-0.2738853503184714
+PHL,Philippines,2022,UNCTAD-SoP4,Capital goods,2.01,0.33554817275747506
+PHL,Philippines,2023,01-05_Animal,Animal,0.2,-0.6666666666666667
+PHL,Philippines,2023,06-15_Vegetable,Vegetable,1.09,0.04306220095693784
+PHL,Philippines,2023,16-24_FoodProd,Food Products,0.77,-0.12994350282485875
+PHL,Philippines,2023,25-26_Minerals,Minerals,1.48,0.1935483870967742
+PHL,Philippines,2023,27-27_Fuels,Fuels,0.09,-0.8348623853211009
+PHL,Philippines,2023,28-38_Chemicals,Chemicals,0.16,-0.7241379310344828
+PHL,Philippines,2023,39-40_PlastiRub,Plastic or Rubber,0.35,-0.48148148148148145
+PHL,Philippines,2023,41-43_HidesSkin,Hides and Skins,2.06,0.3464052287581699
+PHL,Philippines,2023,44-49_Wood,Wood,0.73,-0.15606936416184972
+PHL,Philippines,2023,50-63_TextCloth,Textiles and Clothing,0.46,-0.36986301369863017
+PHL,Philippines,2023,64-67_Footwear,Footwear,0.44,-0.38888888888888895
+PHL,Philippines,2023,68-71_StoneGlas,Stone and Glass,0.95,-0.025641025641025664
+PHL,Philippines,2023,72-83_Metals,Metals,0.68,-0.19047619047619044
+PHL,Philippines,2023,84-85_MachElec,Mach and Elec,2.48,0.42528735632183906
+PHL,Philippines,2023,86-89_Transport,Transportation,0.13,-0.7699115044247788
+PHL,Philippines,2023,90-99_Miscellan,Miscellaneous,0.71,-0.16959064327485382
+PHL,Philippines,2023,AgrRaw,Agricultural Raw Materials,0.51,-0.32450331125827814
+PHL,Philippines,2023,Chemical,Chemical,0.17,-0.7094017094017094
+PHL,Philippines,2023,Food,Food,0.78,-0.12359550561797751
+PHL,Philippines,2023,Fuels,Fuel,0.09,-0.8348623853211009
+PHL,Philippines,2023,manuf,Manufactures,1.18,0.08256880733944952
+PHL,Philippines,2023,OresMtls,Ores and Metals,1.5,0.2
+PHL,Philippines,2023,Textiles,Textiles,0.47,-0.36054421768707484
+PHL,Philippines,2023,Total,All Products,1.0,0.0
+PHL,Philippines,2023,Transp,Machinery and Transport Equipment,1.88,0.3055555555555555
+PHL,Philippines,2023,UNCTAD-SoP1,Raw materials,0.63,-0.22699386503067487
+PHL,Philippines,2023,UNCTAD-SoP2,Intermediate goods,0.49,-0.3422818791946309
+PHL,Philippines,2023,UNCTAD-SoP3,Consumer goods,0.62,-0.2345679012345679
+PHL,Philippines,2023,UNCTAD-SoP4,Capital goods,1.91,0.31271477663230235
