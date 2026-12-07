@@ -1,0 +1,1408 @@
+iso3,country,year,value
+AFE,Africa Eastern and Southern,2022,2.63636363636364
+AFE,Africa Eastern and Southern,2018,2.475
+AFE,Africa Eastern and Southern,2016,2.52882814285714
+AFE,Africa Eastern and Southern,2014,2.43272827272727
+AFE,Africa Eastern and Southern,2012,2.40947368421053
+AFE,Africa Eastern and Southern,2010,2.265
+AFE,Africa Eastern and Southern,2007,2.36809523809524
+AFW,Africa Western and Central,2022,2.52
+AFW,Africa Western and Central,2018,2.31666666666667
+AFW,Africa Western and Central,2016,2.30273789473684
+AFW,Africa Western and Central,2014,2.38331555
+AFW,Africa Western and Central,2012,2.43555555555556
+AFW,Africa Western and Central,2010,2.30166666666667
+AFW,Africa Western and Central,2007,2.28277777777778
+ARB,Arab World,2022,2.75625
+ARB,Arab World,2018,2.56666666666667
+ARB,Arab World,2016,2.6405305
+ARB,Arab World,2014,2.5852812
+ARB,Arab World,2012,2.6165
+ARB,Arab World,2010,2.58894736842105
+ARB,Arab World,2007,2.56157894736842
+CSS,Caribbean small states,2022,2.52
+CSS,Caribbean small states,2018,2.26
+CSS,Caribbean small states,2016,2.561395
+CSS,Caribbean small states,2014,2.5926615
+CSS,Caribbean small states,2012,2.51
+CSS,Caribbean small states,2010,2.47
+CSS,Caribbean small states,2007,1.95
+CEB,Central Europe and the Baltics,2022,3.45454545454545
+CEB,Central Europe and the Baltics,2018,3.14090909090909
+CEB,Central Europe and the Baltics,2016,3.25132154545454
+CEB,Central Europe and the Baltics,2014,3.24064709090909
+CEB,Central Europe and the Baltics,2012,3.03272727272727
+CEB,Central Europe and the Baltics,2010,2.95363636363636
+CEB,Central Europe and the Baltics,2007,2.94454545454545
+EAR,Early-demographic dividend,2022,2.74186046511628
+EAR,Early-demographic dividend,2018,2.56127659574468
+EAR,Early-demographic dividend,2016,2.59807868
+EAR,Early-demographic dividend,2014,2.67218814
+EAR,Early-demographic dividend,2012,2.57851063829787
+EAR,Early-demographic dividend,2010,2.53816326530612
+EAR,Early-demographic dividend,2007,2.42936170212766
+EAS,East Asia & Pacific,2022,3.32631578947368
+EAS,East Asia & Pacific,2018,3.13190476190476
+EAS,East Asia & Pacific,2016,3.06985442857143
+EAS,East Asia & Pacific,2014,3.12525935
+EAS,East Asia & Pacific,2012,3.0405
+EAS,East Asia & Pacific,2010,3.0055
+EAS,East Asia & Pacific,2007,3.006
+EAP,East Asia & Pacific (excluding high income),2022,2.95
+EAP,East Asia & Pacific (excluding high income),2018,2.77307692307692
+EAP,East Asia & Pacific (excluding high income),2016,2.69892784615385
+EAP,East Asia & Pacific (excluding high income),2014,2.78735892307692
+EAP,East Asia & Pacific (excluding high income),2012,2.64307692307692
+EAP,East Asia & Pacific (excluding high income),2010,2.58153846153846
+EAP,East Asia & Pacific (excluding high income),2007,2.53923076923077
+TEA,East Asia & Pacific (IDA & IBRD countries),2022,2.95
+TEA,East Asia & Pacific (IDA & IBRD countries),2018,2.77307692307692
+TEA,East Asia & Pacific (IDA & IBRD countries),2016,2.69892784615385
+TEA,East Asia & Pacific (IDA & IBRD countries),2014,2.78735892307692
+TEA,East Asia & Pacific (IDA & IBRD countries),2012,2.64307692307692
+TEA,East Asia & Pacific (IDA & IBRD countries),2010,2.58153846153846
+TEA,East Asia & Pacific (IDA & IBRD countries),2007,2.53923076923077
+EMU,Euro area,2022,3.72380952380952
+EMU,Euro area,2018,3.46190476190476
+EMU,Euro area,2016,3.52034814285714
+EMU,Euro area,2014,3.50375271428571
+EMU,Euro area,2012,3.42904761904762
+EMU,Euro area,2010,3.3752380952381
+EMU,Euro area,2007,3.4095
+ECS,Europe & Central Asia,2022,3.38043478260869
+ECS,Europe & Central Asia,2018,3.20893617021277
+ECS,Europe & Central Asia,2016,3.16558359574468
+ECS,Europe & Central Asia,2014,3.21669368085106
+ECS,Europe & Central Asia,2012,3.15978723404255
+ECS,Europe & Central Asia,2010,3.1036170212766
+ECS,Europe & Central Asia,2007,3.04318181818182
+ECA,Europe & Central Asia (excluding high income),2022,2.72666666666667
+ECA,Europe & Central Asia (excluding high income),2018,2.58
+ECA,Europe & Central Asia (excluding high income),2016,2.40785075
+ECA,Europe & Central Asia (excluding high income),2014,2.5749356875
+ECA,Europe & Central Asia (excluding high income),2012,2.593125
+ECA,Europe & Central Asia (excluding high income),2010,2.500625
+ECA,Europe & Central Asia (excluding high income),2007,2.25642857142857
+TEC,Europe & Central Asia (IDA & IBRD countries),2022,2.855
+TEC,Europe & Central Asia (IDA & IBRD countries),2018,2.69809523809524
+TEC,Europe & Central Asia (IDA & IBRD countries),2016,2.56031442857143
+TEC,Europe & Central Asia (IDA & IBRD countries),2014,2.69526633333333
+TEC,Europe & Central Asia (IDA & IBRD countries),2012,2.68047619047619
+TEC,Europe & Central Asia (IDA & IBRD countries),2010,2.56380952380952
+TEC,Europe & Central Asia (IDA & IBRD countries),2007,2.40210526315789
+EUU,European Union,2022,3.70740740740741
+EUU,European Union,2018,3.49148148148148
+EUU,European Union,2016,3.53319625925926
+EUU,European Union,2014,3.51156707407407
+EUU,European Union,2012,3.43333333333333
+EUU,European Union,2010,3.37074074074074
+EUU,European Union,2007,3.38653846153846
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2022,2.3
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2018,2.3085
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2016,2.3110522
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2014,2.29215557142857
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2012,2.35888888888889
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2010,2.35
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2007,2.21
+HPC,Heavily indebted poor countries (HIPC),2022,2.49166666666667
+HPC,Heavily indebted poor countries (HIPC),2018,2.36314285714286
+HPC,Heavily indebted poor countries (HIPC),2016,2.35168511111111
+HPC,Heavily indebted poor countries (HIPC),2014,2.35795127027027
+HPC,Heavily indebted poor countries (HIPC),2012,2.351875
+HPC,Heavily indebted poor countries (HIPC),2010,2.26029411764706
+HPC,Heavily indebted poor countries (HIPC),2007,2.28888888888889
+XD,High income,2022,3.58571428571429
+XD,High income,2018,3.40678571428571
+XD,High income,2016,3.45001278571429
+XD,High income,2014,3.4480387037037
+XD,High income,2012,3.37716981132076
+XD,High income,2010,3.35333333333333
+XD,High income,2007,3.3543137254902
+IBD,IBRD only,2022,2.8537037037037
+IBD,IBRD only,2018,2.69810344827586
+IBD,IBRD only,2016,2.69336686440678
+IBD,IBRD only,2014,2.79118557894737
+IBD,IBRD only,2012,2.73206896551724
+IBD,IBRD only,2010,2.66578947368421
+IBD,IBRD only,2007,2.55528301886792
+IBT,IDA & IBRD total,2022,2.70425531914894
+IBT,IDA & IBRD total,2018,2.5378947368421
+IBT,IDA & IBRD total,2016,2.52815152631579
+IBT,IDA & IBRD total,2014,2.58701691304348
+IBT,IDA & IBRD total,2012,2.55818181818182
+IBT,IDA & IBRD total,2010,2.471
+IBT,IDA & IBRD total,2007,2.40073394495413
+IDB,IDA blend,2022,2.425
+IDB,IDA blend,2018,2.485
+IDB,IDA blend,2016,2.5115536
+IDB,IDA blend,2014,2.500697
+IDB,IDA blend,2012,2.398
+IDB,IDA blend,2010,2.37111111111111
+IDB,IDA blend,2007,2.25333333333333
+IDX,IDA only,2022,2.521875
+IDX,IDA only,2018,2.34739130434783
+IDX,IDA only,2016,2.31522428888889
+IDX,IDA only,2014,2.3625499375
+IDX,IDA only,2012,2.35619047619048
+IDX,IDA only,2010,2.23909090909091
+IDX,IDA only,2007,2.25468085106383
+IDA,IDA total,2022,2.5025
+IDA,IDA total,2018,2.37196428571429
+IDA,IDA total,2016,2.35092052727273
+IDA,IDA total,2014,2.38636839655172
+IDA,IDA total,2012,2.36423076923077
+IDA,IDA total,2010,2.26150943396226
+IDA,IDA total,2007,2.25446428571429
+LTE,Late-demographic dividend,2022,3.02564102564103
+LTE,Late-demographic dividend,2018,2.83232558139535
+LTE,Late-demographic dividend,2016,2.8057946097561
+LTE,Late-demographic dividend,2014,2.8901324
+LTE,Late-demographic dividend,2012,2.78880952380952
+LTE,Late-demographic dividend,2010,2.76512195121951
+LTE,Late-demographic dividend,2007,2.62216216216216
+LCN,Latin America & Caribbean,2022,2.688
+LCN,Latin America & Caribbean,2018,2.59217391304348
+LCN,Latin America & Caribbean,2016,2.603336125
+LCN,Latin America & Caribbean,2014,2.7290372173913
+LCN,Latin America & Caribbean,2012,2.64045454545455
+LCN,Latin America & Caribbean,2010,2.62130434782609
+LCN,Latin America & Caribbean,2007,2.52238095238095
+LAC,Latin America & Caribbean (excluding high income),2022,2.62941176470588
+LAC,Latin America & Caribbean (excluding high income),2018,2.560625
+LAC,Latin America & Caribbean (excluding high income),2016,2.53404288235294
+LAC,Latin America & Caribbean (excluding high income),2014,2.71085182352941
+LAC,Latin America & Caribbean (excluding high income),2012,2.6075
+LAC,Latin America & Caribbean (excluding high income),2010,2.59941176470588
+LAC,Latin America & Caribbean (excluding high income),2007,2.51375
+TLA,Latin America & the Caribbean (IDA & IBRD countries),2022,2.71739130434783
+TLA,Latin America & the Caribbean (IDA & IBRD countries),2018,2.62619047619048
+TLA,Latin America & the Caribbean (IDA & IBRD countries),2016,2.61313059090909
+TLA,Latin America & the Caribbean (IDA & IBRD countries),2014,2.75089042857143
+TLA,Latin America & the Caribbean (IDA & IBRD countries),2012,2.6595
+TLA,Latin America & the Caribbean (IDA & IBRD countries),2010,2.65333333333333
+TLA,Latin America & the Caribbean (IDA & IBRD countries),2007,2.52238095238095
+LDC,Least developed countries: UN classification,2022,2.49583333333333
+LDC,Least developed countries: UN classification,2018,2.31945945945946
+LDC,Least developed countries: UN classification,2016,2.32480011111111
+LDC,Least developed countries: UN classification,2014,2.340131
+LDC,Least developed countries: UN classification,2012,2.31030303030303
+LDC,Least developed countries: UN classification,2010,2.20457142857143
+LDC,Least developed countries: UN classification,2007,2.25307692307692
+LMY,Low & middle income,2022,2.65301204819277
+LMY,Low & middle income,2018,2.49769230769231
+LMY,Low & middle income,2016,2.48613595192308
+LMY,Low & middle income,2014,2.5511425
+LMY,Low & middle income,2012,2.5260396039604
+LMY,Low & middle income,2010,2.44009900990099
+LMY,Low & middle income,2007,2.37252525252525
+XM,Low income,2022,2.42857142857143
+XM,Low income,2018,2.32476190476191
+XM,Low income,2016,2.26986642105263
+XM,Low income,2014,2.31533747619048
+XM,Low income,2012,2.31111111111111
+XM,Low income,2010,2.1365
+XM,Low income,2007,2.18714285714286
+XN,Lower middle income,2022,2.6
+XN,Lower middle income,2018,2.42
+XN,Lower middle income,2016,2.43398202380952
+XN,Lower middle income,2014,2.47249724390244
+XN,Lower middle income,2012,2.44589743589744
+XN,Lower middle income,2010,2.41837837837838
+XN,Lower middle income,2007,2.32428571428572
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",2022,2.86470588235294
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",2018,2.64681818181818
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",2016,2.77781761904762
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",2014,2.7357523
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",2012,2.67238095238095
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",2010,2.70761904761905
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",2007,2.53315789473684
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",2022,2.32222222222222
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",2018,2.36642857142857
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",2016,2.467993
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",2014,2.44752925
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",2012,2.48428571428571
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",2010,2.47692307692308
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",2007,2.24416666666667
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",2022,2.32222222222222
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",2018,2.36642857142857
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",2016,2.467993
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",2014,2.44752925
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",2012,2.48428571428571
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",2010,2.47692307692308
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",2007,2.24416666666667
+MIC,Middle income,2022,2.69855072463768
+MIC,Middle income,2018,2.54144578313253
+MIC,Middle income,2016,2.53447855294118
+MIC,Middle income,2014,2.60940021176471
+MIC,Middle income,2012,2.57265060240964
+MIC,Middle income,2010,2.51506172839506
+MIC,Middle income,2007,2.4224358974359
+NAC,North America,2022,4.05
+NAC,North America,2018,3.885
+NAC,North America,2016,3.9557095
+NAC,North America,2014,3.9554335
+NAC,North America,2012,3.905
+NAC,North America,2010,3.955
+NAC,North America,2007,3.85
+OED,OECD members,2022,3.73157894736842
+OED,OECD members,2018,3.58105263157895
+OED,OECD members,2016,3.59499055263158
+OED,OECD members,2014,3.59848971052632
+OED,OECD members,2012,3.50810810810811
+OED,OECD members,2010,3.51552631578947
+OED,OECD members,2007,3.48486486486487
+OSS,Other small states,2022,3.0625
+OSS,Other small states,2018,2.71666666666667
+OSS,Other small states,2016,2.59993072727273
+OSS,Other small states,2014,2.71209154545455
+OSS,Other small states,2012,2.64090909090909
+OSS,Other small states,2010,2.573
+OSS,Other small states,2007,2.3675
+PSS,Pacific island small states,2022,2.6
+PSS,Pacific island small states,2018,2.52
+PSS,Pacific island small states,2016,2.3418485
+PSS,Pacific island small states,2014,2.468586
+PSS,Pacific island small states,2012,2.16
+PSS,Pacific island small states,2010,2.19
+PSS,Pacific island small states,2007,2.1
+PST,Post-demographic dividend,2022,3.68333333333333
+PST,Post-demographic dividend,2018,3.584
+PST,Post-demographic dividend,2016,3.57702134285714
+PST,Post-demographic dividend,2014,3.5521762
+PST,Post-demographic dividend,2012,3.536
+PST,Post-demographic dividend,2010,3.49470588235294
+PST,Post-demographic dividend,2007,3.52878787878788
+PRE,Pre-demographic dividend,2022,2.43
+PRE,Pre-demographic dividend,2018,2.32454545454545
+PRE,Pre-demographic dividend,2016,2.3517215
+PRE,Pre-demographic dividend,2014,2.33283912121212
+PRE,Pre-demographic dividend,2012,2.355
+PRE,Pre-demographic dividend,2010,2.244
+PRE,Pre-demographic dividend,2007,2.31354838709677
+SST,Small states,2022,2.82
+SST,Small states,2018,2.61294117647059
+SST,Small states,2016,2.560445
+SST,Small states,2014,2.66370013333333
+SST,Small states,2012,2.55933333333333
+SST,Small states,2010,2.50357142857143
+SST,Small states,2007,2.299
+SAS,South Asia,2022,2.875
+SAS,South Asia,2018,2.52166666666667
+SAS,South Asia,2016,2.5852832
+SAS,South Asia,2014,2.72421716666667
+SAS,South Asia,2012,2.632
+SAS,South Asia,2010,2.38166666666667
+SAS,South Asia,2007,2.462
+TSA,South Asia (IDA & IBRD),2022,2.875
+TSA,South Asia (IDA & IBRD),2018,2.52166666666667
+TSA,South Asia (IDA & IBRD),2016,2.5852832
+TSA,South Asia (IDA & IBRD),2014,2.72421716666667
+TSA,South Asia (IDA & IBRD),2012,2.632
+TSA,South Asia (IDA & IBRD),2010,2.38166666666667
+TSA,South Asia (IDA & IBRD),2007,2.462
+SSF,Sub-Saharan Africa,2022,2.56923076923077
+SSF,Sub-Saharan Africa,2018,2.38974358974359
+SSF,Sub-Saharan Africa,2016,2.421435275
+SSF,Sub-Saharan Africa,2014,2.40919840476191
+SSF,Sub-Saharan Africa,2012,2.42216216216216
+SSF,Sub-Saharan Africa,2010,2.28333333333333
+SSF,Sub-Saharan Africa,2007,2.32871794871795
+SSA,Sub-Saharan Africa (excluding high income),2022,2.56923076923077
+SSA,Sub-Saharan Africa (excluding high income),2018,2.38974358974359
+SSA,Sub-Saharan Africa (excluding high income),2016,2.421435275
+SSA,Sub-Saharan Africa (excluding high income),2014,2.40919840476191
+SSA,Sub-Saharan Africa (excluding high income),2012,2.42216216216216
+SSA,Sub-Saharan Africa (excluding high income),2010,2.28333333333333
+SSA,Sub-Saharan Africa (excluding high income),2007,2.32871794871795
+TSS,Sub-Saharan Africa (IDA & IBRD countries),2022,2.56923076923077
+TSS,Sub-Saharan Africa (IDA & IBRD countries),2018,2.38974358974359
+TSS,Sub-Saharan Africa (IDA & IBRD countries),2016,2.421435275
+TSS,Sub-Saharan Africa (IDA & IBRD countries),2014,2.4091984047619
+TSS,Sub-Saharan Africa (IDA & IBRD countries),2012,2.42216216216216
+TSS,Sub-Saharan Africa (IDA & IBRD countries),2010,2.28333333333333
+TSS,Sub-Saharan Africa (IDA & IBRD countries),2007,2.32871794871795
+XT,Upper middle income,2022,2.76585365853659
+XT,Upper middle income,2018,2.64909090909091
+XT,Upper middle income,2016,2.63263795348837
+XT,Upper middle income,2014,2.73696888636364
+XT,Upper middle income,2012,2.685
+XT,Upper middle income,2010,2.59636363636364
+XT,Upper middle income,2007,2.53694444444444
+WLD,World,2022,3.02877697841726
+WLD,World,2018,2.815875
+WLD,World,2016,2.82349284375
+WLD,World,2014,2.85384496875
+WLD,World,2012,2.81896103896104
+WLD,World,2010,2.75825806451613
+WLD,World,2007,2.70633333333333
+AFG,Afghanistan,2022,2.0
+AFG,Afghanistan,2018,1.92
+AFG,Afghanistan,2016,2.145073
+AFG,Afghanistan,2014,2.119709
+AFG,Afghanistan,2012,2.16
+AFG,Afghanistan,2010,2.09
+AFG,Afghanistan,2007,1.25
+ALB,Albania,2022,2.3
+ALB,Albania,2018,2.56
+ALB,Albania,2016,2.484833
+ALB,Albania,2012,2.65
+ALB,Albania,2010,2.39
+ALB,Albania,2007,2.0
+DZA,Algeria,2022,2.2
+DZA,Algeria,2018,2.39
+DZA,Algeria,2016,2.912498
+DZA,Algeria,2014,2.540816
+DZA,Algeria,2012,2.13
+DZA,Algeria,2010,2.24
+DZA,Algeria,2007,1.92
+AGO,Angola,2022,2.3
+AGO,Angola,2018,2.0
+AGO,Angola,2016,2.31063
+AGO,Angola,2014,2.311173
+AGO,Angola,2012,2.0
+AGO,Angola,2010,2.02
+AGO,Angola,2007,2.5
+ATG,Antigua and Barbuda,2022,2.9
+ARG,Argentina,2022,2.7
+ARG,Argentina,2018,2.78
+ARG,Argentina,2016,2.825233
+ARG,Argentina,2014,2.930554
+ARG,Argentina,2012,2.95
+ARG,Argentina,2010,3.03
+ARG,Argentina,2007,3.0
+ARM,Armenia,2022,2.6
+ARM,Armenia,2018,2.5
+ARM,Armenia,2016,2.206495
+ARM,Armenia,2014,2.75
+ARM,Armenia,2012,2.4
+ARM,Armenia,2010,2.59
+ARM,Armenia,2007,2.11
+AUS,Australia,2022,3.9
+AUS,Australia,2018,3.71
+AUS,Australia,2016,3.871699
+AUS,Australia,2014,3.748209
+AUS,Australia,2012,3.75
+AUS,Australia,2010,3.77
+AUS,Australia,2007,3.76
+AUT,Austria,2022,4.0
+AUT,Austria,2018,4.08
+AUT,Austria,2016,4.181863
+AUT,Austria,2014,3.558489
+AUT,Austria,2012,4.1
+AUT,Austria,2010,3.7
+AUT,Austria,2007,4.13
+AZE,Azerbaijan,2014,2.142857
+AZE,Azerbaijan,2012,2.14
+AZE,Azerbaijan,2010,2.48
+AZE,Azerbaijan,2007,2.0
+BHS,"Bahamas, The",2022,2.5
+BHS,"Bahamas, The",2018,2.27
+BHS,"Bahamas, The",2016,2.741194
+BHS,"Bahamas, The",2014,2.915029
+BHS,"Bahamas, The",2012,2.69
+BHS,"Bahamas, The",2010,2.69
+BHR,Bahrain,2022,3.3
+BHR,Bahrain,2018,2.86
+BHR,Bahrain,2016,3.383041
+BHR,Bahrain,2014,3.04
+BHR,Bahrain,2012,2.94
+BHR,Bahrain,2010,3.36
+BHR,Bahrain,2007,2.75
+BGD,Bangladesh,2022,2.7
+BGD,Bangladesh,2018,2.48
+BGD,Bangladesh,2016,2.673939
+BGD,Bangladesh,2014,2.636364
+BGD,Bangladesh,2010,2.44
+BGD,Bangladesh,2007,2.33
+BLR,Belarus,2022,2.6
+BLR,Belarus,2018,2.64
+BLR,Belarus,2016,2.316265
+BLR,Belarus,2014,2.462317
+BLR,Belarus,2012,2.65
+BLR,Belarus,2007,2.13
+BEL,Belgium,2022,4.2
+BEL,Belgium,2018,4.13
+BEL,Belgium,2016,4.070602
+BEL,Belgium,2014,4.111112
+BEL,Belgium,2012,3.98
+BEL,Belgium,2010,4.13
+BEL,Belgium,2007,3.95
+BEN,Benin,2022,3.0
+BEN,Benin,2018,2.5
+BEN,Benin,2016,2.471603
+BEN,Benin,2014,2.351515
+BEN,Benin,2012,2.9
+BEN,Benin,2010,2.64
+BEN,Benin,2007,2.56
+BTN,Bhutan,2022,2.6
+BTN,Bhutan,2018,2.35
+BTN,Bhutan,2016,2.295238
+BTN,Bhutan,2014,2.482645
+BTN,Bhutan,2012,2.42
+BTN,Bhutan,2010,2.24
+BTN,Bhutan,2007,2.18
+BOL,Bolivia,2022,2.4
+BOL,Bolivia,2018,2.21
+BOL,Bolivia,2016,1.899266
+BOL,Bolivia,2014,2.67849
+BOL,Bolivia,2012,2.58
+BOL,Bolivia,2010,2.38
+BOL,Bolivia,2007,2.17
+BIH,Bosnia and Herzegovina,2022,2.9
+BIH,Bosnia and Herzegovina,2018,2.8
+BIH,Bosnia and Herzegovina,2016,2.523669
+BIH,Bosnia and Herzegovina,2014,2.732867
+BIH,Bosnia and Herzegovina,2012,2.93
+BIH,Bosnia and Herzegovina,2010,2.3
+BIH,Bosnia and Herzegovina,2007,2.37
+BWA,Botswana,2022,3.4
+BWA,Botswana,2016,2.735162
+BWA,Botswana,2014,2.577192
+BWA,Botswana,2012,2.74
+BWA,Botswana,2010,2.29
+BRA,Brazil,2022,3.3
+BRA,Brazil,2018,3.09
+BRA,Brazil,2016,3.122646
+BRA,Brazil,2014,3.050503
+BRA,Brazil,2012,3.12
+BRA,Brazil,2010,3.3
+BRA,Brazil,2007,2.94
+BRN,Brunei Darussalam,2018,2.71
+BRN,Brunei Darussalam,2016,2.567273
+BGR,Bulgaria,2022,3.3
+BGR,Bulgaria,2018,2.88
+BGR,Bulgaria,2016,3.057436
+BGR,Bulgaria,2014,3.0
+BGR,Bulgaria,2012,3.1
+BGR,Bulgaria,2010,2.85
+BGR,Bulgaria,2007,2.86
+BFA,Burkina Faso,2022,2.4
+BFA,Burkina Faso,2018,2.46
+BFA,Burkina Faso,2016,2.78154
+BFA,Burkina Faso,2014,2.633929
+BFA,Burkina Faso,2012,2.28
+BFA,Burkina Faso,2010,2.02
+BFA,Burkina Faso,2007,2.33
+BDI,Burundi,2018,2.33
+BDI,Burundi,2016,2.461408
+BDI,Burundi,2014,2.51
+BDI,Burundi,2012,1.43
+BDI,Burundi,2007,2.5
+KHM,Cambodia,2022,2.4
+KHM,Cambodia,2018,2.41
+KHM,Cambodia,2016,2.604865
+KHM,Cambodia,2014,2.666667
+KHM,Cambodia,2012,2.5
+KHM,Cambodia,2010,2.29
+KHM,Cambodia,2007,2.47
+CMR,Cameroon,2022,2.1
+CMR,Cameroon,2018,2.6
+CMR,Cameroon,2016,2.316804
+CMR,Cameroon,2014,2.520408
+CMR,Cameroon,2012,2.41
+CMR,Cameroon,2010,2.53
+CMR,Cameroon,2007,2.25
+CAN,Canada,2022,4.2
+CAN,Canada,2018,3.9
+CAN,Canada,2016,3.897193
+CAN,Canada,2014,3.940668
+CAN,Canada,2012,3.85
+CAN,Canada,2010,3.99
+CAN,Canada,2007,3.85
+CAF,Central African Republic,2022,2.9
+CAF,Central African Republic,2018,1.93
+CAF,Central African Republic,2014,2.307936
+TCD,Chad,2018,2.62
+TCD,Chad,2016,2.058635
+TCD,Chad,2014,2.337963
+TCD,Chad,2012,2.0
+TCD,Chad,2010,2.04
+TCD,Chad,2007,1.82
+CHL,Chile,2022,3.1
+CHL,Chile,2018,3.13
+CHL,Chile,2016,2.972946
+CHL,Chile,2014,3.194292
+CHL,Chile,2012,3.0
+CHL,Chile,2010,2.94
+CHL,Chile,2007,3.19
+CHN,China,2022,3.8
+CHN,China,2018,3.59
+CHN,China,2016,3.620071
+CHN,China,2014,3.460197
+CHN,China,2012,3.47
+CHN,China,2010,3.49
+CHN,China,2007,3.4
+COL,Colombia,2022,3.1
+COL,Colombia,2018,2.87
+COL,Colombia,2016,2.672612
+COL,Colombia,2014,2.640476
+COL,Colombia,2012,2.95
+COL,Colombia,2010,2.75
+COL,Colombia,2007,2.44
+COM,Comoros,2018,2.21
+COM,Comoros,2016,2.604934
+COM,Comoros,2014,2.260294
+COM,Comoros,2012,2.2
+COM,Comoros,2010,2.26
+COM,Comoros,2007,2.64
+COD,"Congo, Dem. Rep.",2022,2.4
+COD,"Congo, Dem. Rep.",2018,2.49
+COD,"Congo, Dem. Rep.",2016,2.333415
+COD,"Congo, Dem. Rep.",2014,1.837745
+COD,"Congo, Dem. Rep.",2012,2.17
+COD,"Congo, Dem. Rep.",2010,2.93
+COG,"Congo, Rep.",2022,2.9
+COG,"Congo, Rep.",2018,2.28
+COG,"Congo, Rep.",2016,2.262626
+COG,"Congo, Rep.",2014,2.166667
+COG,"Congo, Rep.",2012,2.15
+COG,"Congo, Rep.",2010,2.42
+CRI,Costa Rica,2022,2.9
+CRI,Costa Rica,2018,2.7
+CRI,Costa Rica,2016,2.551282
+CRI,Costa Rica,2014,2.861821
+CRI,Costa Rica,2012,2.53
+CRI,Costa Rica,2010,2.8
+CRI,Costa Rica,2007,2.43
+CIV,Cote d'Ivoire,2018,3.23
+CIV,Cote d'Ivoire,2016,2.617236
+CIV,Cote d'Ivoire,2014,2.623745
+CIV,Cote d'Ivoire,2012,2.73
+CIV,Cote d'Ivoire,2010,2.57
+CIV,Cote d'Ivoire,2007,2.38
+HRV,Croatia,2022,3.4
+HRV,Croatia,2018,3.1
+HRV,Croatia,2016,3.214506
+HRV,Croatia,2014,3.0
+HRV,Croatia,2012,2.92
+HRV,Croatia,2010,2.53
+HRV,Croatia,2007,2.83
+CUB,Cuba,2022,2.2
+CUB,Cuba,2018,2.2
+CUB,Cuba,2016,2.25
+CUB,Cuba,2014,2.084128
+CUB,Cuba,2012,2.21
+CUB,Cuba,2010,1.88
+CYP,Cyprus,2022,3.2
+CYP,Cyprus,2018,3.0
+CYP,Cyprus,2016,2.722222
+CYP,Cyprus,2014,2.923077
+CYP,Cyprus,2012,3.17
+CYP,Cyprus,2010,2.82
+CYP,Cyprus,2007,2.77
+CZE,Czechia,2022,3.6
+CZE,Czechia,2018,3.72
+CZE,Czechia,2016,3.648399
+CZE,Czechia,2014,3.514164
+CZE,Czechia,2012,3.34
+CZE,Czechia,2010,3.27
+CZE,Czechia,2007,3.0
+DNK,Denmark,2022,4.1
+DNK,Denmark,2018,4.01
+DNK,Denmark,2016,4.010558
+DNK,Denmark,2014,3.741392
+DNK,Denmark,2012,4.14
+DNK,Denmark,2010,3.83
+DNK,Denmark,2007,3.83
+DJI,Djibouti,2022,2.8
+DJI,Djibouti,2018,2.25
+DJI,Djibouti,2016,1.956725
+DJI,Djibouti,2014,2.213333
+DJI,Djibouti,2012,1.84
+DJI,Djibouti,2010,2.17
+DJI,Djibouti,2007,2.0
+DOM,Dominican Republic,2022,2.6
+DOM,Dominican Republic,2018,2.44
+DOM,Dominican Republic,2016,2.677222
+DOM,Dominican Republic,2014,2.91166
+DOM,Dominican Republic,2012,2.74
+DOM,Dominican Republic,2010,2.42
+DOM,Dominican Republic,2007,2.25
+ECU,Ecuador,2018,2.75
+ECU,Ecuador,2016,2.659334
+ECU,Ecuador,2014,2.612717
+ECU,Ecuador,2012,2.65
+ECU,Ecuador,2010,2.6
+ECU,Ecuador,2007,2.64
+EGY,"Egypt, Arab Rep.",2022,2.9
+EGY,"Egypt, Arab Rep.",2018,2.82
+EGY,"Egypt, Arab Rep.",2016,3.203985
+EGY,"Egypt, Arab Rep.",2014,2.990973
+EGY,"Egypt, Arab Rep.",2012,2.95
+EGY,"Egypt, Arab Rep.",2010,2.87
+EGY,"Egypt, Arab Rep.",2007,2.38
+SLV,El Salvador,2022,2.7
+SLV,El Salvador,2018,2.56
+SLV,El Salvador,2016,2.660097
+SLV,El Salvador,2014,3.163062
+SLV,El Salvador,2012,2.6
+SLV,El Salvador,2010,2.66
+SLV,El Salvador,2007,2.53
+GNQ,Equatorial Guinea,2018,2.25
+GNQ,Equatorial Guinea,2016,1.75
+GNQ,Equatorial Guinea,2014,2.199074
+ERI,Eritrea,2018,2.17
+ERI,Eritrea,2016,2.24864
+ERI,Eritrea,2014,2.232222
+ERI,Eritrea,2012,2.03
+ERI,Eritrea,2010,1.88
+ERI,Eritrea,2007,2.67
+EST,Estonia,2022,3.7
+EST,Estonia,2018,3.15
+EST,Estonia,2016,3.17635
+EST,Estonia,2014,3.266667
+EST,Estonia,2012,2.82
+EST,Estonia,2010,3.17
+EST,Estonia,2007,3.0
+ETH,Ethiopia,2016,2.367674
+ETH,Ethiopia,2014,2.620833
+ETH,Ethiopia,2012,2.16
+ETH,Ethiopia,2010,2.14
+ETH,Ethiopia,2007,2.0
+FJI,Fiji,2022,2.3
+FJI,Fiji,2018,2.31
+FJI,Fiji,2016,2.252244
+FJI,Fiji,2014,2.22
+FJI,Fiji,2012,2.18
+FJI,Fiji,2010,2.11
+FIN,Finland,2022,4.2
+FIN,Finland,2018,3.89
+FIN,Finland,2016,3.883877
+FIN,Finland,2014,3.722474
+FIN,Finland,2012,4.14
+FIN,Finland,2010,3.92
+FIN,Finland,2007,3.85
+FRA,France,2022,3.8
+FRA,France,2018,3.84
+FRA,France,2016,3.815154
+FRA,France,2014,3.754644
+FRA,France,2012,3.82
+FRA,France,2010,3.87
+FRA,France,2007,3.76
+GAB,Gabon,2022,2.0
+GAB,Gabon,2018,2.07
+GAB,Gabon,2016,2.121169
+GAB,Gabon,2014,2.25
+GAB,Gabon,2012,2.4
+GAB,Gabon,2010,2.31
+GAB,Gabon,2007,2.0
+GMB,"Gambia, The",2022,2.3
+GMB,"Gambia, The",2018,2.21
+GMB,"Gambia, The",2014,2.222222
+GMB,"Gambia, The",2012,2.55
+GMB,"Gambia, The",2010,2.37
+GMB,"Gambia, The",2007,3.0
+GEO,Georgia,2022,2.6
+GEO,Georgia,2018,2.26
+GEO,Georgia,2016,2.07702
+GEO,Georgia,2014,2.439782
+GEO,Georgia,2012,2.78
+GEO,Georgia,2010,2.57
+DEU,Germany,2022,4.2
+DEU,Germany,2018,4.31
+DEU,Germany,2016,4.27905
+DEU,Germany,2014,4.122776
+DEU,Germany,2012,4.09
+DEU,Germany,2010,4.14
+DEU,Germany,2007,4.21
+GHA,Ghana,2022,2.5
+GHA,Ghana,2018,2.51
+GHA,Ghana,2016,2.538404
+GHA,Ghana,2014,2.371832
+GHA,Ghana,2012,2.68
+GHA,Ghana,2010,2.42
+GHA,Ghana,2007,1.75
+GRC,Greece,2022,3.8
+GRC,Greece,2018,3.06
+GRC,Greece,2016,2.910547
+GRC,Greece,2014,3.227133
+GRC,Greece,2012,2.76
+GRC,Greece,2010,2.69
+GRC,Greece,2007,3.33
+GRD,Grenada,2022,2.2
+GTM,Guatemala,2022,2.7
+GTM,Guatemala,2018,2.25
+GTM,Guatemala,2016,2.297157
+GTM,Guatemala,2014,2.683148
+GTM,Guatemala,2012,2.78
+GTM,Guatemala,2010,2.74
+GTM,Guatemala,2007,2.5
+GIN,Guinea,2022,2.7
+GIN,Guinea,2018,2.07
+GIN,Guinea,2016,2.542346
+GIN,Guinea,2014,2.347318
+GIN,Guinea,2012,2.59
+GIN,Guinea,2010,2.68
+GIN,Guinea,2007,2.67
+GNB,Guinea-Bissau,2022,2.9
+GNB,Guinea-Bissau,2018,2.28
+GNB,Guinea-Bissau,2016,2.074074
+GNB,Guinea-Bissau,2014,2.571429
+GNB,Guinea-Bissau,2012,2.58
+GNB,Guinea-Bissau,2010,1.56
+GNB,Guinea-Bissau,2007,2.0
+GUY,Guyana,2022,2.6
+GUY,Guyana,2018,2.24
+GUY,Guyana,2016,2.659149
+GUY,Guyana,2014,2.270294
+GUY,Guyana,2012,2.33
+GUY,Guyana,2010,2.25
+GUY,Guyana,2007,1.95
+HTI,Haiti,2022,2.0
+HTI,Haiti,2018,2.19
+HTI,Haiti,2016,1.681079
+HTI,Haiti,2014,2.144756
+HTI,Haiti,2012,1.74
+HTI,Haiti,2010,2.46
+HTI,Haiti,2007,2.11
+HND,Honduras,2022,2.7
+HND,Honduras,2018,2.72
+HND,Honduras,2016,2.441143
+HND,Honduras,2014,2.469754
+HND,Honduras,2012,2.44
+HND,Honduras,2010,2.57
+HND,Honduras,2007,2.41
+HKG,"Hong Kong SAR, China",2022,4.0
+HKG,"Hong Kong SAR, China",2018,3.93
+HKG,"Hong Kong SAR, China",2016,3.99988
+HKG,"Hong Kong SAR, China",2014,3.808917
+HKG,"Hong Kong SAR, China",2012,4.08
+HKG,"Hong Kong SAR, China",2010,3.83
+HKG,"Hong Kong SAR, China",2007,3.99
+HUN,Hungary,2022,3.1
+HUN,Hungary,2018,3.21
+HUN,Hungary,2016,3.354928
+HUN,Hungary,2014,3.33491
+HUN,Hungary,2012,3.18
+HUN,Hungary,2010,2.87
+HUN,Hungary,2007,3.07
+ISL,Iceland,2022,3.5
+ISL,Iceland,2018,3.61
+ISL,Iceland,2016,3.259776
+ISL,Iceland,2014,3.461539
+ISL,Iceland,2012,3.47
+ISL,Iceland,2010,3.14
+IND,India,2022,3.5
+IND,India,2018,3.13
+IND,India,2016,3.387064
+IND,India,2014,3.029319
+IND,India,2012,3.14
+IND,India,2010,3.16
+IND,India,2007,3.27
+IDN,Indonesia,2022,2.9
+IDN,Indonesia,2018,3.1
+IDN,Indonesia,2016,3.000057
+IDN,Indonesia,2014,3.209638
+IDN,Indonesia,2012,2.85
+IDN,Indonesia,2010,2.47
+IDN,Indonesia,2007,2.9
+IRN,"Iran, Islamic Rep.",2022,2.1
+IRN,"Iran, Islamic Rep.",2018,2.84
+IRN,"Iran, Islamic Rep.",2016,2.666667
+IRN,"Iran, Islamic Rep.",2012,2.66
+IRN,"Iran, Islamic Rep.",2010,2.65
+IRN,"Iran, Islamic Rep.",2007,2.69
+IRQ,Iraq,2022,2.2
+IRQ,Iraq,2018,1.91
+IRQ,Iraq,2016,1.970772
+IRQ,Iraq,2014,2.145176
+IRQ,Iraq,2012,2.19
+IRQ,Iraq,2010,2.1
+IRL,Ireland,2022,3.6
+IRL,Ireland,2018,3.6
+IRL,Ireland,2016,3.785793
+IRL,Ireland,2014,3.943467
+IRL,Ireland,2012,3.54
+IRL,Ireland,2010,3.82
+IRL,Ireland,2007,3.93
+ISR,Israel,2022,3.8
+ISR,Israel,2018,3.39
+ISR,Israel,2016,3.599074
+ISR,Israel,2014,3.351191
+ISR,Israel,2010,3.5
+ISR,Israel,2007,3.23
+ITA,Italy,2022,3.8
+ITA,Italy,2018,3.66
+ITA,Italy,2016,3.765139
+ITA,Italy,2014,3.62495
+ITA,Italy,2012,3.65
+ITA,Italy,2010,3.74
+ITA,Italy,2007,3.63
+JAM,Jamaica,2022,2.5
+JAM,Jamaica,2018,2.54
+JAM,Jamaica,2016,2.313829
+JAM,Jamaica,2014,2.71574
+JAM,Jamaica,2012,2.21
+JAM,Jamaica,2010,2.32
+JAM,Jamaica,2007,2.07
+JPN,Japan,2022,4.1
+JPN,Japan,2018,4.09
+JPN,Japan,2016,3.990233
+JPN,Japan,2014,3.931567
+JPN,Japan,2012,3.97
+JPN,Japan,2010,4.0
+JPN,Japan,2007,4.12
+JOR,Jordan,2018,2.55
+JOR,Jordan,2016,2.891052
+JOR,Jordan,2014,2.939394
+JOR,Jordan,2012,2.17
+JOR,Jordan,2010,2.49
+JOR,Jordan,2007,3.0
+KAZ,Kazakhstan,2022,2.7
+KAZ,Kazakhstan,2018,2.58
+KAZ,Kazakhstan,2016,2.567573
+KAZ,Kazakhstan,2014,2.716356
+KAZ,Kazakhstan,2012,2.75
+KAZ,Kazakhstan,2010,2.6
+KAZ,Kazakhstan,2007,2.05
+KEN,Kenya,2018,2.81
+KEN,Kenya,2016,3.244339
+KEN,Kenya,2014,2.652778
+KEN,Kenya,2012,2.38
+KEN,Kenya,2010,2.28
+KEN,Kenya,2007,2.31
+KOR,"Korea, Rep.",2022,3.8
+KOR,"Korea, Rep.",2018,3.59
+KOR,"Korea, Rep.",2016,3.690245
+KOR,"Korea, Rep.",2014,3.663521
+KOR,"Korea, Rep.",2012,3.65
+KOR,"Korea, Rep.",2010,3.64
+KOR,"Korea, Rep.",2007,3.63
+KWT,Kuwait,2022,2.9
+KWT,Kuwait,2018,2.8
+KWT,Kuwait,2016,2.78609
+KWT,Kuwait,2014,2.956508
+KWT,Kuwait,2012,2.68
+KWT,Kuwait,2010,3.11
+KWT,Kuwait,2007,3.0
+KGZ,Kyrgyz Republic,2022,2.2
+KGZ,Kyrgyz Republic,2018,2.36
+KGZ,Kyrgyz Republic,2016,1.96
+KGZ,Kyrgyz Republic,2014,2.131777
+KGZ,Kyrgyz Republic,2012,2.25
+KGZ,Kyrgyz Republic,2010,2.37
+KGZ,Kyrgyz Republic,2007,2.35
+LAO,Lao PDR,2022,2.4
+LAO,Lao PDR,2018,2.65
+LAO,Lao PDR,2016,2.095168
+LAO,Lao PDR,2014,2.308951
+LAO,Lao PDR,2012,2.49
+LAO,Lao PDR,2010,2.14
+LAO,Lao PDR,2007,2.29
+LVA,Latvia,2022,3.7
+LVA,Latvia,2018,2.69
+LVA,Latvia,2016,3.29218
+LVA,Latvia,2014,3.209473
+LVA,Latvia,2012,2.64
+LVA,Latvia,2010,2.96
+LVA,Latvia,2007,2.94
+LBN,Lebanon,2018,2.47
+LBN,Lebanon,2016,2.454545
+LBN,Lebanon,2014,2.888889
+LBN,Lebanon,2012,2.38
+LBN,Lebanon,2010,3.73
+LBN,Lebanon,2007,2.4
+LSO,Lesotho,2018,2.03
+LSO,Lesotho,2016,2.164057
+LSO,Lesotho,2014,2.225309
+LSO,Lesotho,2012,2.42
+LSO,Lesotho,2007,2.2
+LBR,Liberia,2022,2.4
+LBR,Liberia,2018,2.14
+LBR,Liberia,2016,2.07425
+LBR,Liberia,2014,2.857143
+LBR,Liberia,2012,2.46
+LBR,Liberia,2010,2.16
+LBR,Liberia,2007,2.0
+LBY,Libya,2022,1.9
+LBY,Libya,2018,2.05
+LBY,Libya,2016,2.49697
+LBY,Libya,2014,2.294118
+LBY,Libya,2012,2.25
+LBY,Libya,2010,2.28
+LTU,Lithuania,2022,3.6
+LTU,Lithuania,2018,2.96
+LTU,Lithuania,2016,3.492151
+LTU,Lithuania,2014,2.992647
+LTU,Lithuania,2012,2.91
+LTU,Lithuania,2010,2.85
+LTU,Lithuania,2007,2.7
+LUX,Luxembourg,2022,3.9
+LUX,Luxembourg,2018,3.76
+LUX,Luxembourg,2016,4.01
+LUX,Luxembourg,2014,3.783471
+LUX,Luxembourg,2012,3.82
+LUX,Luxembourg,2010,3.67
+LUX,Luxembourg,2007,3.22
+MDG,Madagascar,2022,2.2
+MDG,Madagascar,2018,2.33
+MDG,Madagascar,2016,1.927087
+MDG,Madagascar,2014,2.329545
+MDG,Madagascar,2012,2.8
+MDG,Madagascar,2010,2.4
+MDG,Madagascar,2007,2.0
+MWI,Malawi,2018,2.68
+MWI,Malawi,2014,2.86146
+MWI,Malawi,2012,2.85
+MWI,Malawi,2007,2.56
+MYS,Malaysia,2022,3.7
+MYS,Malaysia,2018,3.3
+MYS,Malaysia,2016,3.342215
+MYS,Malaysia,2014,3.465639
+MYS,Malaysia,2012,3.45
+MYS,Malaysia,2010,3.34
+MYS,Malaysia,2007,3.4
+MDV,Maldives,2018,2.29
+MDV,Maldives,2016,2.436842
+MDV,Maldives,2014,2.791667
+MDV,Maldives,2012,2.68
+MDV,Maldives,2010,2.29
+MLI,Mali,2022,2.5
+MLI,Mali,2018,2.45
+MLI,Mali,2016,2.464359
+MLI,Mali,2014,2.202778
+MLI,Mali,2010,2.13
+MLI,Mali,2007,2.21
+MLT,Malta,2022,3.4
+MLT,Malta,2018,2.8
+MLT,Malta,2016,2.852381
+MLT,Malta,2014,3.0
+MLT,Malta,2012,3.01
+MLT,Malta,2010,2.89
+MRT,Mauritania,2022,2.5
+MRT,Mauritania,2018,2.19
+MRT,Mauritania,2016,1.742857
+MRT,Mauritania,2014,2.058333
+MRT,Mauritania,2012,2.28
+MRT,Mauritania,2007,2.7
+MUS,Mauritius,2022,2.5
+MUS,Mauritius,2018,2.86
+MUS,Mauritius,2014,2.483259
+MUS,Mauritius,2012,2.67
+MUS,Mauritius,2010,2.43
+MUS,Mauritius,2007,1.75
+MEX,Mexico,2022,3.0
+MEX,Mexico,2018,3.02
+MEX,Mexico,2016,3.138875
+MEX,Mexico,2014,3.118379
+MEX,Mexico,2012,3.02
+MEX,Mexico,2010,3.04
+MEX,Mexico,2007,2.8
+MDA,Moldova,2022,2.8
+MDA,Moldova,2018,2.3
+MDA,Moldova,2016,2.477941
+MDA,Moldova,2014,2.444986
+MDA,Moldova,2012,2.15
+MDA,Moldova,2010,2.17
+MDA,Moldova,2007,2.21
+MNG,Mongolia,2022,2.3
+MNG,Mongolia,2018,2.21
+MNG,Mongolia,2016,2.307304
+MNG,Mongolia,2014,2.334969
+MNG,Mongolia,2012,1.88
+MNG,Mongolia,2010,2.24
+MNG,Mongolia,2007,1.8
+MNE,Montenegro,2022,2.8
+MNE,Montenegro,2018,2.72
+MNE,Montenegro,2016,2.311378
+MNE,Montenegro,2014,2.454945
+MNE,Montenegro,2012,2.35
+MNE,Montenegro,2010,2.32
+MAR,Morocco,2018,2.49
+MAR,Morocco,2016,2.58642
+MAR,Morocco,2012,2.89
+MAR,Morocco,2007,2.13
+MOZ,Mozambique,2016,2.44495
+MOZ,Mozambique,2014,2.102127
+MOZ,Mozambique,2010,2.2
+MOZ,Mozambique,2007,2.36
+MMR,Myanmar,2018,2.28
+MMR,Myanmar,2016,2.35842
+MMR,Myanmar,2014,2.071429
+MMR,Myanmar,2012,2.42
+MMR,Myanmar,2010,2.01
+MMR,Myanmar,2007,2.0
+NAM,Namibia,2022,2.9
+NAM,Namibia,2016,2.630057
+NAM,Namibia,2014,2.687787
+NAM,Namibia,2012,2.65
+NAM,Namibia,2010,2.04
+NAM,Namibia,2007,1.83
+NPL,Nepal,2018,2.46
+NPL,Nepal,2016,2.133333
+NPL,Nepal,2014,2.5
+NPL,Nepal,2012,2.12
+NPL,Nepal,2010,2.07
+NPL,Nepal,2007,2.08
+NLD,Netherlands,2022,4.2
+NLD,Netherlands,2018,4.09
+NLD,Netherlands,2016,4.21524
+NLD,Netherlands,2014,4.127404
+NLD,Netherlands,2012,4.05
+NLD,Netherlands,2010,4.15
+NLD,Netherlands,2007,4.25
+NZL,New Zealand,2022,3.7
+NZL,New Zealand,2018,4.02
+NZL,New Zealand,2016,3.217633
+NZL,New Zealand,2014,3.555556
+NZL,New Zealand,2012,3.25
+NZL,New Zealand,2010,3.54
+NZL,New Zealand,2007,3.82
+NIC,Nicaragua,2022,2.8
+NIC,Nicaragua,2016,2.545703
+NIC,Nicaragua,2014,2.580249
+NIC,Nicaragua,2010,2.31
+NIC,Nicaragua,2007,2.41
+NER,Niger,2018,2.1
+NER,Niger,2016,2.497692
+NER,Niger,2014,2.276874
+NER,Niger,2012,2.49
+NER,Niger,2010,2.42
+NER,Niger,2007,2.0
+NGA,Nigeria,2022,2.3
+NGA,Nigeria,2018,2.4
+NGA,Nigeria,2016,2.735254
+NGA,Nigeria,2014,2.702476
+NGA,Nigeria,2012,2.52
+NGA,Nigeria,2010,2.45
+NGA,Nigeria,2007,2.38
+MKD,North Macedonia,2022,3.2
+MKD,North Macedonia,2018,2.74
+MKD,North Macedonia,2016,2.357254
+MKD,North Macedonia,2014,2.51444
+MKD,North Macedonia,2012,2.66
+MKD,North Macedonia,2010,2.76
+MKD,North Macedonia,2007,2.33
+NOR,Norway,2022,3.8
+NOR,Norway,2018,3.69
+NOR,Norway,2016,3.701875
+NOR,Norway,2014,4.191941
+NOR,Norway,2012,3.57
+NOR,Norway,2010,3.85
+NOR,Norway,2007,3.78
+OMN,Oman,2022,3.2
+OMN,Oman,2018,3.05
+OMN,Oman,2016,3.261094
+OMN,Oman,2014,2.837413
+OMN,Oman,2012,2.73
+OMN,Oman,2010,2.37
+OMN,Oman,2007,2.67
+PAK,Pakistan,2018,2.59
+PAK,Pakistan,2016,2.81606
+PAK,Pakistan,2014,2.787518
+PAK,Pakistan,2012,2.77
+PAK,Pakistan,2010,2.28
+PAK,Pakistan,2007,2.71
+PAN,Panama,2022,3.0
+PAN,Panama,2018,3.33
+PAN,Panama,2016,3.18363
+PAN,Panama,2014,2.865686
+PAN,Panama,2012,2.84
+PAN,Panama,2010,2.83
+PAN,Panama,2007,2.73
+PNG,Papua New Guinea,2022,2.7
+PNG,Papua New Guinea,2018,1.88
+PNG,Papua New Guinea,2016,2.35469
+PNG,Papua New Guinea,2014,2.466667
+PNG,Papua New Guinea,2012,2.18
+PNG,Papua New Guinea,2010,2.2
+PNG,Papua New Guinea,2007,2.29
+PRY,Paraguay,2022,2.6
+PRY,Paraguay,2018,2.72
+PRY,Paraguay,2016,2.688023
+PRY,Paraguay,2014,2.755886
+PRY,Paraguay,2012,2.49
+PRY,Paraguay,2010,2.59
+PRY,Paraguay,2007,2.63
+PER,Peru,2022,2.7
+PER,Peru,2018,2.42
+PER,Peru,2016,2.865053
+PER,Peru,2014,2.78125
+PER,Peru,2012,2.91
+PER,Peru,2010,2.61
+PER,Peru,2007,2.73
+PHL,Philippines,2022,3.3
+PHL,Philippines,2018,2.78
+PHL,Philippines,2016,2.701612
+PHL,Philippines,2014,2.933333
+PHL,Philippines,2012,3.14
+PHL,Philippines,2010,2.95
+PHL,Philippines,2007,2.65
+POL,Poland,2022,3.6
+POL,Poland,2018,3.58
+POL,Poland,2016,3.387954
+POL,Poland,2014,3.465008
+POL,Poland,2012,3.3
+POL,Poland,2010,3.26
+POL,Poland,2007,3.04
+PRT,Portugal,2022,3.6
+PRT,Portugal,2018,3.71
+PRT,Portugal,2016,3.153843
+PRT,Portugal,2014,3.713122
+PRT,Portugal,2012,3.48
+PRT,Portugal,2010,3.31
+PRT,Portugal,2007,3.19
+QAT,Qatar,2022,3.9
+QAT,Qatar,2018,3.42
+QAT,Qatar,2016,3.543672
+QAT,Qatar,2014,3.550252
+QAT,Qatar,2012,3.25
+QAT,Qatar,2010,2.57
+QAT,Qatar,2007,3.0
+ROU,Romania,2022,3.3
+ROU,Romania,2018,3.07
+ROU,Romania,2016,2.820534
+ROU,Romania,2014,3.19678
+ROU,Romania,2012,2.83
+ROU,Romania,2010,2.68
+ROU,Romania,2007,2.86
+RUS,Russian Federation,2022,2.6
+RUS,Russian Federation,2018,2.75
+RUS,Russian Federation,2016,2.760561
+RUS,Russian Federation,2014,2.739834
+RUS,Russian Federation,2012,2.65
+RUS,Russian Federation,2010,2.51
+RUS,Russian Federation,2007,2.46
+RWA,Rwanda,2022,3.0
+RWA,Rwanda,2018,2.85
+RWA,Rwanda,2016,2.868034
+RWA,Rwanda,2014,2.639394
+RWA,Rwanda,2012,2.06
+RWA,Rwanda,2010,1.85
+RWA,Rwanda,2007,1.67
+STP,Sao Tome and Principe,2018,2.65
+STP,Sao Tome and Principe,2016,2.416119
+STP,Sao Tome and Principe,2014,2.495581
+STP,Sao Tome and Principe,2012,2.42
+STP,Sao Tome and Principe,2007,3.0
+SAU,Saudi Arabia,2022,3.3
+SAU,Saudi Arabia,2018,2.86
+SAU,Saudi Arabia,2016,3.002477
+SAU,Saudi Arabia,2014,3.112258
+SAU,Saudi Arabia,2012,2.99
+SAU,Saudi Arabia,2010,3.33
+SAU,Saudi Arabia,2007,2.88
+SEN,Senegal,2018,2.11
+SEN,Senegal,2016,2.39391
+SEN,Senegal,2014,2.525
+SEN,Senegal,2012,2.55
+SEN,Senegal,2010,2.73
+SEN,Senegal,2007,2.73
+SRB,Serbia,2022,2.7
+SRB,Serbia,2018,2.7
+SRB,Serbia,2016,2.791071
+SRB,Serbia,2014,3.018467
+SRB,Serbia,2012,2.8
+SRB,Serbia,2010,2.55
+SRB,Serbia,2007,2.29
+SLE,Sierra Leone,2018,2.0
+SLE,Sierra Leone,2016,1.847245
+SLE,Sierra Leone,2012,1.98
+SLE,Sierra Leone,2010,1.53
+SLE,Sierra Leone,2007,1.91
+SGP,Singapore,2022,4.4
+SGP,Singapore,2018,4.1
+SGP,Singapore,2016,4.09353
+SGP,Singapore,2014,3.966698
+SGP,Singapore,2012,4.07
+SGP,Singapore,2010,4.12
+SGP,Singapore,2007,4.21
+SVK,Slovak Republic,2022,3.4
+SVK,Slovak Republic,2018,3.14
+SVK,Slovak Republic,2016,3.121637
+SVK,Slovak Republic,2014,3.158906
+SVK,Slovak Republic,2012,3.07
+SVK,Slovak Republic,2010,3.15
+SVK,Slovak Republic,2007,3.0
+SVN,Slovenia,2022,3.3
+SVN,Slovenia,2018,3.05
+SVN,Slovenia,2016,3.198462
+SVN,Slovenia,2014,3.508563
+SVN,Slovenia,2012,3.25
+SVN,Slovenia,2010,2.9
+SVN,Slovenia,2007,3.09
+SLB,Solomon Islands,2022,2.9
+SLB,Solomon Islands,2018,2.73
+SLB,Solomon Islands,2016,2.431453
+SLB,Solomon Islands,2014,2.717172
+SLB,Solomon Islands,2012,2.14
+SLB,Solomon Islands,2010,2.27
+SLB,Solomon Islands,2007,2.1
+SOM,"Somalia, Fed. Rep.",2022,1.8
+SOM,"Somalia, Fed. Rep.",2018,2.3
+SOM,"Somalia, Fed. Rep.",2016,1.846939
+SOM,"Somalia, Fed. Rep.",2014,1.75
+SOM,"Somalia, Fed. Rep.",2010,1.33
+SOM,"Somalia, Fed. Rep.",2007,2.25
+ZAF,South Africa,2022,3.8
+ZAF,South Africa,2018,3.19
+ZAF,South Africa,2016,3.747822
+ZAF,South Africa,2014,3.617883
+ZAF,South Africa,2012,3.56
+ZAF,South Africa,2010,3.59
+ZAF,South Africa,2007,3.54
+ESP,Spain,2022,3.9
+ESP,Spain,2018,3.8
+ESP,Spain,2016,3.728878
+ESP,Spain,2014,3.830432
+ESP,Spain,2012,3.69
+ESP,Spain,2010,3.62
+ESP,Spain,2007,3.55
+LKA,Sri Lanka,2022,2.7
+LKA,Sri Lanka,2018,2.42
+LKA,Sri Lanka,2014,2.905308
+LKA,Sri Lanka,2012,2.8
+LKA,Sri Lanka,2010,2.09
+LKA,Sri Lanka,2007,2.45
+SDN,Sudan,2022,2.4
+SDN,Sudan,2018,2.51
+SDN,Sudan,2016,2.360965
+SDN,Sudan,2014,2.180369
+SDN,Sudan,2012,2.33
+SDN,Sudan,2010,2.15
+SDN,Sudan,2007,2.83
+SWE,Sweden,2022,4.2
+SWE,Sweden,2018,3.98
+SWE,Sweden,2016,4.246615
+SWE,Sweden,2014,3.98125
+SWE,Sweden,2012,3.9
+SWE,Sweden,2010,4.22
+SWE,Sweden,2007,4.06
+CHE,Switzerland,2022,4.3
+CHE,Switzerland,2018,3.97
+CHE,Switzerland,2016,3.945607
+CHE,Switzerland,2014,3.7514
+CHE,Switzerland,2012,3.71
+CHE,Switzerland,2010,4.32
+CHE,Switzerland,2007,4.0
+SYR,Syrian Arab Republic,2022,2.2
+SYR,Syrian Arab Republic,2018,2.29
+SYR,Syrian Arab Republic,2016,1.394253
+SYR,Syrian Arab Republic,2014,1.821006
+SYR,Syrian Arab Republic,2012,2.48
+SYR,Syrian Arab Republic,2010,2.59
+SYR,Syrian Arab Republic,2007,1.8
+TJK,Tajikistan,2022,2.8
+TJK,Tajikistan,2018,2.33
+TJK,Tajikistan,2016,2.116068
+TJK,Tajikistan,2014,2.468479
+TJK,Tajikistan,2012,2.22
+TJK,Tajikistan,2010,2.25
+TJK,Tajikistan,2007,1.9
+TZA,Tanzania,2016,2.916767
+TZA,Tanzania,2014,2.178621
+TZA,Tanzania,2012,2.64
+TZA,Tanzania,2010,2.38
+TZA,Tanzania,2007,1.92
+THA,Thailand,2022,3.5
+THA,Thailand,2018,3.41
+THA,Thailand,2016,3.135446
+THA,Thailand,2014,3.288935
+THA,Thailand,2012,2.98
+THA,Thailand,2010,3.16
+THA,Thailand,2007,3.31
+TLS,Timor-Leste,2007,1.6
+TGO,Togo,2022,2.4
+TGO,Togo,2018,2.25
+TGO,Togo,2016,2.462016
+TGO,Togo,2014,2.139669
+TGO,Togo,2012,2.29
+TGO,Togo,2010,2.45
+TGO,Togo,2007,2.4
+TTO,Trinidad and Tobago,2022,2.4
+TTO,Trinidad and Tobago,2018,2.27
+TTO,Trinidad and Tobago,2016,2.283842
+TUN,Tunisia,2018,2.3
+TUN,Tunisia,2016,2.588889
+TUN,Tunisia,2014,2.422016
+TUN,Tunisia,2012,3.12
+TUN,Tunisia,2010,2.36
+TUN,Tunisia,2007,2.43
+TUR,Turkiye,2022,3.5
+TUR,Turkiye,2018,3.05
+TUR,Turkiye,2016,3.312065
+TUR,Turkiye,2014,3.640789
+TUR,Turkiye,2012,3.52
+TUR,Turkiye,2010,3.23
+TUR,Turkiye,2007,3.29
+TKM,Turkmenistan,2018,2.31
+TKM,Turkmenistan,2016,2.088384
+TKM,Turkmenistan,2014,2.072016
+TKM,Turkmenistan,2010,2.34
+UGA,Uganda,2018,2.5
+UGA,Uganda,2016,2.931229
+UGA,Uganda,2010,2.59
+UGA,Uganda,2007,2.55
+UKR,Ukraine,2022,2.6
+UKR,Ukraine,2018,2.84
+UKR,Ukraine,2016,2.548983
+UKR,Ukraine,2014,2.840639
+UKR,Ukraine,2012,2.85
+UKR,Ukraine,2010,2.59
+UKR,Ukraine,2007,2.41
+ARE,United Arab Emirates,2022,4.0
+ARE,United Arab Emirates,2018,3.92
+ARE,United Arab Emirates,2016,3.822432
+ARE,United Arab Emirates,2014,3.497073
+ARE,United Arab Emirates,2012,3.74
+ARE,United Arab Emirates,2010,3.53
+ARE,United Arab Emirates,2007,3.67
+GBR,United Kingdom,2022,3.7
+GBR,United Kingdom,2018,4.05
+GBR,United Kingdom,2016,4.04508
+GBR,United Kingdom,2014,4.028607
+GBR,United Kingdom,2012,3.93
+GBR,United Kingdom,2010,3.92
+GBR,United Kingdom,2007,4.02
+USA,United States,2022,3.9
+USA,United States,2018,3.87
+USA,United States,2016,4.014226
+USA,United States,2014,3.970199
+USA,United States,2012,3.96
+USA,United States,2010,3.92
+USA,United States,2007,3.85
+URY,Uruguay,2022,3.1
+URY,Uruguay,2018,2.71
+URY,Uruguay,2016,3.009295
+URY,Uruguay,2014,2.576253
+URY,Uruguay,2012,2.98
+URY,Uruguay,2010,2.59
+URY,Uruguay,2007,2.45
+UZB,Uzbekistan,2022,2.6
+UZB,Uzbekistan,2018,2.59
+UZB,Uzbekistan,2016,2.386613
+UZB,Uzbekistan,2014,2.368254
+UZB,Uzbekistan,2012,2.39
+UZB,Uzbekistan,2010,2.5
+UZB,Uzbekistan,2007,2.15
+VEN,"Venezuela, RB",2022,2.5
+VEN,"Venezuela, RB",2018,2.21
+VEN,"Venezuela, RB",2016,2.341457
+VEN,"Venezuela, RB",2014,2.763729
+VEN,"Venezuela, RB",2012,2.33
+VEN,"Venezuela, RB",2010,2.53
+VEN,"Venezuela, RB",2007,2.59
+VNM,Viet Nam,2022,3.2
+VNM,Viet Nam,2018,3.4
+VNM,Viet Nam,2016,2.882517
+VNM,Viet Nam,2014,3.092069
+VNM,Viet Nam,2012,2.68
+VNM,Viet Nam,2010,2.89
+VNM,Viet Nam,2007,2.8
+YEM,"Yemen, Rep.",2022,2.6
+YEM,"Yemen, Rep.",2018,2.26
+YEM,"Yemen, Rep.",2014,2.207403
+YEM,"Yemen, Rep.",2012,2.79
+YEM,"Yemen, Rep.",2010,2.35
+YEM,"Yemen, Rep.",2007,2.22
+ZMB,Zambia,2018,2.48
+ZMB,Zambia,2016,2.415493
+ZMB,Zambia,2014,2.467993
+ZMB,Zambia,2010,2.01
+ZMB,Zambia,2007,2.44
+ZWE,Zimbabwe,2022,2.3
+ZWE,Zimbabwe,2018,2.16
+ZWE,Zimbabwe,2016,2.12967
+ZWE,Zimbabwe,2014,2.498457
+ZWE,Zimbabwe,2012,2.27
+ZWE,Zimbabwe,2007,2.21
