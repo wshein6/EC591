@@ -33,7 +33,7 @@ NAMES = {
     "VNM": "Vietnam", "THA": "Thailand", "MYS": "Malaysia", "IDN": "Indonesia",
     "PHL": "Philippines", "CHN": "China", "EAS": "East Asia & Pacific", "WLD": "World",
     "BRN": "Brunei", "KHM": "Cambodia", "LAO": "Lao PDR", "MMR": "Myanmar", "SGP": "Singapore",
-    "TLS": "Timor-Leste", "JPN": "Japan", "USA": "United States", "KOR": "Korea, Rep.",
+    "TLS": "Timor-Leste", "JPN": "Japan", "TWN": "Chinese Taipei", "USA": "United States", "KOR": "Korea, Rep.",
 }
 
 

@@ -3,7 +3,7 @@ from __future__ import annotations
 
 import pandas as pd
 
-from .config import ASEAN
+from .config import ASEAN, name
 
 # World Bank aggregate codes, excluded when the live country list is unavailable.
 WB_AGGREGATES = set("""AFE AFW ARB CEB CSS EAP EAR EAS ECA ECS EMU EUU FCS HIC HPC IBD IBT IDA IDB IDX INX LAC LCN LDC
@@ -45,13 +45,22 @@ def ranks(df: pd.DataFrame, economies: set[str] | None, iso: str = "VNM",
         "value": float(row.value), "year": int(row.year),
         "global_rank": int(r[iso]), "global_n": int(r.size),
         "asean_rank": int(a[iso]), "asean_n": int(a.size),
+        "asean_missing": [name(c) for c in ASEAN if c not in set(a.index)],
     }
+
+
+def asean(rk: dict | None) -> str:
+    """ASEAN rank out of all 11 members, naming the members with no data (brief: 'ASEAN rank X of 11')."""
+    if not rk:
+        return "n/a"
+    s = f"{rk['asean_rank']} of {len(ASEAN)}"
+    miss = rk.get("asean_missing") or []
+    if miss:
+        s += f" (no data: {', '.join(miss)})"
+    return s
 
 
 def fmt(rk: dict | None) -> str:
     if not rk:
         return "rank n/a"
-    asean = f"{rk['asean_rank']} of {rk['asean_n']} in ASEAN"
-    if rk["asean_n"] < 11:
-        asean += f" with data (of 11)"
-    return f"{rk['global_rank']} of {rk['global_n']} economies with data · {asean}"
+    return f"{rk['global_rank']} of {rk['global_n']} economies with data · {asean(rk)} in ASEAN"

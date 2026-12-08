@@ -89,6 +89,16 @@ def s2():
     out.append(_row("2.6", "LPI 2023", "3.3; 43 of 139",
                     f"{rk['value']:.2f} ({rk['year']}); computed {rk['global_rank']} of {rk['global_n']}" if rk else "n/a",
                     None if not rk else round(rk["value"], 1) == 3.3 and rk["global_rank"] == 43))
+    l2 = files.csv("lpi2.csv")
+    if l2 is None:
+        out.append(_row("2.6", "LPI 2.0 rank", "compute Vietnam's LPI 2.0 rank", "LPI 2.0 file not loaded", None))
+    else:
+        mc = l2[l2.indicator == "CT_MC"]
+        rk2 = rank.ranks(mc, apis.economies() or None, FOCUS, same_year=True)
+        out.append(_row("2.6", "LPI 2.0 rank", "compute Vietnam's LPI 2.0 rank (one rank)",
+                        "No overall score in LPI 2.0; ranked per core indicator instead"
+                        + (f" (maritime connectivity {rk2['global_rank']} of {rk2['global_n']})" if rk2 else ""),
+                        False))
     return out
 
 
@@ -156,6 +166,20 @@ def s5():
     if len(b) and len(f):
         out.append(_row("5.2", "Participation 2022", "60.2% (backward 48.5 + forward 11.7)",
                         f"{b.iloc[0] + f.iloc[0]:.1f}% (forward {f.iloc[0]:.1f}%)", abs(b.iloc[0] + f.iloc[0] - 60.2) < 2))
+    ind = t[(t.iso3 == FOCUS) & (t.measure == "EXGR_FVASH") & ~t.industry.astype(str).isin(["_T", "DTOTAL", "TOTAL"])]
+    ex = t[(t.iso3 == FOCUS) & (t.measure == "EXGR") & ~t.industry.astype(str).isin(["_T", "DTOTAL", "TOTAL"])]
+    if len(ind) and len(ex):
+        yr = int(ind.year.max())
+        e = ex[ex.year == yr].set_index("industry").value
+        big = e[e >= 0.01 * e.sum()].index
+        i = ind[(ind.year == yr) & ind.industry.isin(big)].sort_values("value", ascending=False)
+        if len(i):
+            top = i.iloc[0]
+            label = str(top.get("industry_label", top.industry)) if "industry_label" in i else str(top.industry)
+            out.append(_row("5.4", f"Most import-dependent industry {yr}", "Electronics (C26) has the highest foreign content",
+                            f"{label} {top.value:.1f}%" + ("" if top.industry == "C26" else
+                            f"; electronics {i[i.industry == 'C26'].value.iloc[0]:.1f}%" if (i.industry == "C26").any() else ""),
+                            top.industry == "C26"))
     return out
 
 

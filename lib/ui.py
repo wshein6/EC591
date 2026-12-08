@@ -97,7 +97,10 @@ def render(blocks: list[Block]):
         if b.metrics:
             cols = st.columns(len(b.metrics))
             for c, m in zip(cols, b.metrics):
-                c.metric(m[0], m[1], help=m[2] if len(m) > 2 else None)
+                val, _, note = str(m[1]).partition(" (no data:")
+                c.metric(m[0], val, help=m[2] if len(m) > 2 else None)
+                if note:
+                    c.caption("No data:" + note.rstrip(")"))
         if b.fig is not None:
             st.plotly_chart(b.fig, width="stretch", key=f"fig_{b.key or slug(b.title)}_{i}")
         if b.table is not None:
