@@ -22,6 +22,18 @@ EUU,European Union,2003,2.54
 EUU,European Union,2002,2.57
 EUU,European Union,2001,4.26
 EUU,European Union,2000,3.3
+EUU,European Union,1999,4.31
+EUU,European Union,1998,3.9
+EUU,European Union,1997,3.47
+EUU,European Union,1996,4.22
+EUU,European Union,1995,5.73
+EUU,European Union,1994,4.21
+EUU,European Union,1993,3.54
+EUU,European Union,1992,3.88
+EUU,European Union,1991,4.71
+EUU,European Union,1990,6.01
+EUU,European Union,1989,3.49
+EUU,European Union,1988,3.14
 AFG,Afghanistan,2018,8.38
 AFG,Afghanistan,2013,6.95
 AFG,Afghanistan,2012,6.95
@@ -52,6 +64,7 @@ ALB,Albania,2003,8.19
 ALB,Albania,2002,8.39
 ALB,Albania,2001,11.7
 ALB,Albania,2000,11.74
+ALB,Albania,1997,16.85
 DZA,Algeria,2022,11.2
 DZA,Algeria,2021,12.83
 DZA,Algeria,2020,12.52
@@ -69,6 +82,9 @@ DZA,Algeria,2005,16.33
 DZA,Algeria,2003,18.36
 DZA,Algeria,2002,19.01
 DZA,Algeria,2001,22.07
+DZA,Algeria,1998,24.03
+DZA,Algeria,1997,24.73
+DZA,Algeria,1993,21.44
 AGO,Angola,2022,11.59
 AGO,Angola,2021,12.03
 AGO,Angola,2020,10.51
@@ -109,6 +125,8 @@ ATG,Antigua and Barbuda,2003,13.97
 ATG,Antigua and Barbuda,2002,13.55
 ATG,Antigua and Barbuda,2001,13.55
 ATG,Antigua and Barbuda,2000,16.35
+ATG,Antigua and Barbuda,1999,19.58
+ATG,Antigua and Barbuda,1996,22.82
 ARG,Argentina,2022,11.95
 ARG,Argentina,2021,11.9
 ARG,Argentina,2020,12.19
@@ -132,6 +150,13 @@ ARG,Argentina,2003,14.73
 ARG,Argentina,2002,14.78
 ARG,Argentina,2001,13.23
 ARG,Argentina,2000,15.22
+ARG,Argentina,1999,15.17
+ARG,Argentina,1998,16.73
+ARG,Argentina,1997,14.44
+ARG,Argentina,1996,14.45
+ARG,Argentina,1995,12.7
+ARG,Argentina,1993,13.15
+ARG,Argentina,1992,14.18
 ARM,Armenia,2021,5.7
 ARM,Armenia,2020,4.81
 ARM,Armenia,2019,6.3
@@ -183,6 +208,12 @@ AUS,Australia,2003,5.12
 AUS,Australia,2002,5.1
 AUS,Australia,2001,5.37
 AUS,Australia,2000,6.55
+AUS,Australia,1999,6.74
+AUS,Australia,1998,6.99
+AUS,Australia,1997,7.63
+AUS,Australia,1996,7.75
+AUS,Australia,1993,9.67
+AUS,Australia,1991,20.1
 AUT,Austria,2022,1.95
 AUT,Austria,2021,2.24
 AUT,Austria,2020,1.71
@@ -206,6 +237,7 @@ AUT,Austria,2003,2.54
 AUT,Austria,2002,2.57
 AUT,Austria,2001,4.26
 AUT,Austria,2000,3.3
+AUT,Austria,1990,13.87
 AZE,Azerbaijan,2022,8.89
 AZE,Azerbaijan,2021,9.26
 AZE,Azerbaijan,2020,9.11
@@ -230,6 +262,7 @@ BHS,"Bahamas, The",2011,33.17
 BHS,"Bahamas, The",2010,33.36
 BHS,"Bahamas, The",2006,28.51
 BHS,"Bahamas, The",2002,28.99
+BHS,"Bahamas, The",1999,29.91
 BHR,Bahrain,2022,3.65
 BHR,Bahrain,2021,3.6
 BHR,Bahrain,2020,3.59
@@ -253,6 +286,7 @@ BHR,Bahrain,2003,5.41
 BHR,Bahrain,2002,5.48
 BHR,Bahrain,2001,8.42
 BHR,Bahrain,2000,8.45
+BHR,Bahrain,1999,8.47
 BGD,Bangladesh,2022,12.89
 BGD,Bangladesh,2021,12.57
 BGD,Bangladesh,2020,12.53
@@ -273,6 +307,10 @@ BGD,Bangladesh,2003,19.56
 BGD,Bangladesh,2002,21.01
 BGD,Bangladesh,2001,20.87
 BGD,Bangladesh,2000,22.23
+BGD,Bangladesh,1999,22.31
+BGD,Bangladesh,1998,27.52
+BGD,Bangladesh,1994,84.9
+BGD,Bangladesh,1989,105.36
 BRB,Barbados,2022,11.87
 BRB,Barbados,2021,9.53
 BRB,Barbados,2020,10.18
@@ -287,6 +325,8 @@ BRB,Barbados,2003,16.43
 BRB,Barbados,2002,16.22
 BRB,Barbados,2001,16.3
 BRB,Barbados,2000,21.23
+BRB,Barbados,1999,21.21
+BRB,Barbados,1996,24.21
 BLR,Belarus,2021,5.65
 BLR,Belarus,2020,5.15
 BLR,Belarus,2019,7.93
@@ -304,6 +344,8 @@ BLR,Belarus,2008,9.26
 BLR,Belarus,2002,11.49
 BLR,Belarus,2001,10.52
 BLR,Belarus,2000,10.63
+BLR,Belarus,1997,12.81
+BLR,Belarus,1996,11.99
 BEL,Belgium,2022,1.95
 BEL,Belgium,2021,2.24
 BEL,Belgium,2020,1.71
@@ -347,6 +389,8 @@ BLZ,Belize,2006,11.78
 BLZ,Belize,2003,12.85
 BLZ,Belize,2002,12.99
 BLZ,Belize,2001,12.75
+BLZ,Belize,1999,19.37
+BLZ,Belize,1996,20.72
 BEN,Benin,2022,11.3
 BEN,Benin,2021,11.32
 BEN,Benin,2020,11.67
@@ -394,6 +438,7 @@ BTN,Bhutan,2007,11.1
 BTN,Bhutan,2005,22.15
 BTN,Bhutan,2004,22.16
 BTN,Bhutan,2002,17.71
+BTN,Bhutan,1996,17.49
 BOL,Bolivia,2022,9.83
 BOL,Bolivia,2021,9.83
 BOL,Bolivia,2020,9.95
@@ -417,6 +462,13 @@ BOL,Bolivia,2003,9.08
 BOL,Bolivia,2002,9.87
 BOL,Bolivia,2001,9.27
 BOL,Bolivia,2000,9.23
+BOL,Bolivia,1999,9.51
+BOL,Bolivia,1998,9.6
+BOL,Bolivia,1997,9.61
+BOL,Bolivia,1996,9.61
+BOL,Bolivia,1995,9.67
+BOL,Bolivia,1994,9.96
+BOL,Bolivia,1993,9.73
 BIH,Bosnia and Herzegovina,2022,3.39
 BIH,Bosnia and Herzegovina,2021,3.16
 BIH,Bosnia and Herzegovina,2020,2.95
@@ -479,6 +531,17 @@ BRA,Brazil,2003,14.39
 BRA,Brazil,2002,14.73
 BRA,Brazil,2001,15.0
 BRA,Brazil,2000,16.7
+BRA,Brazil,1999,15.89
+BRA,Brazil,1998,17.15
+BRA,Brazil,1997,14.42
+BRA,Brazil,1996,14.8
+BRA,Brazil,1995,13.23
+BRA,Brazil,1994,14.46
+BRA,Brazil,1993,15.73
+BRA,Brazil,1992,23.45
+BRA,Brazil,1991,27.53
+BRA,Brazil,1990,33.5
+BRA,Brazil,1989,42.92
 BRN,Brunei Darussalam,2022,0.18
 BRN,Brunei Darussalam,2021,0.12
 BRN,Brunei Darussalam,2020,0.15
@@ -499,6 +562,11 @@ BRN,Brunei Darussalam,2003,3.14
 BRN,Brunei Darussalam,2002,3.24
 BRN,Brunei Darussalam,2001,3.6
 BRN,Brunei Darussalam,2000,3.66
+BRN,Brunei Darussalam,1999,3.79
+BRN,Brunei Darussalam,1998,4.01
+BRN,Brunei Darussalam,1997,4.03
+BRN,Brunei Darussalam,1996,4.04
+BRN,Brunei Darussalam,1992,2.94
 BGR,Bulgaria,2022,1.95
 BGR,Bulgaria,2021,2.24
 BGR,Bulgaria,2019,2.55
@@ -521,6 +589,8 @@ BGR,Bulgaria,2003,10.29
 BGR,Bulgaria,2002,10.18
 BGR,Bulgaria,2001,8.41
 BGR,Bulgaria,2000,12.57
+BGR,Bulgaria,1999,7.37
+BGR,Bulgaria,1998,11.64
 BFA,Burkina Faso,2022,11.44
 BFA,Burkina Faso,2021,11.33
 BFA,Burkina Faso,2020,11.0
@@ -543,6 +613,7 @@ BFA,Burkina Faso,2004,13.56
 BFA,Burkina Faso,2003,13.56
 BFA,Burkina Faso,2002,13.35
 BFA,Burkina Faso,2001,13.39
+BFA,Burkina Faso,1993,5.0
 BDI,Burundi,2022,12.63
 BDI,Burundi,2021,11.29
 BDI,Burundi,2020,11.78
@@ -607,6 +678,8 @@ CMR,Cameroon,2004,19.19
 CMR,Cameroon,2003,19.19
 CMR,Cameroon,2002,18.52
 CMR,Cameroon,2001,18.65
+CMR,Cameroon,1995,18.1
+CMR,Cameroon,1994,18.45
 CAN,Canada,2022,1.83
 CAN,Canada,2021,2.06
 CAN,Canada,2020,1.87
@@ -630,6 +703,13 @@ CAN,Canada,2003,6.38
 CAN,Canada,2002,4.82
 CAN,Canada,2001,5.17
 CAN,Canada,2000,4.72
+CAN,Canada,1999,5.05
+CAN,Canada,1998,5.16
+CAN,Canada,1997,6.74
+CAN,Canada,1996,7.82
+CAN,Canada,1995,9.28
+CAN,Canada,1993,8.92
+CAN,Canada,1989,9.66
 CYM,Cayman Islands,2021,22.79
 CYM,Cayman Islands,2016,23.03
 CAF,Central African Republic,2022,19.34
@@ -649,6 +729,8 @@ CAF,Central African Republic,2004,24.52
 CAF,Central African Republic,2003,24.52
 CAF,Central African Republic,2002,18.94
 CAF,Central African Republic,2001,18.93
+CAF,Central African Republic,1997,17.47
+CAF,Central African Republic,1995,17.24
 TCD,Chad,2022,18.55
 TCD,Chad,2016,18.16
 TCD,Chad,2015,17.04
@@ -664,6 +746,8 @@ TCD,Chad,2004,17.41
 TCD,Chad,2003,17.56
 TCD,Chad,2002,17.56
 TCD,Chad,2001,17.59
+TCD,Chad,1997,17.08
+TCD,Chad,1995,17.08
 CHL,Chile,2022,1.03
 CHL,Chile,2021,1.07
 CHL,Chile,2020,1.03
@@ -686,6 +770,14 @@ CHL,Chile,2003,5.9
 CHL,Chile,2002,6.99
 CHL,Chile,2001,8.0
 CHL,Chile,2000,9.0
+CHL,Chile,1999,9.99
+CHL,Chile,1998,10.99
+CHL,Chile,1997,10.99
+CHL,Chile,1996,10.99
+CHL,Chile,1995,10.67
+CHL,Chile,1994,10.99
+CHL,Chile,1993,10.99
+CHL,Chile,1992,10.99
 CHN,China,2022,5.36
 CHN,China,2021,5.31
 CHN,China,2020,5.32
@@ -707,6 +799,13 @@ CHN,China,2003,10.69
 CHN,China,2002,12.15
 CHN,China,2001,15.39
 CHN,China,2000,16.4
+CHN,China,1999,16.34
+CHN,China,1998,17.08
+CHN,China,1997,16.66
+CHN,China,1996,22.02
+CHN,China,1994,33.32
+CHN,China,1993,37.1
+CHN,China,1992,39.71
 COL,Colombia,2022,3.55
 COL,Colombia,2021,3.19
 COL,Colombia,2020,2.52
@@ -730,6 +829,14 @@ COL,Colombia,2003,12.75
 COL,Colombia,2002,12.8
 COL,Colombia,2001,12.79
 COL,Colombia,2000,12.76
+COL,Colombia,1999,12.46
+COL,Colombia,1998,12.39
+COL,Colombia,1997,12.36
+COL,Colombia,1996,12.24
+COL,Colombia,1995,13.81
+COL,Colombia,1994,12.48
+COL,Colombia,1992,12.02
+COL,Colombia,1991,5.98
 COM,Comoros,2021,12.49
 COM,Comoros,2020,12.17
 COM,Comoros,2019,12.47
@@ -766,6 +873,8 @@ COG,"Congo, Rep.",2004,19.89
 COG,"Congo, Rep.",2003,19.89
 COG,"Congo, Rep.",2002,19.62
 COG,"Congo, Rep.",2001,19.64
+COG,"Congo, Rep.",1997,17.41
+COG,"Congo, Rep.",1994,20.49
 CRI,Costa Rica,2022,2.63
 CRI,Costa Rica,2021,2.77
 CRI,Costa Rica,2020,3.05
@@ -787,6 +896,11 @@ CRI,Costa Rica,2003,6.18
 CRI,Costa Rica,2002,7.03
 CRI,Costa Rica,2001,6.04
 CRI,Costa Rica,2000,5.02
+CRI,Costa Rica,1999,5.75
+CRI,Costa Rica,1998,6.41
+CRI,Costa Rica,1997,8.08
+CRI,Costa Rica,1996,11.67
+CRI,Costa Rica,1995,9.7
 CIV,Cote d'Ivoire,2022,12.72
 CIV,Cote d'Ivoire,2021,12.13
 CIV,Cote d'Ivoire,2020,12.13
@@ -809,6 +923,8 @@ CIV,Cote d'Ivoire,2004,13.62
 CIV,Cote d'Ivoire,2003,13.59
 CIV,Cote d'Ivoire,2002,13.59
 CIV,Cote d'Ivoire,2001,13.42
+CIV,Cote d'Ivoire,1996,4.81
+CIV,Cote d'Ivoire,1993,4.88
 HRV,Croatia,2022,1.95
 HRV,Croatia,2021,2.24
 HRV,Croatia,2020,1.71
@@ -852,6 +968,11 @@ CUB,Cuba,2003,12.13
 CUB,Cuba,2002,11.9
 CUB,Cuba,2001,12.09
 CUB,Cuba,2000,11.82
+CUB,Cuba,1999,11.91
+CUB,Cuba,1998,12.03
+CUB,Cuba,1997,11.96
+CUB,Cuba,1996,12.03
+CUB,Cuba,1993,13.75
 CYP,Cyprus,2022,1.95
 CYP,Cyprus,2021,2.24
 CYP,Cyprus,2020,1.71
@@ -874,6 +995,10 @@ CYP,Cyprus,2004,2.64
 CYP,Cyprus,2002,8.45
 CYP,Cyprus,2001,5.84
 CYP,Cyprus,2000,3.92
+CYP,Cyprus,1999,6.48
+CYP,Cyprus,1998,6.73
+CYP,Cyprus,1997,10.7
+CYP,Cyprus,1996,14.0
 CZE,Czechia,2022,1.95
 CZE,Czechia,2021,2.24
 CZE,Czechia,2020,1.71
@@ -897,6 +1022,10 @@ CZE,Czechia,2003,5.06
 CZE,Czechia,2002,5.07
 CZE,Czechia,2001,5.13
 CZE,Czechia,2000,5.18
+CZE,Czechia,1999,3.67
+CZE,Czechia,1998,5.71
+CZE,Czechia,1997,6.83
+CZE,Czechia,1996,6.36
 DNK,Denmark,2022,1.95
 DNK,Denmark,2021,2.24
 DNK,Denmark,2020,1.71
@@ -927,6 +1056,8 @@ DJI,Djibouti,2009,18.79
 DJI,Djibouti,2006,28.45
 DJI,Djibouti,2005,27.18
 DJI,Djibouti,2002,30.18
+DJI,Djibouti,1999,37.76
+DJI,Djibouti,1998,31.43
 DMA,Dominica,2020,10.36
 DMA,Dominica,2017,10.43
 DMA,Dominica,2016,10.76
@@ -941,6 +1072,10 @@ DMA,Dominica,2003,14.85
 DMA,Dominica,2002,14.78
 DMA,Dominica,2001,14.41
 DMA,Dominica,2000,16.52
+DMA,Dominica,1999,18.37
+DMA,Dominica,1998,17.17
+DMA,Dominica,1997,17.13
+DMA,Dominica,1996,21.14
 DOM,Dominican Republic,2022,4.48
 DOM,Dominican Republic,2021,5.53
 DOM,Dominican Republic,2020,6.06
@@ -961,6 +1096,10 @@ DOM,Dominican Republic,2003,10.84
 DOM,Dominican Republic,2002,10.77
 DOM,Dominican Republic,2001,10.31
 DOM,Dominican Republic,2000,20.21
+DOM,Dominican Republic,1999,10.23
+DOM,Dominican Republic,1998,10.23
+DOM,Dominican Republic,1997,15.73
+DOM,Dominican Republic,1996,10.23
 ECU,Ecuador,2022,7.82
 ECU,Ecuador,2021,7.7
 ECU,Ecuador,2020,8.88
@@ -983,6 +1122,13 @@ ECU,Ecuador,2003,11.85
 ECU,Ecuador,2002,12.02
 ECU,Ecuador,2001,12.03
 ECU,Ecuador,2000,11.71
+ECU,Ecuador,1999,13.62
+ECU,Ecuador,1998,11.89
+ECU,Ecuador,1997,11.45
+ECU,Ecuador,1996,11.72
+ECU,Ecuador,1995,12.48
+ECU,Ecuador,1994,11.91
+ECU,Ecuador,1993,9.29
 EGY,"Egypt, Arab Rep.",2019,14.43
 EGY,"Egypt, Arab Rep.",2018,9.57
 EGY,"Egypt, Arab Rep.",2017,10.14
@@ -1003,6 +1149,9 @@ EGY,"Egypt, Arab Rep.",2003,23.41
 EGY,"Egypt, Arab Rep.",2002,40.91
 EGY,"Egypt, Arab Rep.",2001,25.1
 EGY,"Egypt, Arab Rep.",2000,25.09
+EGY,"Egypt, Arab Rep.",1999,25.08
+EGY,"Egypt, Arab Rep.",1998,19.68
+EGY,"Egypt, Arab Rep.",1995,24.53
 SLV,El Salvador,2022,3.09
 SLV,El Salvador,2021,3.28
 SLV,El Salvador,2020,3.41
@@ -1025,11 +1174,17 @@ SLV,El Salvador,2003,7.21
 SLV,El Salvador,2002,5.76
 SLV,El Salvador,2001,7.47
 SLV,El Salvador,2000,7.38
+SLV,El Salvador,1999,7.03
+SLV,El Salvador,1998,5.94
+SLV,El Salvador,1997,8.1
+SLV,El Salvador,1996,8.71
+SLV,El Salvador,1995,10.04
 GNQ,Equatorial Guinea,2022,19.97
 GNQ,Equatorial Guinea,2007,18.65
 GNQ,Equatorial Guinea,2005,19.13
 GNQ,Equatorial Guinea,2002,19.32
 GNQ,Equatorial Guinea,2001,19.34
+GNQ,Equatorial Guinea,1998,19.45
 ERI,Eritrea,2006,9.56
 ERI,Eritrea,2002,10.1
 EST,Estonia,2022,1.95
@@ -1055,6 +1210,11 @@ EST,Estonia,2003,0.94
 EST,Estonia,2002,0.95
 EST,Estonia,2001,1.02
 EST,Estonia,2000,1.07
+EST,Estonia,1999,0.0
+EST,Estonia,1998,0.0
+EST,Estonia,1997,0.01
+EST,Estonia,1996,0.01
+EST,Estonia,1995,0.05
 SWZ,Eswatini,2022,4.74
 SWZ,Eswatini,2021,7.18
 SWZ,Eswatini,2020,6.91
@@ -1087,6 +1247,7 @@ ETH,Ethiopia,2008,18.18
 ETH,Ethiopia,2006,18.6
 ETH,Ethiopia,2002,19.65
 ETH,Ethiopia,2001,19.51
+ETH,Ethiopia,1995,29.41
 FJI,Fiji,2021,7.84
 FJI,Fiji,2020,14.97
 FJI,Fiji,2019,20.84
@@ -1126,6 +1287,8 @@ FIN,Finland,2003,2.54
 FIN,Finland,2002,2.57
 FIN,Finland,2001,4.26
 FIN,Finland,2000,3.3
+FIN,Finland,1990,10.25
+FIN,Finland,1988,9.96
 FRA,France,2022,1.95
 FRA,France,2021,2.24
 FRA,France,2020,1.71
@@ -1179,6 +1342,8 @@ GAB,Gabon,2003,19.84
 GAB,Gabon,2002,18.92
 GAB,Gabon,2001,19.68
 GAB,Gabon,2000,19.79
+GAB,Gabon,1998,19.85
+GAB,Gabon,1995,20.29
 GMB,"Gambia, The",2022,13.97
 GMB,"Gambia, The",2021,14.02
 GMB,"Gambia, The",2020,13.85
@@ -1209,6 +1374,7 @@ GEO,Georgia,2004,7.56
 GEO,Georgia,2003,7.74
 GEO,Georgia,2002,9.95
 GEO,Georgia,2001,9.77
+GEO,Georgia,1999,9.86
 DEU,Germany,2022,1.95
 DEU,Germany,2021,2.24
 DEU,Germany,2020,1.71
@@ -1248,6 +1414,7 @@ GHA,Ghana,2003,12.52
 GHA,Ghana,2002,12.52
 GHA,Ghana,2001,12.52
 GHA,Ghana,2000,14.26
+GHA,Ghana,1993,13.64
 GRC,Greece,2022,1.95
 GRC,Greece,2021,2.24
 GRC,Greece,2020,1.71
@@ -1286,6 +1453,8 @@ GRD,Grenada,2003,12.89
 GRD,Grenada,2002,12.99
 GRD,Grenada,2001,18.46
 GRD,Grenada,2000,12.79
+GRD,Grenada,1999,18.57
+GRD,Grenada,1996,21.37
 GTM,Guatemala,2022,3.12
 GTM,Guatemala,2021,3.0
 GTM,Guatemala,2020,2.6
@@ -1305,6 +1474,10 @@ GTM,Guatemala,2003,6.41
 GTM,Guatemala,2002,6.91
 GTM,Guatemala,2001,7.16
 GTM,Guatemala,2000,6.87
+GTM,Guatemala,1999,7.12
+GTM,Guatemala,1998,7.69
+GTM,Guatemala,1997,8.35
+GTM,Guatemala,1995,9.68
 GIN,Guinea,2022,12.9
 GIN,Guinea,2021,13.14
 GIN,Guinea,2020,13.15
@@ -1317,6 +1490,7 @@ GIN,Guinea,2009,13.32
 GIN,Guinea,2008,13.52
 GIN,Guinea,2005,14.07
 GIN,Guinea,2004,6.26
+GIN,Guinea,1998,6.24
 GNB,Guinea-Bissau,2022,13.55
 GNB,Guinea-Bissau,2021,13.23
 GNB,Guinea-Bissau,2020,13.2
@@ -1357,6 +1531,8 @@ GUY,Guyana,2003,12.07
 GUY,Guyana,2002,12.07
 GUY,Guyana,2001,12.0
 GUY,Guyana,2000,18.58
+GUY,Guyana,1999,18.5
+GUY,Guyana,1996,21.17
 HTI,Haiti,2020,6.39
 HTI,Haiti,2016,6.33
 HTI,Haiti,2015,5.97
@@ -1389,6 +1565,11 @@ HND,Honduras,2003,6.67
 HND,Honduras,2002,6.69
 HND,Honduras,2001,7.84
 HND,Honduras,2000,8.1
+HND,Honduras,1999,7.96
+HND,Honduras,1998,8.04
+HND,Honduras,1997,9.23
+HND,Honduras,1996,7.21
+HND,Honduras,1995,9.59
 HKG,"Hong Kong SAR, China",2022,0.0
 HKG,"Hong Kong SAR, China",2021,0.0
 HKG,"Hong Kong SAR, China",2020,0.0
@@ -1412,6 +1593,11 @@ HKG,"Hong Kong SAR, China",2003,0.0
 HKG,"Hong Kong SAR, China",2002,0.0
 HKG,"Hong Kong SAR, China",2001,0.0
 HKG,"Hong Kong SAR, China",2000,0.0
+HKG,"Hong Kong SAR, China",1999,0.0
+HKG,"Hong Kong SAR, China",1998,0.0
+HKG,"Hong Kong SAR, China",1997,0.0
+HKG,"Hong Kong SAR, China",1996,0.0
+HKG,"Hong Kong SAR, China",1988,0.0
 HUN,Hungary,2022,1.95
 HUN,Hungary,2021,2.24
 HUN,Hungary,2020,1.71
@@ -1432,6 +1618,10 @@ HUN,Hungary,2006,2.75
 HUN,Hungary,2005,2.68
 HUN,Hungary,2004,2.64
 HUN,Hungary,2002,8.89
+HUN,Hungary,1997,5.85
+HUN,Hungary,1996,10.32
+HUN,Hungary,1993,10.21
+HUN,Hungary,1991,12.36
 ISL,Iceland,2022,1.32
 ISL,Iceland,2021,1.53
 ISL,Iceland,2019,1.17
@@ -1452,6 +1642,10 @@ ISL,Iceland,2004,7.09
 ISL,Iceland,2003,7.32
 ISL,Iceland,2001,6.26
 ISL,Iceland,2000,7.94
+ISL,Iceland,1999,6.73
+ISL,Iceland,1998,7.41
+ISL,Iceland,1996,5.06
+ISL,Iceland,1993,3.6
 IND,India,2022,10.06
 IND,India,2021,9.86
 IND,India,2020,9.42
@@ -1474,6 +1668,11 @@ IND,India,2003,25.63
 IND,India,2002,28.79
 IND,India,2001,31.79
 IND,India,2000,33.4
+IND,India,1999,32.4
+IND,India,1997,28.9
+IND,India,1996,37.0
+IND,India,1992,56.02
+IND,India,1990,80.85
 IDN,Indonesia,2022,5.82
 IDN,Indonesia,2021,6.02
 IDN,Indonesia,2020,6.29
@@ -1495,6 +1694,14 @@ IDN,Indonesia,2003,5.74
 IDN,Indonesia,2002,6.28
 IDN,Indonesia,2001,6.13
 IDN,Indonesia,2000,8.02
+IDN,Indonesia,1999,9.86
+IDN,Indonesia,1998,7.93
+IDN,Indonesia,1997,20.57
+IDN,Indonesia,1996,10.76
+IDN,Indonesia,1995,14.01
+IDN,Indonesia,1993,16.74
+IDN,Indonesia,1990,23.15
+IDN,Indonesia,1989,24.78
 IRN,"Iran, Islamic Rep.",2020,15.22
 IRN,"Iran, Islamic Rep.",2019,16.18
 IRN,"Iran, Islamic Rep.",2011,20.92
@@ -1545,6 +1752,8 @@ ISR,Israel,2003,6.09
 ISR,Israel,2002,6.22
 ISR,Israel,2001,6.43
 ISR,Israel,2000,8.8
+ISR,Israel,1999,12.27
+ISR,Israel,1993,7.48
 ITA,Italy,2022,1.95
 ITA,Italy,2021,2.24
 ITA,Italy,2020,1.71
@@ -1584,6 +1793,8 @@ JAM,Jamaica,2003,9.56
 JAM,Jamaica,2002,9.47
 JAM,Jamaica,2001,9.21
 JAM,Jamaica,2000,9.21
+JAM,Jamaica,1999,18.19
+JAM,Jamaica,1996,21.07
 JPN,Japan,2022,1.99
 JPN,Japan,2021,2.18
 JPN,Japan,2020,2.31
@@ -1607,6 +1818,18 @@ JPN,Japan,2003,4.25
 JPN,Japan,2002,4.41
 JPN,Japan,2001,4.43
 JPN,Japan,2000,4.25
+JPN,Japan,1999,3.88
+JPN,Japan,1998,3.89
+JPN,Japan,1997,4.01
+JPN,Japan,1996,4.25
+JPN,Japan,1995,4.04
+JPN,Japan,1994,4.12
+JPN,Japan,1993,4.03
+JPN,Japan,1992,3.97
+JPN,Japan,1991,3.97
+JPN,Japan,1990,4.0
+JPN,Japan,1989,4.41
+JPN,Japan,1988,4.55
 JOR,Jordan,2022,5.59
 JOR,Jordan,2020,5.23
 JOR,Jordan,2017,4.84
@@ -1663,6 +1886,8 @@ KEN,Kenya,2004,16.66
 KEN,Kenya,2002,16.84
 KEN,Kenya,2001,20.45
 KEN,Kenya,2000,20.9
+KEN,Kenya,1999,17.57
+KEN,Kenya,1994,31.23
 KOR,"Korea, Rep.",2022,5.73
 KOR,"Korea, Rep.",2021,5.0
 KOR,"Korea, Rep.",2020,5.29
@@ -1685,6 +1910,15 @@ KOR,"Korea, Rep.",2003,9.49
 KOR,"Korea, Rep.",2002,9.58
 KOR,"Korea, Rep.",2001,9.91
 KOR,"Korea, Rep.",2000,9.84
+KOR,"Korea, Rep.",1999,8.54
+KOR,"Korea, Rep.",1998,10.25
+KOR,"Korea, Rep.",1997,9.72
+KOR,"Korea, Rep.",1996,9.83
+KOR,"Korea, Rep.",1995,8.27
+KOR,"Korea, Rep.",1992,11.18
+KOR,"Korea, Rep.",1990,12.98
+KOR,"Korea, Rep.",1989,14.89
+KOR,"Korea, Rep.",1988,18.83
 KWT,Kuwait,2022,4.64
 KWT,Kuwait,2021,3.86
 KWT,Kuwait,2020,3.84
@@ -1726,6 +1960,7 @@ KGZ,Kyrgyz Republic,2003,4.28
 KGZ,Kyrgyz Republic,2002,8.17
 KGZ,Kyrgyz Republic,2001,4.55
 KGZ,Kyrgyz Republic,2000,4.66
+KGZ,Kyrgyz Republic,1995,0.0
 LAO,Lao PDR,2022,2.49
 LAO,Lao PDR,2021,2.49
 LAO,Lao PDR,2020,2.72
@@ -1762,6 +1997,8 @@ LVA,Latvia,2006,2.75
 LVA,Latvia,2005,2.68
 LVA,Latvia,2004,2.64
 LVA,Latvia,2001,3.26
+LVA,Latvia,1997,4.93
+LVA,Latvia,1996,3.67
 LBN,Lebanon,2020,5.08
 LBN,Lebanon,2019,4.97
 LBN,Lebanon,2018,5.01
@@ -1776,6 +2013,7 @@ LBN,Lebanon,2004,7.11
 LBN,Lebanon,2002,10.28
 LBN,Lebanon,2001,8.41
 LBN,Lebanon,2000,19.52
+LBN,Lebanon,1999,13.94
 LSO,Lesotho,2022,4.19
 LSO,Lesotho,2021,6.01
 LSO,Lesotho,2020,5.81
@@ -1807,6 +2045,7 @@ LBY,Libya,2021,4.46
 LBY,Libya,2020,4.84
 LBY,Libya,2006,0.0
 LBY,Libya,2002,22.91
+LBY,Libya,1996,26.57
 LTU,Lithuania,2022,1.95
 LTU,Lithuania,2021,2.24
 LTU,Lithuania,2020,1.71
@@ -1828,6 +2067,8 @@ LTU,Lithuania,2005,2.68
 LTU,Lithuania,2004,2.64
 LTU,Lithuania,2003,1.27
 LTU,Lithuania,2002,1.4
+LTU,Lithuania,1997,3.23
+LTU,Lithuania,1995,3.08
 MAC,"Macao SAR, China",2022,0.0
 MAC,"Macao SAR, China",2021,0.0
 MAC,"Macao SAR, China",2020,0.0
@@ -1851,6 +2092,10 @@ MAC,"Macao SAR, China",2003,0.0
 MAC,"Macao SAR, China",2002,0.0
 MAC,"Macao SAR, China",2001,0.0
 MAC,"Macao SAR, China",2000,0.0
+MAC,"Macao SAR, China",1999,0.0
+MAC,"Macao SAR, China",1998,0.0
+MAC,"Macao SAR, China",1997,0.0
+MAC,"Macao SAR, China",1996,0.0
 MDG,Madagascar,2022,10.03
 MDG,Madagascar,2021,8.53
 MDG,Madagascar,2020,8.27
@@ -1874,6 +2119,10 @@ MDG,Madagascar,2003,5.14
 MDG,Madagascar,2002,5.61
 MDG,Madagascar,2001,5.33
 MDG,Madagascar,2000,6.1
+MDG,Madagascar,1998,6.52
+MDG,Madagascar,1997,7.63
+MDG,Madagascar,1996,7.63
+MDG,Madagascar,1995,7.49
 MWI,Malawi,2021,9.48
 MWI,Malawi,2020,9.46
 MWI,Malawi,2019,7.08
@@ -1890,6 +2139,10 @@ MWI,Malawi,2006,12.89
 MWI,Malawi,2003,15.43
 MWI,Malawi,2001,12.92
 MWI,Malawi,2000,15.57
+MWI,Malawi,1998,19.44
+MWI,Malawi,1997,26.73
+MWI,Malawi,1996,25.53
+MWI,Malawi,1994,31.42
 MYS,Malaysia,2022,5.43
 MYS,Malaysia,2021,5.61
 MYS,Malaysia,2020,5.65
@@ -1909,6 +2162,13 @@ MYS,Malaysia,2003,7.94
 MYS,Malaysia,2002,7.51
 MYS,Malaysia,2001,8.01
 MYS,Malaysia,2000,9.53
+MYS,Malaysia,1999,10.38
+MYS,Malaysia,1998,14.09
+MYS,Malaysia,1997,8.88
+MYS,Malaysia,1996,10.92
+MYS,Malaysia,1993,13.01
+MYS,Malaysia,1991,16.4
+MYS,Malaysia,1988,18.6
 MDV,Maldives,2022,9.73
 MDV,Maldives,2021,10.43
 MDV,Maldives,2020,11.73
@@ -1953,6 +2213,11 @@ MLI,Mali,2004,13.64
 MLI,Mali,2003,13.64
 MLI,Mali,2002,13.63
 MLI,Mali,2001,13.46
+MLI,Mali,1999,11.17
+MLI,Mali,1998,15.14
+MLI,Mali,1997,15.14
+MLI,Mali,1996,15.14
+MLI,Mali,1995,3.46
 MLT,Malta,2022,1.95
 MLT,Malta,2021,2.24
 MLT,Malta,2019,2.55
@@ -1974,6 +2239,7 @@ MLT,Malta,2004,2.64
 MLT,Malta,2003,6.68
 MLT,Malta,2002,6.68
 MLT,Malta,2000,8.29
+MLT,Malta,1997,8.21
 MRT,Mauritania,2022,12.91
 MRT,Mauritania,2021,12.53
 MRT,Mauritania,2020,13.21
@@ -2010,6 +2276,11 @@ MUS,Mauritius,2004,23.27
 MUS,Mauritius,2002,23.65
 MUS,Mauritius,2001,24.08
 MUS,Mauritius,2000,22.4
+MUS,Mauritius,1999,31.0
+MUS,Mauritius,1998,31.08
+MUS,Mauritius,1997,32.71
+MUS,Mauritius,1996,31.93
+MUS,Mauritius,1995,34.7
 MEX,Mexico,2022,2.69
 MEX,Mexico,2018,3.28
 MEX,Mexico,2017,2.97
@@ -2030,6 +2301,12 @@ MEX,Mexico,2003,18.32
 MEX,Mexico,2002,15.29
 MEX,Mexico,2001,18.08
 MEX,Mexico,2000,17.97
+MEX,Mexico,1999,15.96
+MEX,Mexico,1998,14.72
+MEX,Mexico,1997,14.76
+MEX,Mexico,1996,14.59
+MEX,Mexico,1995,12.36
+MEX,Mexico,1991,14.29
 MDA,Moldova,2022,2.37
 MDA,Moldova,2021,2.34
 MDA,Moldova,2020,2.19
@@ -2049,6 +2326,7 @@ MDA,Moldova,2004,5.29
 MDA,Moldova,2003,5.21
 MDA,Moldova,2001,5.11
 MDA,Moldova,2000,4.94
+MDA,Moldova,1996,5.75
 MNG,Mongolia,2022,5.04
 MNG,Mongolia,2021,5.04
 MNG,Mongolia,2020,5.02
@@ -2069,6 +2347,7 @@ MNG,Mongolia,2003,4.88
 MNG,Mongolia,2002,6.83
 MNG,Mongolia,2001,6.83
 MNG,Mongolia,2000,4.89
+MNG,Mongolia,1999,0.05
 MNE,Montenegro,2022,1.88
 MNE,Montenegro,2021,1.97
 MNE,Montenegro,2020,1.74
@@ -2104,6 +2383,8 @@ MAR,Morocco,2003,28.49
 MAR,Morocco,2002,28.81
 MAR,Morocco,2001,29.08
 MAR,Morocco,2000,29.53
+MAR,Morocco,1997,20.6
+MAR,Morocco,1993,64.07
 MOZ,Mozambique,2021,8.84
 MOZ,Mozambique,2020,8.94
 MOZ,Mozambique,2018,8.96
@@ -2137,6 +2418,10 @@ MMR,Myanmar,2003,4.44
 MMR,Myanmar,2002,4.47
 MMR,Myanmar,2001,4.47
 MMR,Myanmar,2000,4.65
+MMR,Myanmar,1999,4.65
+MMR,Myanmar,1998,4.65
+MMR,Myanmar,1997,4.65
+MMR,Myanmar,1996,4.65
 NAM,Namibia,2022,7.09
 NAM,Namibia,2021,6.73
 NAM,Namibia,2020,6.66
@@ -2185,6 +2470,9 @@ NPL,Nepal,2004,14.82
 NPL,Nepal,2003,14.87
 NPL,Nepal,2002,14.66
 NPL,Nepal,2000,14.41
+NPL,Nepal,1999,14.36
+NPL,Nepal,1998,21.67
+NPL,Nepal,1993,20.87
 NLD,Netherlands,2022,1.95
 NLD,Netherlands,2021,2.24
 NLD,Netherlands,2020,1.71
@@ -2230,6 +2518,12 @@ NZL,New Zealand,2003,5.23
 NZL,New Zealand,2002,4.68
 NZL,New Zealand,2001,4.3
 NZL,New Zealand,2000,3.27
+NZL,New Zealand,1999,3.9
+NZL,New Zealand,1998,4.8
+NZL,New Zealand,1997,5.83
+NZL,New Zealand,1996,6.47
+NZL,New Zealand,1993,10.03
+NZL,New Zealand,1992,15.14
 NIC,Nicaragua,2022,2.98
 NIC,Nicaragua,2021,3.04
 NIC,Nicaragua,2020,3.26
@@ -2253,6 +2547,11 @@ NIC,Nicaragua,2003,4.59
 NIC,Nicaragua,2002,4.31
 NIC,Nicaragua,2001,4.26
 NIC,Nicaragua,2000,3.04
+NIC,Nicaragua,1999,9.05
+NIC,Nicaragua,1998,4.9
+NIC,Nicaragua,1997,6.63
+NIC,Nicaragua,1996,9.14
+NIC,Nicaragua,1995,7.68
 NER,Niger,2022,10.74
 NER,Niger,2021,10.48
 NER,Niger,2020,10.55
@@ -2292,6 +2591,15 @@ NGA,Nigeria,2003,24.61
 NGA,Nigeria,2002,25.17
 NGA,Nigeria,2001,24.23
 NGA,Nigeria,2000,24.69
+NGA,Nigeria,1999,24.64
+NGA,Nigeria,1998,23.0
+NGA,Nigeria,1997,23.0
+NGA,Nigeria,1996,22.95
+NGA,Nigeria,1995,87.19
+NGA,Nigeria,1992,28.13
+NGA,Nigeria,1990,28.02
+NGA,Nigeria,1989,27.83
+NGA,Nigeria,1988,25.93
 MKD,North Macedonia,2022,3.65
 MKD,North Macedonia,2021,3.46
 MKD,North Macedonia,2020,3.29
@@ -2336,6 +2644,13 @@ NOR,Norway,2003,4.08
 NOR,Norway,2002,4.42
 NOR,Norway,2001,5.07
 NOR,Norway,2000,6.5
+NOR,Norway,1999,4.47
+NOR,Norway,1998,6.92
+NOR,Norway,1997,8.34
+NOR,Norway,1996,4.66
+NOR,Norway,1995,10.24
+NOR,Norway,1993,2.86
+NOR,Norway,1988,2.1
 OMN,Oman,2022,3.18
 OMN,Oman,2021,3.12
 OMN,Oman,2020,3.24
@@ -2356,6 +2671,8 @@ OMN,Oman,2004,4.83
 OMN,Oman,2003,6.64
 OMN,Oman,2002,7.97
 OMN,Oman,2001,5.35
+OMN,Oman,1997,4.68
+OMN,Oman,1992,5.53
 PAK,Pakistan,2022,10.97
 PAK,Pakistan,2021,11.65
 PAK,Pakistan,2020,11.7
@@ -2378,6 +2695,9 @@ PAK,Pakistan,2003,16.98
 PAK,Pakistan,2002,17.37
 PAK,Pakistan,2001,20.34
 PAK,Pakistan,2000,24.05
+PAK,Pakistan,1999,24.54
+PAK,Pakistan,1998,45.83
+PAK,Pakistan,1995,50.26
 PLW,Palau,2021,6.8
 PLW,Palau,2020,6.78
 PLW,Palau,2019,21.42
@@ -2408,6 +2728,9 @@ PAN,Panama,2003,7.83
 PAN,Panama,2002,8.26
 PAN,Panama,2001,7.97
 PAN,Panama,2000,8.17
+PAN,Panama,1999,8.32
+PAN,Panama,1998,8.26
+PAN,Panama,1997,12.26
 PNG,Papua New Guinea,2021,4.34
 PNG,Papua New Guinea,2020,4.57
 PNG,Papua New Guinea,2019,11.28
@@ -2425,6 +2748,8 @@ PNG,Papua New Guinea,2003,6.32
 PNG,Papua New Guinea,2002,7.31
 PNG,Papua New Guinea,2001,7.74
 PNG,Papua New Guinea,2000,7.86
+PNG,Papua New Guinea,1999,20.89
+PNG,Papua New Guinea,1997,20.53
 PRY,Paraguay,2022,8.27
 PRY,Paraguay,2021,8.11
 PRY,Paraguay,2020,7.46
@@ -2448,6 +2773,13 @@ PRY,Paraguay,2003,13.44
 PRY,Paraguay,2002,13.39
 PRY,Paraguay,2001,13.59
 PRY,Paraguay,2000,13.6
+PRY,Paraguay,1999,10.78
+PRY,Paraguay,1998,12.04
+PRY,Paraguay,1997,11.8
+PRY,Paraguay,1996,11.67
+PRY,Paraguay,1995,9.72
+PRY,Paraguay,1994,8.75
+PRY,Paraguay,1991,15.35
 PER,Peru,2022,1.1
 PER,Peru,2021,1.08
 PER,Peru,2020,1.14
@@ -2469,6 +2801,11 @@ PER,Peru,2003,9.68
 PER,Peru,2002,10.31
 PER,Peru,2001,11.86
 PER,Peru,2000,13.2
+PER,Peru,1999,13.08
+PER,Peru,1998,13.14
+PER,Peru,1997,13.2
+PER,Peru,1995,16.24
+PER,Peru,1993,17.92
 PHL,Philippines,2022,3.94
 PHL,Philippines,2021,4.01
 PHL,Philippines,2020,3.42
@@ -2491,6 +2828,17 @@ PHL,Philippines,2003,4.48
 PHL,Philippines,2002,5.29
 PHL,Philippines,2001,6.93
 PHL,Philippines,2000,7.19
+PHL,Philippines,1999,9.45
+PHL,Philippines,1998,10.29
+PHL,Philippines,1997,12.75
+PHL,Philippines,1996,14.29
+PHL,Philippines,1995,19.79
+PHL,Philippines,1994,21.22
+PHL,Philippines,1993,22.04
+PHL,Philippines,1992,19.52
+PHL,Philippines,1990,19.54
+PHL,Philippines,1989,28.37
+PHL,Philippines,1988,28.36
 POL,Poland,2022,1.95
 POL,Poland,2021,2.24
 POL,Poland,2020,1.71
@@ -2514,6 +2862,13 @@ POL,Poland,2003,4.44
 POL,Poland,2002,6.13
 POL,Poland,2001,4.52
 POL,Poland,2000,4.06
+POL,Poland,1999,5.29
+POL,Poland,1998,8.42
+POL,Poland,1997,10.78
+POL,Poland,1996,10.37
+POL,Poland,1995,8.0
+POL,Poland,1992,11.46
+POL,Poland,1991,11.27
 PRT,Portugal,2022,1.95
 PRT,Portugal,2021,2.24
 PRT,Portugal,2020,1.71
@@ -2577,6 +2932,8 @@ ROU,Romania,2007,2.53
 ROU,Romania,2005,6.6
 ROU,Romania,2004,7.03
 ROU,Romania,2001,11.57
+ROU,Romania,1999,9.61
+ROU,Romania,1991,19.08
 RUS,Russian Federation,2021,5.51
 RUS,Russian Federation,2020,5.01
 RUS,Russian Federation,2019,6.86
@@ -2595,6 +2952,10 @@ RUS,Russian Federation,2007,9.97
 RUS,Russian Federation,2005,11.39
 RUS,Russian Federation,2002,11.64
 RUS,Russian Federation,2001,11.9
+RUS,Russian Federation,1997,13.99
+RUS,Russian Federation,1996,11.92
+RUS,Russian Federation,1994,11.11
+RUS,Russian Federation,1993,8.34
 RWA,Rwanda,2022,11.87
 RWA,Rwanda,2021,11.9
 RWA,Rwanda,2020,11.69
@@ -2615,6 +2976,7 @@ RWA,Rwanda,2003,9.75
 RWA,Rwanda,2002,24.21
 RWA,Rwanda,2001,10.45
 RWA,Rwanda,2000,11.57
+RWA,Rwanda,1993,38.69
 WSM,Samoa,2020,11.92
 WSM,Samoa,2018,12.93
 WSM,Samoa,2017,12.22
@@ -2648,6 +3010,8 @@ SAU,Saudi Arabia,2003,6.64
 SAU,Saudi Arabia,2002,6.77
 SAU,Saudi Arabia,2001,12.68
 SAU,Saudi Arabia,2000,12.65
+SAU,Saudi Arabia,1999,12.37
+SAU,Saudi Arabia,1994,12.32
 SEN,Senegal,2022,12.75
 SEN,Senegal,2021,12.88
 SEN,Senegal,2020,12.8
@@ -2728,6 +3092,12 @@ SGP,Singapore,2003,0.05
 SGP,Singapore,2002,0.06
 SGP,Singapore,2001,0.05
 SGP,Singapore,2000,0.07
+SGP,Singapore,1999,0.07
+SGP,Singapore,1998,0.07
+SGP,Singapore,1997,0.07
+SGP,Singapore,1996,0.07
+SGP,Singapore,1995,0.58
+SGP,Singapore,1989,1.72
 SVK,Slovak Republic,2022,1.95
 SVK,Slovak Republic,2021,2.24
 SVK,Slovak Republic,2020,1.71
@@ -2770,6 +3140,7 @@ SVN,Slovenia,2004,2.64
 SVN,Slovenia,2003,4.44
 SVN,Slovenia,2002,4.36
 SVN,Slovenia,2001,11.09
+SVN,Slovenia,1999,11.32
 SLB,Solomon Islands,2022,11.9
 SLB,Solomon Islands,2021,10.11
 SLB,Solomon Islands,2020,11.86
@@ -2802,6 +3173,13 @@ ZAF,South Africa,2003,8.47
 ZAF,South Africa,2002,8.3
 ZAF,South Africa,2001,9.65
 ZAF,South Africa,2000,9.45
+ZAF,South Africa,1999,9.74
+ZAF,South Africa,1997,10.72
+ZAF,South Africa,1996,14.8
+ZAF,South Africa,1993,16.41
+ZAF,South Africa,1991,11.33
+ZAF,South Africa,1990,11.63
+ZAF,South Africa,1988,13.52
 ESP,Spain,2022,1.95
 ESP,Spain,2021,2.24
 ESP,Spain,2020,1.71
@@ -2844,6 +3222,11 @@ LKA,Sri Lanka,2004,10.57
 LKA,Sri Lanka,2003,9.62
 LKA,Sri Lanka,2001,9.61
 LKA,Sri Lanka,2000,9.72
+LKA,Sri Lanka,1998,11.16
+LKA,Sri Lanka,1997,20.19
+LKA,Sri Lanka,1994,24.51
+LKA,Sri Lanka,1993,23.9
+LKA,Sri Lanka,1990,26.38
 KNA,St. Kitts and Nevis,2020,10.03
 KNA,St. Kitts and Nevis,2019,14.3
 KNA,St. Kitts and Nevis,2018,13.59
@@ -2863,6 +3246,8 @@ KNA,St. Kitts and Nevis,2003,14.9
 KNA,St. Kitts and Nevis,2002,14.54
 KNA,St. Kitts and Nevis,2001,14.46
 KNA,St. Kitts and Nevis,2000,14.34
+KNA,St. Kitts and Nevis,1999,18.98
+KNA,St. Kitts and Nevis,1996,21.98
 LCA,St. Lucia,2020,8.93
 LCA,St. Lucia,2019,8.71
 LCA,St. Lucia,2016,8.7
@@ -2879,6 +3264,8 @@ LCA,St. Lucia,2003,12.8
 LCA,St. Lucia,2002,12.84
 LCA,St. Lucia,2001,12.36
 LCA,St. Lucia,2000,18.62
+LCA,St. Lucia,1999,18.58
+LCA,St. Lucia,1996,21.95
 VCT,St. Vincent and the Grenadines,2022,9.72
 VCT,St. Vincent and the Grenadines,2021,9.78
 VCT,St. Vincent and the Grenadines,2020,9.23
@@ -2897,6 +3284,8 @@ VCT,St. Vincent and the Grenadines,2003,13.26
 VCT,St. Vincent and the Grenadines,2002,13.37
 VCT,St. Vincent and the Grenadines,2001,13.36
 VCT,St. Vincent and the Grenadines,2000,18.38
+VCT,St. Vincent and the Grenadines,1999,18.1
+VCT,St. Vincent and the Grenadines,1996,21.29
 SDN,Sudan,2021,0.0
 SDN,Sudan,2020,0.0
 SDN,Sudan,2017,14.28
@@ -2908,6 +3297,7 @@ SDN,Sudan,2009,14.26
 SDN,Sudan,2008,14.22
 SDN,Sudan,2006,11.47
 SDN,Sudan,2002,22.6
+SDN,Sudan,1996,5.03
 SUR,Suriname,2022,9.91
 SUR,Suriname,2021,10.15
 SUR,Suriname,2020,10.76
@@ -2920,6 +3310,8 @@ SUR,Suriname,2010,12.01
 SUR,Suriname,2009,12.0
 SUR,Suriname,2007,11.12
 SUR,Suriname,2000,14.4
+SUR,Suriname,1999,17.55
+SUR,Suriname,1996,21.09
 SWE,Sweden,2022,1.95
 SWE,Sweden,2021,2.24
 SWE,Sweden,2020,1.71
@@ -2943,6 +3335,8 @@ SWE,Sweden,2003,2.54
 SWE,Sweden,2002,2.57
 SWE,Sweden,2001,4.26
 SWE,Sweden,2000,3.3
+SWE,Sweden,1989,5.36
+SWE,Sweden,1988,1.68
 CHE,Switzerland,2022,3.16
 CHE,Switzerland,2021,4.13
 CHE,Switzerland,2020,3.96
@@ -2966,6 +3360,13 @@ CHE,Switzerland,2003,5.1
 CHE,Switzerland,2002,4.52
 CHE,Switzerland,2001,5.02
 CHE,Switzerland,2000,4.43
+CHE,Switzerland,1999,4.33
+CHE,Switzerland,1998,4.53
+CHE,Switzerland,1997,4.93
+CHE,Switzerland,1996,5.94
+CHE,Switzerland,1995,11.92
+CHE,Switzerland,1993,6.72
+CHE,Switzerland,1990,6.06
 SYR,Syrian Arab Republic,2020,8.98
 SYR,Syrian Arab Republic,2013,15.16
 SYR,Syrian Arab Republic,2010,11.86
@@ -3000,6 +3401,9 @@ TZA,Tanzania,2006,12.53
 TZA,Tanzania,2005,12.9
 TZA,Tanzania,2003,15.23
 TZA,Tanzania,2000,17.86
+TZA,Tanzania,1998,21.31
+TZA,Tanzania,1997,22.31
+TZA,Tanzania,1993,15.54
 THA,Thailand,2022,8.26
 THA,Thailand,2021,8.48
 THA,Thailand,2015,7.96
@@ -3016,6 +3420,11 @@ THA,Thailand,2004,11.32
 THA,Thailand,2003,13.75
 THA,Thailand,2001,14.71
 THA,Thailand,2000,17.12
+THA,Thailand,1999,42.61
+THA,Thailand,1995,21.77
+THA,Thailand,1993,44.17
+THA,Thailand,1991,41.99
+THA,Thailand,1989,41.22
 TLS,Timor-Leste,2021,2.52
 TLS,Timor-Leste,2020,2.52
 TLS,Timor-Leste,2016,2.5
@@ -3047,6 +3456,9 @@ TGO,Togo,2003,14.55
 TGO,Togo,2002,14.23
 TGO,Togo,2001,14.27
 TGO,Togo,2000,14.35
+TGO,Togo,1999,15.46
+TGO,Togo,1997,15.56
+TGO,Togo,1996,15.22
 TON,Tonga,2022,9.84
 TON,Tonga,2021,9.53
 TON,Tonga,2020,9.73
@@ -3072,6 +3484,10 @@ TTO,Trinidad and Tobago,2004,10.54
 TTO,Trinidad and Tobago,2003,9.78
 TTO,Trinidad and Tobago,2002,9.74
 TTO,Trinidad and Tobago,2001,9.95
+TTO,Trinidad and Tobago,1999,19.88
+TTO,Trinidad and Tobago,1996,12.07
+TTO,Trinidad and Tobago,1992,19.21
+TTO,Trinidad and Tobago,1991,18.73
 TUN,Tunisia,2016,10.21
 TUN,Tunisia,2015,6.49
 TUN,Tunisia,2013,6.69
@@ -3086,6 +3502,10 @@ TUN,Tunisia,2004,25.92
 TUN,Tunisia,2003,25.53
 TUN,Tunisia,2002,29.93
 TUN,Tunisia,2000,28.22
+TUN,Tunisia,1998,29.71
+TUN,Tunisia,1995,29.67
+TUN,Tunisia,1992,28.46
+TUN,Tunisia,1990,28.07
 TUR,Turkiye,2022,7.48
 TUR,Turkiye,2021,4.44
 TUR,Turkiye,2020,3.61
@@ -3107,7 +3527,14 @@ TUR,Turkiye,2003,2.61
 TUR,Turkiye,2002,2.88
 TUR,Turkiye,2001,3.01
 TUR,Turkiye,2000,3.54
+TUR,Turkiye,1999,7.18
+TUR,Turkiye,1998,4.35
+TUR,Turkiye,1997,6.74
+TUR,Turkiye,1996,4.54
+TUR,Turkiye,1995,8.68
+TUR,Turkiye,1993,7.35
 TKM,Turkmenistan,2002,5.35
+TKM,Turkmenistan,1998,0.0
 TUV,Tuvalu,2017,8.85
 TUV,Tuvalu,2010,8.5
 UGA,Uganda,2022,15.12
@@ -3132,6 +3559,7 @@ UGA,Uganda,2003,7.51
 UGA,Uganda,2002,7.86
 UGA,Uganda,2001,8.1
 UGA,Uganda,2000,8.28
+UGA,Uganda,1994,16.61
 UKR,Ukraine,2022,2.09
 UKR,Ukraine,2021,2.16
 UKR,Ukraine,2020,2.16
@@ -3150,6 +3578,8 @@ UKR,Ukraine,2008,5.0
 UKR,Ukraine,2007,5.46
 UKR,Ukraine,2006,4.89
 UKR,Ukraine,2002,7.7
+UKR,Ukraine,1997,8.37
+UKR,Ukraine,1995,7.48
 ARE,United Arab Emirates,2021,4.11
 ARE,United Arab Emirates,2020,4.19
 ARE,United Arab Emirates,2019,4.24
@@ -3211,6 +3641,16 @@ USA,United States,2003,3.53
 USA,United States,2002,3.98
 USA,United States,2001,3.82
 USA,United States,2000,3.87
+USA,United States,1999,3.88
+USA,United States,1998,4.49
+USA,United States,1997,4.34
+USA,United States,1996,4.44
+USA,United States,1995,4.59
+USA,United States,1993,5.12
+USA,United States,1992,5.25
+USA,United States,1991,5.31
+USA,United States,1990,5.2
+USA,United States,1989,5.28
 URY,Uruguay,2022,9.9
 URY,Uruguay,2021,9.88
 URY,Uruguay,2020,9.93
@@ -3233,6 +3673,12 @@ URY,Uruguay,2004,11.51
 URY,Uruguay,2002,14.65
 URY,Uruguay,2001,13.13
 URY,Uruguay,2000,13.27
+URY,Uruguay,1999,15.48
+URY,Uruguay,1998,15.39
+URY,Uruguay,1997,13.2
+URY,Uruguay,1996,13.01
+URY,Uruguay,1995,12.65
+URY,Uruguay,1992,6.95
 UZB,Uzbekistan,2021,6.66
 UZB,Uzbekistan,2020,6.21
 UZB,Uzbekistan,2015,13.66
@@ -3281,6 +3727,11 @@ VEN,"Venezuela, RB",2003,13.34
 VEN,"Venezuela, RB",2002,13.62
 VEN,"Venezuela, RB",2001,13.38
 VEN,"Venezuela, RB",2000,13.24
+VEN,"Venezuela, RB",1999,13.3
+VEN,"Venezuela, RB",1998,13.0
+VEN,"Venezuela, RB",1997,12.82
+VEN,"Venezuela, RB",1995,12.8
+VEN,"Venezuela, RB",1992,17.13
 VNM,Viet Nam,2022,3.71
 VNM,Viet Nam,2021,4.22
 VNM,Viet Nam,2020,5.56
@@ -3302,6 +3753,8 @@ VNM,Viet Nam,2004,12.54
 VNM,Viet Nam,2003,12.74
 VNM,Viet Nam,2002,13.43
 VNM,Viet Nam,2001,13.81
+VNM,Viet Nam,1999,12.33
+VNM,Viet Nam,1994,10.14
 PSE,West Bank and Gaza,2017,1.86
 PSE,West Bank and Gaza,2016,2.45
 PSE,West Bank and Gaza,2015,2.48
@@ -3335,6 +3788,8 @@ ZMB,Zambia,2004,18.13
 ZMB,Zambia,2003,14.51
 ZMB,Zambia,2002,14.89
 ZMB,Zambia,2001,17.64
+ZMB,Zambia,1997,15.39
+ZMB,Zambia,1993,25.34
 ZWE,Zimbabwe,2021,18.44
 ZWE,Zimbabwe,2016,9.56
 ZWE,Zimbabwe,2015,13.29
@@ -3346,3 +3801,7 @@ ZWE,Zimbabwe,2003,16.66
 ZWE,Zimbabwe,2002,18.17
 ZWE,Zimbabwe,2001,19.22
 ZWE,Zimbabwe,2000,22.15
+ZWE,Zimbabwe,1999,26.33
+ZWE,Zimbabwe,1998,20.95
+ZWE,Zimbabwe,1997,25.02
+ZWE,Zimbabwe,1996,40.61
