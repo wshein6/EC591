@@ -142,10 +142,9 @@ def business(peers: list[str]) -> list[Block]:
     if b is None:
         blocks.append(missing(
             "2.3 B-READY 2025 pillar scores",
-            "Needs the World Bank B-READY 2025 data download (no API). Please upload it to data/raw/ as "
-            "`bready_2025.csv` with columns `iso3, economy, pillar, topic, score` (pillar = Regulatory Framework / "
-            "Public Services / Operational Efficiency; topic blank for pillar averages). Source: "
-            "worldbank.org/en/businessready."))
+            "Needs data/processed/bready_2025.csv. Download the B-READY 2025 'PILLAR-TOPIC-SCORES' workbook from "
+            "worldbank.org/en/businessready into data/raw/ and run "
+            "`python -m pipeline.convert_bready data/raw/01_B-READY-2025-PILLAR-TOPIC-SCORES.xlsx`."))
     else:
         pil = b[b.topic.isna() | (b.topic == "")]
         d = pil[pil.iso3.isin([FOCUS, *peers])]
@@ -160,14 +159,36 @@ def business(peers: list[str]) -> list[Block]:
                 rows.append({"Pillar": pl, "Vietnam score": round(rk["value"], 2),
                              "Rank": f"{rk['global_rank']} of {rk['global_n']}",
                              "ASEAN rank": f"{rk['asean_rank']} of {rk['asean_n']} covered"})
-        topics = b[(b.iso3 == FOCUS) & b.topic.notna() & (b.topic != "")].sort_values("score")
+        topics = b[(b.iso3 == FOCUS) & (b.pillar == "Overall")].sort_values("score")
         tk = ""
         if len(topics):
             tk = ("Weakest topics: " + ", ".join(f"{r.topic} ({r.score:.1f})" for r in topics.head(2).itertuples())
                   + "; strongest: " + ", ".join(f"{r.topic} ({r.score:.1f})" for r in topics.tail(2).itertuples()) + ".")
         blocks.append(Block(title="2.3 B-READY 2025: Vietnam's pillar scores and ranks", fig=fig, table=pd.DataFrame(rows),
-                            data=d, source="Source: World Bank Business Ready 2025 (101 economies); ranks computed.",
+                            data=d, source="Source: World Bank Business Ready 2025 (101 economies), pillar and topic "
+                                           "scores workbook; ranks computed by the team.",
+                            footnote=(f"Not covered by B-READY 2025: {', '.join(name(p) for p in peers if p not in set(pil.iso3))}."
+                                      if any(p not in set(pil.iso3) for p in peers) else ""),
                             takeaway=tk))
+        if len(topics):
+            tr = []
+            for t_, g in b[b.pillar == "Overall"].groupby("topic"):
+                rk = rank.ranks(g.rename(columns={"score": "value"}).assign(year=2025), None, FOCUS)
+                if rk:
+                    tr.append({"topic": t_, "score": rk["value"], "rank": f"{rk['global_rank']} of {rk['global_n']}"})
+            tr = pd.DataFrame(tr)
+            fig2 = hbar(tr, "score", "topic", "B-READY 2025 topic score (0–100)",
+                        colors=["#C8102E" if v < 50 else "#1F3A68" for v in tr.sort_values("score").score],
+                        text_fmt="{:.1f}")
+            fig2.update_traces(customdata=tr.sort_values("score")["rank"],
+                               hovertemplate="%{y}: %{x:.1f} (rank %{customdata})<extra></extra>")
+            lo = tr.nsmallest(2, "score")
+            blocks.append(Block(
+                title=f"Vietnam's weakest B-READY topics: {lo.topic.iloc[0]} and {lo.topic.iloc[1]}", fig=fig2,
+                data=tr, source="Source: World Bank Business Ready 2025; topic ranks among 101 economies computed by the team.",
+                footnote="Red bars score below 50.",
+                takeaway=f"{lo.topic.iloc[0]} scores {lo.score.iloc[0]:.1f} (rank {lo['rank'].iloc[0]}) and "
+                         f"{lo.topic.iloc[1]} {lo.score.iloc[1]:.1f} (rank {lo['rank'].iloc[1]})."))
     db = apis.wdi("IC.BUS.EASE.XQ", start=2010)
     dv = db[db.iso3.isin([FOCUS, *peers])]
     if len(dv):
