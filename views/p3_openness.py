@@ -1,6 +1,7 @@
 import streamlit as st
 
 from lib.page import header, peers_control, tabs
+from lib.datasources import sidebar_note, table
 from lib.sections import s3
 
 header("3 · Openness & trade")
@@ -12,6 +13,9 @@ pyear = st.sidebar.selectbox("Product structure: year", yopts, index=len(yopts) 
 flow = st.sidebar.radio("Product structure: flow", ["exports", "imports"], horizontal=True)
 unit = st.sidebar.radio("Trade balance unit", ["US$ bn", "% of GDP"], horizontal=True)
 overlay = st.sidebar.checkbox("3.6: overlay peers (manufactures share)", value=False)
+st.caption(sidebar_note("3"))
+with st.expander("Which charts use live data and which use WITS files"):
+    st.dataframe(table("3"), hide_index=True, width="stretch")
 tabs({
     "3.1 Openness": lambda: s3.openness(peers, start),
     "3.2 Trade balance": lambda: s3.balance(start, unit),

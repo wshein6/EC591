@@ -1,6 +1,8 @@
 import pandas as pd
 import streamlit as st
 
+from lib.datasources import table
+
 from lib.config import MANUAL, PROCESSED, RAW
 
 st.title("Sources & methods")
@@ -19,13 +21,20 @@ st.markdown("""
 
 ### Methods
 - **Rankings:** computed by the team. Global = all economies with data in that year (World Bank aggregates excluded);
-  ASEAN = rank among the 11 members (Brunei, Cambodia, Indonesia, Lao PDR, Malaysia, Myanmar, Philippines, Singapore,
-  Thailand, Timor-Leste, Vietnam) with data. Ties share the same rank. Regional average = World Bank East Asia &
+  ASEAN = rank out of all 11 members (Brunei, Cambodia, Indonesia, Lao PDR, Malaysia, Myanmar, Philippines, Singapore,
+  Thailand, Timor-Leste, Vietnam), shown as "X of 11"; members with no data that year are named next to the rank
+  and do not count ahead of Vietnam. Ties share the same rank. Regional average = World Bank East Asia &
   Pacific aggregate (EAS).
 - **RCA:** Balassa (1965), from WITS. **HHI:** Σ(partner share²). **Gravity:** bivariate OLS on logs, illustrative.
 - **GVC:** backward = foreign VA share of gross exports (EXGR_FVASH); forward = domestic VA in partners' exports
   (EXGR_DVAFXSH); position index = ln(1+forward) − ln(1+backward).
 """)
+st.markdown("### Sections 3 and 4: live data vs WITS files")
+st.markdown("Section 3 and 4 charts mix live World Bank WDI series with the team's WITS (UN Comtrade-based) CSV files "
+            "for partners, products, RCA and gravity. The WITS files are updated by hand, not every 24 hours.")
+for sec in ["3", "4"]:
+    st.markdown(f"**Section {sec}**")
+    st.dataframe(table(sec), hide_index=True, width="stretch")
 st.markdown((MANUAL / "references.md").read_text())
 
 st.markdown("### Data files in this app")
