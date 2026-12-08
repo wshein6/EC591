@@ -72,7 +72,7 @@ def inflows(peers: list[str], show_peers: bool = False, start: int = 2010) -> li
         metrics=[("Latest", f"{vn.value.iloc[-1]:.1f}% of GDP ({int(vn.year.iloc[-1])})"),
                  (f"Average since {int(vn.year.min())}", f"{avg:.1f}%"),
                  ("Global rank", f"{rk['global_rank']} of {rk['global_n']}" if rk else "n/a"),
-                 ("ASEAN rank", f"{rk['asean_rank']} of {rk['asean_n']}" if rk else "n/a")],
+                 ("ASEAN rank", rank.asean(rk))],
         takeaway=(f"Inflows stayed within a narrow band, peaking in {int(hi.year)} and dipping only in {int(lo.year)}, "
                   f"so the 2025 US tariff shock has not yet shown up in the ratio."))]
 

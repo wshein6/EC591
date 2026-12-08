@@ -53,7 +53,7 @@ def gdp(peers: list[str], basis: str = "Current US$", start: int = 2005) -> list
             fig=line(d, ytitle=unit), data=d, source=apis.stamp(code) + ". Ranks computed by the team.",
             metrics=[(kind, f"{v / scale:,.0f}{' bn' if scale > 1 else ''} ({y})" if v else "n/a"),
                      ("Global rank", f"{rk['global_rank']} of {rk['global_n']}" if rk else "n/a"),
-                     ("ASEAN rank", f"{rk['asean_rank']} of {rk['asean_n']}" if rk else "n/a")],
+                     ("ASEAN rank", rank.asean(rk))],
             takeaway=(f"{kind} is still below {', '.join(above)}." if above and kind == "GDP per capita" else
                       f"Vietnam ranks {rk['global_rank']} of {rk['global_n']} economies on {kind} ({rk['year']})."
                       if rk else ""),
@@ -158,7 +158,7 @@ def business(peers: list[str]) -> list[Block]:
             if rk:
                 rows.append({"Pillar": pl, "Vietnam score": round(rk["value"], 2),
                              "Rank": f"{rk['global_rank']} of {rk['global_n']}",
-                             "ASEAN rank": f"{rk['asean_rank']} of {rk['asean_n']} covered"})
+                             "ASEAN rank": rank.asean(rk)})
         topics = b[(b.iso3 == FOCUS) & (b.pillar == "Overall")].sort_values("score")
         tk = ""
         if len(topics):
@@ -220,7 +220,7 @@ def governance(peer: str = "THA") -> list[Block]:
         radar[lab] = (rk["value"], float(pv.iloc[0]) if len(pv) else None, av)
         rows.append({"Dimension": lab, "Score (0–100)": round(rk["value"], 1), "Year": y,
                      "Global rank": f"{rk['global_rank']} of {rk['global_n']}",
-                     "ASEAN rank": f"{rk['asean_rank']} of {rk['asean_n']}",
+                     "ASEAN rank": rank.asean(rk),
                      "Change over 10 years": round(rk["value"] - float(old.iloc[0]), 1) if len(old) else None})
     if not rows:
         return [missing("2.4 Governance (WGI)", "WGI 2025 revision unavailable from the World Bank API.")]
@@ -279,9 +279,8 @@ def corruption(peers: list[str]) -> list[Block]:
               footnote="Scores before 2012 use a different scale, so the chart starts in 2012.",
               metrics=[("CPI score", f"{rk['value']:.0f} ({ly})" if rk else "n/a"),
                        ("Global rank (computed)", f"{rk['global_rank']} of {rk['global_n']}" if rk else "n/a"),
-                       ("ASEAN rank", f"{rk['asean_rank']} of {rk['asean_n']}" if rk else "n/a")],
-              takeaway=f"Vietnam ranks {rk['global_rank']} of {rk['global_n']} and {rk['asean_rank']} of "
-                       f"{rk['asean_n']} in ASEAN ({ly})." if rk else ""),
+                       ("ASEAN rank", rank.asean(rk))],
+              takeaway=f"Vietnam ranks {rk['global_rank']} of {rk['global_n']} and {rank.asean(rk)} in ASEAN ({ly})." if rk else ""),
         Block(title=f"ASEAN members, CPI {ly}", fig=fig2, data=a,
               source="Source: Transparency International CPI 2025."),
     ]
@@ -316,28 +315,64 @@ def logistics(peers: list[str]) -> list[Block]:
         metrics=[("LPI overall", f"{vn.get('Overall', float('nan')):.2f} ({ly})"),
                  ("Global rank (computed)", f"{rk['global_rank']} of {rk['global_n']}" if rk else "n/a",
                   "Ties share the same rank"),
-                 ("ASEAN rank", f"{rk['asean_rank']} of {rk['asean_n']}" if rk else "n/a")],
+                 ("ASEAN rank", rank.asean(rk))],
         takeaway=(f"Best component: {vn.drop('Overall').idxmax()} ({vn.drop('Overall').max():.1f}); weakest: "
                   f"{vn.drop('Overall').idxmin()} ({vn.drop('Overall').min():.1f})." if len(vn) > 1 else "")))
     h = ov[ov.iso3.isin([FOCUS, *peers])]
     blocks.append(Block(title="LPI overall score by edition, 2007–2023", fig=line(h, ytitle="LPI score (1–5)", markers=True),
                         data=h, source=apis.stamp("LP.LPI.OVRL.XQ"),
                         footnote="LPI editions: 2007, 2010, 2012, 2014, 2016, 2018, 2023."))
-    l2 = files.csv("lpi2_2026.csv")
-    if l2 is None:
-        blocks.append(missing("LPI 2.0 (2026, new method)",
-                              "Needs the LPI 2.0 data (lpi.worldbank.org, April 2026, 172 economies). Upload as "
-                              "data/raw/lpi2_2026.csv with columns `iso3, economy, score`. Kept on a separate chart "
-                              "because the method differs from the 1–5 scores."))
-    else:
-        l2 = l2.rename(columns={"score": "value"}).assign(year=2026)
-        rk2 = rank.ranks(l2, None, FOCUS)
-        d = l2[l2.iso3.isin([FOCUS, *peers])]
-        blocks.append(Block(title=f"LPI 2.0: Vietnam ranks {rk2['global_rank']} of {rk2['global_n']}" if rk2 else "LPI 2.0",
-                            fig=hbar(d.assign(economy=d.iso3.map(name)), "value", "economy", "LPI 2.0 score",
-                                     highlight="Vietnam"),
-                            data=l2, source="Source: World Bank LPI 2.0 (2026)."))
+    blocks += lpi2(peers)
     return blocks
+
+
+def _lc(s: str) -> str:
+    return s[0].lower() + s[1:]
+
+
+def lpi2(peers: list[str]) -> list[Block]:
+    """LPI 2.0 (World Bank, 2026). No overall score exists: rank Vietnam on each core indicator."""
+    l2 = files.csv("lpi2.csv")
+    if l2 is None:
+        return [missing("LPI 2.0 (2026, new method)",
+                        "Needs the LPI 2.0 indicators (World Bank Data360, dataset WB_LPI_20). Upload the CSV to "
+                        "data/raw/ and run `python -m pipeline.convert_lpi2 <file>` to write data/processed/lpi2.csv.")]
+    ecos = _ecos()
+    rows, pct = [], []
+    show = [FOCUS, *[p for p in peers if p != FOCUS]]
+    for code, g in l2.groupby("indicator", sort=False):
+        hib = bool(g.higher_is_better.iloc[0])
+        rk = rank.ranks(g, ecos, FOCUS, higher_is_better=hib, same_year=True)
+        if not rk:
+            continue
+        y = rk["year"]
+        gy = g[g.year == y].set_index("iso3").value
+        row = {"Indicator": g.label.iloc[0], "Unit": g.unit.iloc[0], "Year": y}
+        for iso in show:
+            row[name(iso)] = gy.get(iso, float("nan"))
+        row["Vietnam: global rank"] = f"{rk['global_rank']} of {rk['global_n']}"
+        row["Vietnam: ASEAN rank"] = rank.asean(rk)
+        rows.append(row)
+        pct.append({"economy": g.label.iloc[0],
+                    "value": 100 * (rk["global_n"] - rk["global_rank"]) / max(rk["global_n"] - 1, 1)})
+    if not rows:
+        return [missing("LPI 2.0 (2026, new method)", "Vietnam has no values in lpi2.csv.")]
+    t = pd.DataFrame(rows)
+    p = pd.DataFrame(pct).sort_values("value")
+    best, worst = p.iloc[-1], p.iloc[0]
+    yr = int(t.Year.max())
+    return [Block(
+        title=f"LPI 2.0 ({yr} data): Vietnam is strongest on {_lc(best.economy)}, weakest on {_lc(worst.economy)}",
+        fig=hbar(p, "value", "economy", "Percentile among economies with data (100 = best)", text_fmt="{:.0f}"),
+        table=t, data=l2[l2.iso3.isin(show)],
+        source="Source: World Bank Logistics Performance Indicators (LPI) 2.0, Data360 dataset WB_LPI_20; lpi2.csv.",
+        takeaway=f"Vietnam ranks {t.set_index('Indicator').loc[best.economy, 'Vietnam: global rank']} on "
+                 f"{_lc(best.economy)} but {t.set_index('Indicator').loc[worst.economy, 'Vietnam: global rank']} "
+                 f"on {_lc(worst.economy)}.",
+        footnote="LPI 2.0 uses measured data (shipping schedules, port and airport dwell times, postal tracking) and "
+                 "has no overall score or overall ranking, so the doc's 'LPI 2.0 rank' is shown per core indicator. "
+                 "Time measures are medians; for those, lower is better. Kept separate from the 1–5 LPI scores "
+                 "because the method differs.")]
 
 
 # ------------------------------------------------------------------ 2.7
@@ -353,7 +388,7 @@ def scorecard() -> list[Block]:
             "Value": round(rk["value"], 3) if rk else None,
             "Global rank (computed)": f"{rk['global_rank']} / {rk['global_n']}" if rk else "n/a",
             "Published rank": f"{int(p.published_rank)} / {int(p.published_n)}" if p is not None else "",
-            "ASEAN rank": f"{rk['asean_rank']} / {rk['asean_n']}" if rk else "n/a",
+            "ASEAN rank": rank.asean(rk),
             "Implication for trade and investment": imp.get(label, ""),
         })
 

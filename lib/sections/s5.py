@@ -10,8 +10,8 @@ from ..common import END_USE
 from ..config import ASEAN, FOCUS, color, name
 from ..ui import Block, hbar, line, missing
 
-SRC = ("Source: OECD Trade in Value Added (TiVA) 2025 edition, OECD Data Explorer "
-       "(EXGR, EXGR_DVA, EXGR_FVA, EXGR_FVASH, EXGR_DVAFXSH); data through 2022.")
+SRC = ("Source: OECD Trade in Value Added (TiVA) 2025 edition, OECD Data Explorer (EXGR_FVA, EXGR_FVASH, "
+       "FEXGR_DVA share); gross exports and domestic VA derived as FVA / FVASH and EXGR − FVA; tiva.csv.")
 NEED = ("Needs the OECD TiVA 2025 extract (data/processed/tiva.csv). Run `python pipeline/fetch_tiva.py` where the "
         "internet is available, or download from data-explorer.oecd.org (not stats.oecd.org, offline since July 2024) "
         "and save with columns `iso3, year, measure, industry, value`.")
@@ -67,7 +67,8 @@ def foreign_content(peers: list[str]) -> list[Block]:
     gx = _m(d, "EXGR")
     vax = gx.merge(dva, on=["iso3", "year", "industry"], suffixes=("_g", "_d"))
     vax["VAX ratio, %"] = vax.value_d / vax.value_g * 100
-    yrs = [y for y in [2005, 2010, 2015, 2020, 2022] if y in set(vax.year)]
+    yrs = [y for y in [2005, 2010, 2015, 2020, 2022, int(vax.year.max())] if y in set(vax.year)]
+    yrs = sorted(set(yrs))
     vt = vax[vax.iso3.isin(["VNM", "CHN", "JPN", "USA", "WLD"]) & vax.year.isin(yrs)]
     vt = vt.pivot(index="iso3", columns="year", values="VAX ratio, %").round(1)
     vt.index = vt.index.map(name)
@@ -81,7 +82,7 @@ def foreign_content(peers: list[str]) -> list[Block]:
         Block(title="Foreign-content share: Vietnam vs peers, China and the world", fig=fig2, data=b, source=SRC,
               metrics=[("Rank among TiVA economies (highest foreign share = 1)",
                         f"{rk['global_rank']} of {rk['global_n']}" if rk else "n/a"),
-                       ("Rank among ASEAN members covered", f"{rk['asean_rank']} of {rk['asean_n']}" if rk else "n/a")]),
+                       ("ASEAN rank", rank.asean(rk))]),
         Block(title="Value-added share of exports (VAX ratio) — update of the lecture table", table=vt.reset_index(),
               source=SRC + " VAX = EXGR_DVA / EXGR.",
               footnote="Lecture slide (different database): Vietnam 62.6% in 2004 and 57.1% in 2020; world 79.2%."),
@@ -196,12 +197,17 @@ def sectors() -> list[Block]:
     s = d[(d.measure == "EXGR_FVASH") & (d.iso3 == FOCUS) & ~d.industry.isin(TOTAL)]
     ly = int(s.year.max())
     s = s[s.year == ly].copy()
+    gx = d[(d.measure == "EXGR") & (d.iso3 == FOCUS) & (d.year == ly)].set_index("industry").value
+    tot_gx = gx.get("_T", gx.sum())
+    s = s[s.industry.map(gx).fillna(0) >= 0.01 * tot_gx]
     s["label"] = s.get("industry_label", s.industry)
     s = s.nlargest(15, "value")
     fig = hbar(s, "value", "label", f"Foreign value added, % of the industry's gross exports ({ly})",
                highlight=s.sort_values("value").label.iloc[-1], text_fmt="{:.0f}%")
     blocks = [Block(title=f"5.4 {s.label.iloc[0]} is Vietnam's most GVC-integrated industry ({ly})", fig=fig, data=s,
-                    source=SRC, footnote="TiVA industries are broad (all electronics in one industry) and end in 2022.",
+                    source=SRC, footnote="TiVA industries are broad (all electronics in one industry). Industries with "
+                                         "less than 1% of Vietnam's gross exports are left out. Foreign-owned firms produce "
+                                         "about 73% of exports (OECD Economic Survey of Viet Nam 2025).",
                     takeaway=", ".join(f"{r.label} {r.value:.0f}%" for r in s.head(3).itertuples()) + ".")]
     o = files.csv("tiva_fva_origin.csv")
     if o is None:

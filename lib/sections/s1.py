@@ -89,8 +89,8 @@ def history(peers: list[str]) -> list[Block]:
     if pwt is not None:
         d = pwt[pwt.iso3 == FOCUS]
         d = d[d.year >= 1970]
-        ytitle = "Real GDP per capita, 2017 PPP US$ (log scale)"
-        src = f"Source: Penn World Table 11.0, rgdpe / pop ({pname})."
+        ytitle = "Real GDP per capita, 2021 PPP US$ (log scale)"
+        src = f"Source: Penn World Table 11.0 (Feenstra, Inklaar & Timmer), rgdpe / pop, expenditure-side real GDP at chained 2021 PPPs ({pname})."
         note = ""
     else:
         d = apis.wdi("NY.GDP.PCAP.KD")
@@ -210,7 +210,7 @@ def human_dev(peers: list[str]) -> list[Block]:
         rk = rank.ranks(countries_only, None, FOCUS, same_year=True)
         v0 = hdi[(hdi.iso3 == FOCUS)].sort_values("year").iloc[0]
         tk = (f"HDI {rk['value']:.3f} in {rk['year']}, up from {v0.value:.3f} in {int(v0.year)}. "
-              f"Rank {rk['global_rank']} of {rk['global_n']} (computed); ASEAN {rk['asean_rank']} of {rk['asean_n']}."
+              f"Rank {rk['global_rank']} of {rk['global_n']} (computed); ASEAN {rank.asean(rk)}."
               if rk else "")
         blocks.append(Block(
             title=f"1.3 Vietnam's HDI rose from {v0.value:.3f} to {rk['value']:.3f}" if rk else "1.3 HDI",
@@ -221,7 +221,7 @@ def human_dev(peers: list[str]) -> list[Block]:
             takeaway=tk,
             metrics=[("HDI", f"{rk['value']:.3f} ({rk['year']})" if rk else "n/a"),
                      ("Global rank (computed)", f"{rk['global_rank']} of {rk['global_n']}" if rk else "n/a"),
-                     ("ASEAN rank", f"{rk['asean_rank']} of {rk['asean_n']}" if rk else "n/a")]))
+                     ("ASEAN rank", rank.asean(rk))]))
     # components vs region
     comps = []
     for lab, code in [("Life expectancy at birth, years", "SP.DYN.LE00.IN"),

@@ -40,7 +40,7 @@ def openness(peers: list[str], start: int = 2000) -> list[Block]:
         (f"Change since {y0}", f"{v - v0:+.1f} pp" if v0 is not None else "n/a"),
         ("Global rank", f"{rk['global_rank']} of {rk['global_n']}" if rk else "n/a",
          f"Among economies with data in {rk['year']}" if rk else None),
-        ("ASEAN rank", f"{rk['asean_rank']} of {rk['asean_n']}" if rk else "n/a"),
+        ("ASEAN rank", rank.asean(rk)),
     ]
     blocks = [Block(
         title=(f"3.1 Vietnam trades {v:.0f}% of its GDP, ranking {rk['global_rank']} of {rk['global_n']} economies"

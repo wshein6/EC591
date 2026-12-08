@@ -72,6 +72,22 @@ def rca_peers(peers: list[str], year: int | None = None) -> list[Block]:
 
 
 # ------------------------------------------------------------------ 4.2
+def _manuf_note(d, a: str, b: str) -> str:
+    """Brief: say machinery/electronics RCA rose, so the narrowing is not a loss of manufacturing strength."""
+    m = d[d.product_name.str.contains("Mach", case=False)]
+    if m.empty:
+        return ""
+    r = m.iloc[0]
+    lost = d[(d[a] > 1) & (d[b] <= 1)].product_name.tolist()
+    word = "rose" if r[b] > r[a] else "fell"
+    s = f" Machinery and electronics RCA {word} from {r[a]:.2f} to {r[b]:.2f}"
+    if lost:
+        s += f", while the {' and '.join(lost)} group{'s' if len(lost) > 1 else ''} dropped below 1"
+    s += (", so the narrowing reflects a move out of farm and resource goods, not lost manufacturing strength."
+          if r[b] > r[a] else ".")
+    return s
+
+
 def rca_shift() -> list[Block]:
     d = files.csv("rca_dynamics_vnm_2013_2022.csv")
     y0, y1 = 2013, 2022
@@ -113,7 +129,8 @@ def rca_shift() -> list[Block]:
         Block(title="Sectors sorted by RCA change", table=t.round(2), source=src,
               metrics=[(f"Sectors with RCA > 1, {y0}", str(n0)), (f"Sectors with RCA > 1, {y1}", str(n1))],
               takeaway=f"Vietnam had RCA > 1 in {n0} sectors in {y0} and {n1} in {y1}: specialization narrowed."
-              if n1 < n0 else f"Vietnam had RCA > 1 in {n0} sectors in {y0} and {n1} in {y1}."),
+              + _manuf_note(d, a, b) if n1 < n0 else f"Vietnam had RCA > 1 in {n0} sectors in {y0} and {n1} in {y1}."
+              + _manuf_note(d, a, b)),
     ]
 
 
@@ -151,7 +168,7 @@ def endowments(peers: list[str]) -> list[Block]:
             source=apis.stamp("NY.GDP.TOTL.RT.ZS"),
             footnote="Each economy's last non-missing year is used for the ASEAN rank. WDI rents series end earlier "
                      "than most indicators.",
-            takeaway=(f"Vietnam ranks {rk['asean_rank']} of {rk['asean_n']} ASEAN members with data on resource rents "
+            takeaway=(f"Vietnam ranks {rank.asean(rk)} in ASEAN on resource rents "
                       f"({rk['value']:.1f}% of GDP, {rk['year']})." if rk else ""),
         ))
     m = files.csv("endowments_merged_2019.csv")
