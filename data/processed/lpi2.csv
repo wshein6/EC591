@@ -1,0 +1,2063 @@
+iso3,economy,indicator,label,unit,higher_is_better,year,value
+ABW,Aruba,AV_DT,Air cargo import dwell time,days (median),False,2023,0.9
+ABW,Aruba,AV_DT,Air cargo import dwell time,days (median),False,2024,0.9
+AGO,Angola,AV_DT,Air cargo import dwell time,days (median),False,2023,8.8
+AGO,Angola,AV_DT,Air cargo import dwell time,days (median),False,2024,7.0
+ARE,United Arab Emirates,AV_DT,Air cargo import dwell time,days (median),False,2023,0.6
+ARE,United Arab Emirates,AV_DT,Air cargo import dwell time,days (median),False,2024,0.7
+ARG,Argentina,AV_DT,Air cargo import dwell time,days (median),False,2023,1.1
+ARG,Argentina,AV_DT,Air cargo import dwell time,days (median),False,2024,1.2
+ARM,Armenia,AV_DT,Air cargo import dwell time,days (median),False,2023,2.7
+ATG,Antigua and Barbuda,AV_DT,Air cargo import dwell time,days (median),False,2023,1.0
+ATG,Antigua and Barbuda,AV_DT,Air cargo import dwell time,days (median),False,2024,0.9
+AUS,Australia,AV_DT,Air cargo import dwell time,days (median),False,2023,0.5
+AUS,Australia,AV_DT,Air cargo import dwell time,days (median),False,2024,0.5
+AUT,Austria,AV_DT,Air cargo import dwell time,days (median),False,2023,0.1
+AUT,Austria,AV_DT,Air cargo import dwell time,days (median),False,2024,0.1
+AZE,Azerbaijan,AV_DT,Air cargo import dwell time,days (median),False,2023,2.7
+AZE,Azerbaijan,AV_DT,Air cargo import dwell time,days (median),False,2024,3.1
+BEL,Belgium,AV_DT,Air cargo import dwell time,days (median),False,2023,0.3
+BEL,Belgium,AV_DT,Air cargo import dwell time,days (median),False,2024,0.3
+BEN,Benin,AV_DT,Air cargo import dwell time,days (median),False,2023,4.5
+BEN,Benin,AV_DT,Air cargo import dwell time,days (median),False,2024,4.7
+BFA,Burkina Faso,AV_DT,Air cargo import dwell time,days (median),False,2023,2.7
+BGD,Bangladesh,AV_DT,Air cargo import dwell time,days (median),False,2023,1.8
+BGD,Bangladesh,AV_DT,Air cargo import dwell time,days (median),False,2024,1.8
+BGR,Bulgaria,AV_DT,Air cargo import dwell time,days (median),False,2023,0.6
+BHR,Bahrain,AV_DT,Air cargo import dwell time,days (median),False,2023,0.9
+BHR,Bahrain,AV_DT,Air cargo import dwell time,days (median),False,2024,1.0
+BHS,"Bahamas, The",AV_DT,Air cargo import dwell time,days (median),False,2023,1.8
+BHS,"Bahamas, The",AV_DT,Air cargo import dwell time,days (median),False,2024,1.8
+BMU,Bermuda,AV_DT,Air cargo import dwell time,days (median),False,2023,6.0
+BMU,Bermuda,AV_DT,Air cargo import dwell time,days (median),False,2024,7.1
+BRA,Brazil,AV_DT,Air cargo import dwell time,days (median),False,2023,0.8
+BRA,Brazil,AV_DT,Air cargo import dwell time,days (median),False,2024,1.0
+BRB,Barbados,AV_DT,Air cargo import dwell time,days (median),False,2023,2.7
+BRB,Barbados,AV_DT,Air cargo import dwell time,days (median),False,2024,2.8
+BRN,Brunei Darussalam,AV_DT,Air cargo import dwell time,days (median),False,2023,0.9
+CAN,Canada,AV_DT,Air cargo import dwell time,days (median),False,2023,0.8
+CAN,Canada,AV_DT,Air cargo import dwell time,days (median),False,2024,0.7
+CHE,Switzerland,AV_DT,Air cargo import dwell time,days (median),False,2023,0.6
+CHE,Switzerland,AV_DT,Air cargo import dwell time,days (median),False,2024,0.6
+CHL,Chile,AV_DT,Air cargo import dwell time,days (median),False,2023,0.2
+CHL,Chile,AV_DT,Air cargo import dwell time,days (median),False,2024,0.2
+CHN,China,AV_DT,Air cargo import dwell time,days (median),False,2023,0.7
+CHN,China,AV_DT,Air cargo import dwell time,days (median),False,2024,0.4
+CIV,Côte d’Ivoire,AV_DT,Air cargo import dwell time,days (median),False,2023,3.4
+CIV,Côte d’Ivoire,AV_DT,Air cargo import dwell time,days (median),False,2024,5.3
+CMR,Cameroon,AV_DT,Air cargo import dwell time,days (median),False,2023,2.4
+CMR,Cameroon,AV_DT,Air cargo import dwell time,days (median),False,2024,2.2
+COD,"Congo, Dem. Rep.",AV_DT,Air cargo import dwell time,days (median),False,2023,2.9
+COD,"Congo, Dem. Rep.",AV_DT,Air cargo import dwell time,days (median),False,2024,2.6
+COL,Colombia,AV_DT,Air cargo import dwell time,days (median),False,2023,0.9
+COL,Colombia,AV_DT,Air cargo import dwell time,days (median),False,2024,1.1
+CRI,Costa Rica,AV_DT,Air cargo import dwell time,days (median),False,2023,0.8
+CRI,Costa Rica,AV_DT,Air cargo import dwell time,days (median),False,2024,1.1
+CUB,Cuba,AV_DT,Air cargo import dwell time,days (median),False,2023,1.7
+CYP,Cyprus,AV_DT,Air cargo import dwell time,days (median),False,2023,0.1
+CYP,Cyprus,AV_DT,Air cargo import dwell time,days (median),False,2024,0.1
+CZE,Czechia,AV_DT,Air cargo import dwell time,days (median),False,2023,1.1
+CZE,Czechia,AV_DT,Air cargo import dwell time,days (median),False,2024,1.1
+DEU,Germany,AV_DT,Air cargo import dwell time,days (median),False,2023,0.7
+DEU,Germany,AV_DT,Air cargo import dwell time,days (median),False,2024,0.8
+DJI,Djibouti,AV_DT,Air cargo import dwell time,days (median),False,2023,0.5
+DJI,Djibouti,AV_DT,Air cargo import dwell time,days (median),False,2024,3.0
+DNK,Denmark,AV_DT,Air cargo import dwell time,days (median),False,2023,0.9
+DNK,Denmark,AV_DT,Air cargo import dwell time,days (median),False,2024,0.9
+DOM,Dominican Republic,AV_DT,Air cargo import dwell time,days (median),False,2023,1.0
+DOM,Dominican Republic,AV_DT,Air cargo import dwell time,days (median),False,2024,1.7
+DZA,Algeria,AV_DT,Air cargo import dwell time,days (median),False,2023,8.1
+DZA,Algeria,AV_DT,Air cargo import dwell time,days (median),False,2024,11.8
+EAS,East Asia & Pacific,AV_DT,Air cargo import dwell time,days (median),False,2023,1.6
+EAS,East Asia & Pacific,AV_DT,Air cargo import dwell time,days (median),False,2024,1.1
+ECS,Europe & Central Asia,AV_DT,Air cargo import dwell time,days (median),False,2023,1.3
+ECS,Europe & Central Asia,AV_DT,Air cargo import dwell time,days (median),False,2024,1.2
+ECU,Ecuador,AV_DT,Air cargo import dwell time,days (median),False,2023,0.7
+ECU,Ecuador,AV_DT,Air cargo import dwell time,days (median),False,2024,0.8
+EGY,"Egypt, Arab Rep.",AV_DT,Air cargo import dwell time,days (median),False,2023,5.6
+EGY,"Egypt, Arab Rep.",AV_DT,Air cargo import dwell time,days (median),False,2024,5.8
+ESP,Spain,AV_DT,Air cargo import dwell time,days (median),False,2023,1.0
+ESP,Spain,AV_DT,Air cargo import dwell time,days (median),False,2024,0.9
+EST,Estonia,AV_DT,Air cargo import dwell time,days (median),False,2023,0.8
+EST,Estonia,AV_DT,Air cargo import dwell time,days (median),False,2024,0.8
+ETH,Ethiopia,AV_DT,Air cargo import dwell time,days (median),False,2023,3.8
+ETH,Ethiopia,AV_DT,Air cargo import dwell time,days (median),False,2024,4.1
+FIN,Finland,AV_DT,Air cargo import dwell time,days (median),False,2023,1.0
+FIN,Finland,AV_DT,Air cargo import dwell time,days (median),False,2024,0.9
+FRA,France,AV_DT,Air cargo import dwell time,days (median),False,2023,0.6
+FRA,France,AV_DT,Air cargo import dwell time,days (median),False,2024,0.7
+GAB,Gabon,AV_DT,Air cargo import dwell time,days (median),False,2023,3.6
+GAB,Gabon,AV_DT,Air cargo import dwell time,days (median),False,2024,3.6
+GBR,United Kingdom,AV_DT,Air cargo import dwell time,days (median),False,2023,0.4
+GBR,United Kingdom,AV_DT,Air cargo import dwell time,days (median),False,2024,0.4
+GEO,Georgia,AV_DT,Air cargo import dwell time,days (median),False,2023,2.2
+GEO,Georgia,AV_DT,Air cargo import dwell time,days (median),False,2024,2.0
+GHA,Ghana,AV_DT,Air cargo import dwell time,days (median),False,2023,3.8
+GHA,Ghana,AV_DT,Air cargo import dwell time,days (median),False,2024,3.8
+GIN,Guinea,AV_DT,Air cargo import dwell time,days (median),False,2023,2.9
+GIN,Guinea,AV_DT,Air cargo import dwell time,days (median),False,2024,2.9
+GMB,"Gambia, The",AV_DT,Air cargo import dwell time,days (median),False,2023,0.7
+GRC,Greece,AV_DT,Air cargo import dwell time,days (median),False,2023,1.2
+GRC,Greece,AV_DT,Air cargo import dwell time,days (median),False,2024,1.2
+GRD,Grenada,AV_DT,Air cargo import dwell time,days (median),False,2023,2.0
+GTM,Guatemala,AV_DT,Air cargo import dwell time,days (median),False,2023,0.1
+GTM,Guatemala,AV_DT,Air cargo import dwell time,days (median),False,2024,0.4
+HIC,High income,AV_DT,Air cargo import dwell time,days (median),False,2023,1.1
+HIC,High income,AV_DT,Air cargo import dwell time,days (median),False,2024,1.0
+HKG,"Hong Kong SAR, China",AV_DT,Air cargo import dwell time,days (median),False,2023,0.4
+HKG,"Hong Kong SAR, China",AV_DT,Air cargo import dwell time,days (median),False,2024,0.4
+HND,Honduras,AV_DT,Air cargo import dwell time,days (median),False,2023,0.0
+HND,Honduras,AV_DT,Air cargo import dwell time,days (median),False,2024,0.0
+HRV,Croatia,AV_DT,Air cargo import dwell time,days (median),False,2023,2.0
+HRV,Croatia,AV_DT,Air cargo import dwell time,days (median),False,2024,2.0
+HUN,Hungary,AV_DT,Air cargo import dwell time,days (median),False,2023,0.7
+HUN,Hungary,AV_DT,Air cargo import dwell time,days (median),False,2024,0.6
+IDN,Indonesia,AV_DT,Air cargo import dwell time,days (median),False,2023,1.1
+IDN,Indonesia,AV_DT,Air cargo import dwell time,days (median),False,2024,1.1
+IND,India,AV_DT,Air cargo import dwell time,days (median),False,2023,1.1
+IND,India,AV_DT,Air cargo import dwell time,days (median),False,2024,0.9
+IRL,Ireland,AV_DT,Air cargo import dwell time,days (median),False,2023,0.9
+IRL,Ireland,AV_DT,Air cargo import dwell time,days (median),False,2024,0.8
+IRN,"Iran, Islamic Rep.",AV_DT,Air cargo import dwell time,days (median),False,2023,2.8
+IRN,"Iran, Islamic Rep.",AV_DT,Air cargo import dwell time,days (median),False,2024,2.1
+IRQ,Iraq,AV_DT,Air cargo import dwell time,days (median),False,2023,1.4
+IRQ,Iraq,AV_DT,Air cargo import dwell time,days (median),False,2024,1.4
+ISL,Iceland,AV_DT,Air cargo import dwell time,days (median),False,2023,1.0
+ISR,Israel,AV_DT,Air cargo import dwell time,days (median),False,2023,1.5
+ISR,Israel,AV_DT,Air cargo import dwell time,days (median),False,2024,1.7
+ITA,Italy,AV_DT,Air cargo import dwell time,days (median),False,2023,1.9
+ITA,Italy,AV_DT,Air cargo import dwell time,days (median),False,2024,1.8
+JAM,Jamaica,AV_DT,Air cargo import dwell time,days (median),False,2023,3.8
+JAM,Jamaica,AV_DT,Air cargo import dwell time,days (median),False,2024,3.6
+JOR,Jordan,AV_DT,Air cargo import dwell time,days (median),False,2023,2.3
+JOR,Jordan,AV_DT,Air cargo import dwell time,days (median),False,2024,2.3
+JPN,Japan,AV_DT,Air cargo import dwell time,days (median),False,2023,1.0
+JPN,Japan,AV_DT,Air cargo import dwell time,days (median),False,2024,1.0
+KAZ,Kazakhstan,AV_DT,Air cargo import dwell time,days (median),False,2023,2.4
+KAZ,Kazakhstan,AV_DT,Air cargo import dwell time,days (median),False,2024,2.3
+KEN,Kenya,AV_DT,Air cargo import dwell time,days (median),False,2023,2.6
+KEN,Kenya,AV_DT,Air cargo import dwell time,days (median),False,2024,2.4
+KHM,Cambodia,AV_DT,Air cargo import dwell time,days (median),False,2023,1.3
+KHM,Cambodia,AV_DT,Air cargo import dwell time,days (median),False,2024,1.1
+KOR,"Korea, Rep.",AV_DT,Air cargo import dwell time,days (median),False,2023,0.6
+KOR,"Korea, Rep.",AV_DT,Air cargo import dwell time,days (median),False,2024,0.5
+KWT,Kuwait,AV_DT,Air cargo import dwell time,days (median),False,2023,1.3
+KWT,Kuwait,AV_DT,Air cargo import dwell time,days (median),False,2024,1.1
+LBN,Lebanon,AV_DT,Air cargo import dwell time,days (median),False,2023,2.0
+LBN,Lebanon,AV_DT,Air cargo import dwell time,days (median),False,2024,2.1
+LCA,St. Lucia,AV_DT,Air cargo import dwell time,days (median),False,2023,1.1
+LCA,St. Lucia,AV_DT,Air cargo import dwell time,days (median),False,2024,0.8
+LCN,Latin America & Caribbean,AV_DT,Air cargo import dwell time,days (median),False,2023,1.3
+LCN,Latin America & Caribbean,AV_DT,Air cargo import dwell time,days (median),False,2024,1.1
+LIC,Low income,AV_DT,Air cargo import dwell time,days (median),False,2023,3.2
+LIC,Low income,AV_DT,Air cargo import dwell time,days (median),False,2024,3.7
+LKA,Sri Lanka,AV_DT,Air cargo import dwell time,days (median),False,2023,1.4
+LKA,Sri Lanka,AV_DT,Air cargo import dwell time,days (median),False,2024,1.4
+LMC,Lower middle income,AV_DT,Air cargo import dwell time,days (median),False,2023,3.1
+LMC,Lower middle income,AV_DT,Air cargo import dwell time,days (median),False,2024,2.9
+LTU,Lithuania,AV_DT,Air cargo import dwell time,days (median),False,2023,1.7
+LTU,Lithuania,AV_DT,Air cargo import dwell time,days (median),False,2024,1.5
+LVA,Latvia,AV_DT,Air cargo import dwell time,days (median),False,2023,1.3
+LVA,Latvia,AV_DT,Air cargo import dwell time,days (median),False,2024,1.1
+MAC,"Macao SAR, China",AV_DT,Air cargo import dwell time,days (median),False,2023,0.8
+MAC,"Macao SAR, China",AV_DT,Air cargo import dwell time,days (median),False,2024,0.8
+MAR,Morocco,AV_DT,Air cargo import dwell time,days (median),False,2023,1.8
+MAR,Morocco,AV_DT,Air cargo import dwell time,days (median),False,2024,2.6
+MDG,Madagascar,AV_DT,Air cargo import dwell time,days (median),False,2023,2.0
+MDG,Madagascar,AV_DT,Air cargo import dwell time,days (median),False,2024,3.1
+MDV,Maldives,AV_DT,Air cargo import dwell time,days (median),False,2023,0.5
+MDV,Maldives,AV_DT,Air cargo import dwell time,days (median),False,2024,0.5
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",AV_DT,Air cargo import dwell time,days (median),False,2023,2.2
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",AV_DT,Air cargo import dwell time,days (median),False,2024,2.6
+MEX,Mexico,AV_DT,Air cargo import dwell time,days (median),False,2023,0.7
+MEX,Mexico,AV_DT,Air cargo import dwell time,days (median),False,2024,0.8
+MLI,Mali,AV_DT,Air cargo import dwell time,days (median),False,2023,2.5
+MLT,Malta,AV_DT,Air cargo import dwell time,days (median),False,2023,0.8
+MLT,Malta,AV_DT,Air cargo import dwell time,days (median),False,2024,0.7
+MMR,Myanmar,AV_DT,Air cargo import dwell time,days (median),False,2023,13.6
+MMR,Myanmar,AV_DT,Air cargo import dwell time,days (median),False,2024,5.5
+MOZ,Mozambique,AV_DT,Air cargo import dwell time,days (median),False,2023,11.0
+MOZ,Mozambique,AV_DT,Air cargo import dwell time,days (median),False,2024,6.1
+MUS,Mauritius,AV_DT,Air cargo import dwell time,days (median),False,2023,1.3
+MUS,Mauritius,AV_DT,Air cargo import dwell time,days (median),False,2024,1.6
+MYS,Malaysia,AV_DT,Air cargo import dwell time,days (median),False,2023,0.4
+MYS,Malaysia,AV_DT,Air cargo import dwell time,days (median),False,2024,0.4
+NAC,North America,AV_DT,Air cargo import dwell time,days (median),False,2023,2.5
+NAC,North America,AV_DT,Air cargo import dwell time,days (median),False,2024,2.8
+NAM,Namibia,AV_DT,Air cargo import dwell time,days (median),False,2023,1.2
+NGA,Nigeria,AV_DT,Air cargo import dwell time,days (median),False,2023,3.9
+NGA,Nigeria,AV_DT,Air cargo import dwell time,days (median),False,2024,4.0
+NIC,Nicaragua,AV_DT,Air cargo import dwell time,days (median),False,2023,0.9
+NIC,Nicaragua,AV_DT,Air cargo import dwell time,days (median),False,2024,2.0
+NLD,Netherlands,AV_DT,Air cargo import dwell time,days (median),False,2023,0.3
+NLD,Netherlands,AV_DT,Air cargo import dwell time,days (median),False,2024,0.3
+NOR,Norway,AV_DT,Air cargo import dwell time,days (median),False,2023,0.9
+NOR,Norway,AV_DT,Air cargo import dwell time,days (median),False,2024,1.0
+NPL,Nepal,AV_DT,Air cargo import dwell time,days (median),False,2023,1.6
+NPL,Nepal,AV_DT,Air cargo import dwell time,days (median),False,2024,0.6
+NZL,New Zealand,AV_DT,Air cargo import dwell time,days (median),False,2023,0.7
+NZL,New Zealand,AV_DT,Air cargo import dwell time,days (median),False,2024,0.7
+OMN,Oman,AV_DT,Air cargo import dwell time,days (median),False,2023,1.5
+OMN,Oman,AV_DT,Air cargo import dwell time,days (median),False,2024,1.6
+PAK,Pakistan,AV_DT,Air cargo import dwell time,days (median),False,2023,3.2
+PAK,Pakistan,AV_DT,Air cargo import dwell time,days (median),False,2024,2.9
+PAN,Panama,AV_DT,Air cargo import dwell time,days (median),False,2023,1.0
+PAN,Panama,AV_DT,Air cargo import dwell time,days (median),False,2024,1.6
+PER,Peru,AV_DT,Air cargo import dwell time,days (median),False,2023,1.6
+PER,Peru,AV_DT,Air cargo import dwell time,days (median),False,2024,1.2
+PHL,Philippines,AV_DT,Air cargo import dwell time,days (median),False,2023,1.2
+PHL,Philippines,AV_DT,Air cargo import dwell time,days (median),False,2024,1.0
+POL,Poland,AV_DT,Air cargo import dwell time,days (median),False,2023,1.5
+POL,Poland,AV_DT,Air cargo import dwell time,days (median),False,2024,1.5
+PRI,Puerto Rico,AV_DT,Air cargo import dwell time,days (median),False,2023,0.7
+PRI,Puerto Rico,AV_DT,Air cargo import dwell time,days (median),False,2024,0.8
+PRT,Portugal,AV_DT,Air cargo import dwell time,days (median),False,2023,1.0
+PRT,Portugal,AV_DT,Air cargo import dwell time,days (median),False,2024,0.9
+QAT,Qatar,AV_DT,Air cargo import dwell time,days (median),False,2023,0.6
+QAT,Qatar,AV_DT,Air cargo import dwell time,days (median),False,2024,0.7
+ROU,Romania,AV_DT,Air cargo import dwell time,days (median),False,2023,1.1
+ROU,Romania,AV_DT,Air cargo import dwell time,days (median),False,2024,1.1
+RUS,Russian Federation,AV_DT,Air cargo import dwell time,days (median),False,2023,1.9
+RUS,Russian Federation,AV_DT,Air cargo import dwell time,days (median),False,2024,1.7
+RWA,Rwanda,AV_DT,Air cargo import dwell time,days (median),False,2023,1.1
+RWA,Rwanda,AV_DT,Air cargo import dwell time,days (median),False,2024,3.6
+SAS,South Asia,AV_DT,Air cargo import dwell time,days (median),False,2023,1.3
+SAS,South Asia,AV_DT,Air cargo import dwell time,days (median),False,2024,1.0
+SAU,Saudi Arabia,AV_DT,Air cargo import dwell time,days (median),False,2023,1.0
+SAU,Saudi Arabia,AV_DT,Air cargo import dwell time,days (median),False,2024,1.0
+SDN,Sudan,AV_DT,Air cargo import dwell time,days (median),False,2023,2.8
+SGP,Singapore,AV_DT,Air cargo import dwell time,days (median),False,2023,0.2
+SGP,Singapore,AV_DT,Air cargo import dwell time,days (median),False,2024,0.2
+SLV,El Salvador,AV_DT,Air cargo import dwell time,days (median),False,2023,0.8
+SLV,El Salvador,AV_DT,Air cargo import dwell time,days (median),False,2024,1.3
+SRB,Serbia,AV_DT,Air cargo import dwell time,days (median),False,2023,1.6
+SRB,Serbia,AV_DT,Air cargo import dwell time,days (median),False,2024,1.2
+SSF,Sub-Saharan Africa,AV_DT,Air cargo import dwell time,days (median),False,2023,3.2
+SSF,Sub-Saharan Africa,AV_DT,Air cargo import dwell time,days (median),False,2024,3.5
+SVK,Slovak Republic,AV_DT,Air cargo import dwell time,days (median),False,2024,1.8
+SVN,Slovenia,AV_DT,Air cargo import dwell time,days (median),False,2023,1.1
+SVN,Slovenia,AV_DT,Air cargo import dwell time,days (median),False,2024,1.1
+SWE,Sweden,AV_DT,Air cargo import dwell time,days (median),False,2023,1.0
+SWE,Sweden,AV_DT,Air cargo import dwell time,days (median),False,2024,1.1
+SXM,Sint Maarten (Dutch part),AV_DT,Air cargo import dwell time,days (median),False,2023,0.1
+SXM,Sint Maarten (Dutch part),AV_DT,Air cargo import dwell time,days (median),False,2024,0.1
+SYC,Seychelles,AV_DT,Air cargo import dwell time,days (median),False,2023,2.3
+TGO,Togo,AV_DT,Air cargo import dwell time,days (median),False,2023,2.4
+TGO,Togo,AV_DT,Air cargo import dwell time,days (median),False,2024,3.9
+THA,Thailand,AV_DT,Air cargo import dwell time,days (median),False,2023,1.1
+THA,Thailand,AV_DT,Air cargo import dwell time,days (median),False,2024,1.2
+TTO,Trinidad and Tobago,AV_DT,Air cargo import dwell time,days (median),False,2023,5.9
+TUN,Tunisia,AV_DT,Air cargo import dwell time,days (median),False,2023,4.4
+TUN,Tunisia,AV_DT,Air cargo import dwell time,days (median),False,2024,4.1
+TUR,Türkiye,AV_DT,Air cargo import dwell time,days (median),False,2023,1.9
+TUR,Türkiye,AV_DT,Air cargo import dwell time,days (median),False,2024,1.9
+TWN,"Taiwan, China",AV_DT,Air cargo import dwell time,days (median),False,2023,0.9
+TWN,"Taiwan, China",AV_DT,Air cargo import dwell time,days (median),False,2024,0.9
+TZA,Tanzania,AV_DT,Air cargo import dwell time,days (median),False,2023,4.7
+TZA,Tanzania,AV_DT,Air cargo import dwell time,days (median),False,2024,4.7
+UGA,Uganda,AV_DT,Air cargo import dwell time,days (median),False,2023,3.6
+UGA,Uganda,AV_DT,Air cargo import dwell time,days (median),False,2024,3.1
+UMC,Upper middle income,AV_DT,Air cargo import dwell time,days (median),False,2023,1.7
+UMC,Upper middle income,AV_DT,Air cargo import dwell time,days (median),False,2024,1.8
+URY,Uruguay,AV_DT,Air cargo import dwell time,days (median),False,2023,0.0
+URY,Uruguay,AV_DT,Air cargo import dwell time,days (median),False,2024,0.1
+USA,United States,AV_DT,Air cargo import dwell time,days (median),False,2023,0.6
+USA,United States,AV_DT,Air cargo import dwell time,days (median),False,2024,0.6
+UZB,Uzbekistan,AV_DT,Air cargo import dwell time,days (median),False,2023,4.1
+UZB,Uzbekistan,AV_DT,Air cargo import dwell time,days (median),False,2024,4.3
+VEN,"Venezuela, RB",AV_DT,Air cargo import dwell time,days (median),False,2023,2.8
+VNM,Vietnam,AV_DT,Air cargo import dwell time,days (median),False,2023,1.7
+VNM,Vietnam,AV_DT,Air cargo import dwell time,days (median),False,2024,1.7
+XKX,Kosovo,AV_DT,Air cargo import dwell time,days (median),False,2023,2.9
+XKX,Kosovo,AV_DT,Air cargo import dwell time,days (median),False,2024,1.2
+ZAF,South Africa,AV_DT,Air cargo import dwell time,days (median),False,2023,0.7
+ZAF,South Africa,AV_DT,Air cargo import dwell time,days (median),False,2024,0.7
+ZMB,Zambia,AV_DT,Air cargo import dwell time,days (median),False,2023,1.8
+ZMB,Zambia,AV_DT,Air cargo import dwell time,days (median),False,2024,2.0
+ZWE,Zimbabwe,AV_DT,Air cargo import dwell time,days (median),False,2023,3.0
+ZWE,Zimbabwe,AV_DT,Air cargo import dwell time,days (median),False,2024,2.8
+ABW,Aruba,AV_PRTN,Aviation connectivity,partner economies,True,2023,28.0
+ABW,Aruba,AV_PRTN,Aviation connectivity,partner economies,True,2024,35.0
+AGO,Angola,AV_PRTN,Aviation connectivity,partner economies,True,2023,52.0
+AGO,Angola,AV_PRTN,Aviation connectivity,partner economies,True,2024,57.5
+ARE,United Arab Emirates,AV_PRTN,Aviation connectivity,partner economies,True,2023,140.5
+ARE,United Arab Emirates,AV_PRTN,Aviation connectivity,partner economies,True,2024,142.0
+ARG,Argentina,AV_PRTN,Aviation connectivity,partner economies,True,2023,93.0
+ARG,Argentina,AV_PRTN,Aviation connectivity,partner economies,True,2024,104.5
+ARM,Armenia,AV_PRTN,Aviation connectivity,partner economies,True,2023,64.0
+ATG,Antigua and Barbuda,AV_PRTN,Aviation connectivity,partner economies,True,2023,21.5
+ATG,Antigua and Barbuda,AV_PRTN,Aviation connectivity,partner economies,True,2024,30.0
+AUS,Australia,AV_PRTN,Aviation connectivity,partner economies,True,2023,109.5
+AUS,Australia,AV_PRTN,Aviation connectivity,partner economies,True,2024,114.5
+AUT,Austria,AV_PRTN,Aviation connectivity,partner economies,True,2023,133.0
+AUT,Austria,AV_PRTN,Aviation connectivity,partner economies,True,2024,129.5
+AZE,Azerbaijan,AV_PRTN,Aviation connectivity,partner economies,True,2023,78.0
+AZE,Azerbaijan,AV_PRTN,Aviation connectivity,partner economies,True,2024,78.0
+BEL,Belgium,AV_PRTN,Aviation connectivity,partner economies,True,2023,144.0
+BEL,Belgium,AV_PRTN,Aviation connectivity,partner economies,True,2024,148.0
+BEN,Benin,AV_PRTN,Aviation connectivity,partner economies,True,2023,42.0
+BEN,Benin,AV_PRTN,Aviation connectivity,partner economies,True,2024,45.0
+BFA,Burkina Faso,AV_PRTN,Aviation connectivity,partner economies,True,2023,37.5
+BGD,Bangladesh,AV_PRTN,Aviation connectivity,partner economies,True,2023,83.0
+BGD,Bangladesh,AV_PRTN,Aviation connectivity,partner economies,True,2024,81.5
+BGR,Bulgaria,AV_PRTN,Aviation connectivity,partner economies,True,2023,102.0
+BHR,Bahrain,AV_PRTN,Aviation connectivity,partner economies,True,2023,85.0
+BHR,Bahrain,AV_PRTN,Aviation connectivity,partner economies,True,2024,83.0
+BHS,"Bahamas, The",AV_PRTN,Aviation connectivity,partner economies,True,2023,23.0
+BHS,"Bahamas, The",AV_PRTN,Aviation connectivity,partner economies,True,2024,29.0
+BMU,Bermuda,AV_PRTN,Aviation connectivity,partner economies,True,2023,25.5
+BMU,Bermuda,AV_PRTN,Aviation connectivity,partner economies,True,2024,25.0
+BRA,Brazil,AV_PRTN,Aviation connectivity,partner economies,True,2023,129.0
+BRA,Brazil,AV_PRTN,Aviation connectivity,partner economies,True,2024,127.5
+BRB,Barbados,AV_PRTN,Aviation connectivity,partner economies,True,2023,27.0
+BRB,Barbados,AV_PRTN,Aviation connectivity,partner economies,True,2024,32.0
+BRN,Brunei Darussalam,AV_PRTN,Aviation connectivity,partner economies,True,2023,25.0
+CAN,Canada,AV_PRTN,Aviation connectivity,partner economies,True,2023,153.0
+CAN,Canada,AV_PRTN,Aviation connectivity,partner economies,True,2024,154.0
+CHE,Switzerland,AV_PRTN,Aviation connectivity,partner economies,True,2023,144.5
+CHE,Switzerland,AV_PRTN,Aviation connectivity,partner economies,True,2024,149.5
+CHL,Chile,AV_PRTN,Aviation connectivity,partner economies,True,2023,79.0
+CHL,Chile,AV_PRTN,Aviation connectivity,partner economies,True,2024,85.0
+CHN,China,AV_PRTN,Aviation connectivity,partner economies,True,2023,143.5
+CHN,China,AV_PRTN,Aviation connectivity,partner economies,True,2024,144.5
+CIV,Côte d’Ivoire,AV_PRTN,Aviation connectivity,partner economies,True,2023,71.5
+CIV,Côte d’Ivoire,AV_PRTN,Aviation connectivity,partner economies,True,2024,72.0
+CMR,Cameroon,AV_PRTN,Aviation connectivity,partner economies,True,2023,59.0
+CMR,Cameroon,AV_PRTN,Aviation connectivity,partner economies,True,2024,52.5
+COD,"Congo, Dem. Rep.",AV_PRTN,Aviation connectivity,partner economies,True,2023,57.0
+COD,"Congo, Dem. Rep.",AV_PRTN,Aviation connectivity,partner economies,True,2024,48.5
+COL,Colombia,AV_PRTN,Aviation connectivity,partner economies,True,2023,96.5
+COL,Colombia,AV_PRTN,Aviation connectivity,partner economies,True,2024,112.5
+CRI,Costa Rica,AV_PRTN,Aviation connectivity,partner economies,True,2023,66.5
+CRI,Costa Rica,AV_PRTN,Aviation connectivity,partner economies,True,2024,78.5
+CUB,Cuba,AV_PRTN,Aviation connectivity,partner economies,True,2023,38.0
+CYP,Cyprus,AV_PRTN,Aviation connectivity,partner economies,True,2023,98.5
+CYP,Cyprus,AV_PRTN,Aviation connectivity,partner economies,True,2024,100.5
+CZE,Czechia,AV_PRTN,Aviation connectivity,partner economies,True,2023,124.5
+CZE,Czechia,AV_PRTN,Aviation connectivity,partner economies,True,2024,119.0
+DEU,Germany,AV_PRTN,Aviation connectivity,partner economies,True,2023,156.5
+DEU,Germany,AV_PRTN,Aviation connectivity,partner economies,True,2024,159.0
+DJI,Djibouti,AV_PRTN,Aviation connectivity,partner economies,True,2023,33.0
+DJI,Djibouti,AV_PRTN,Aviation connectivity,partner economies,True,2024,22.5
+DNK,Denmark,AV_PRTN,Aviation connectivity,partner economies,True,2023,135.0
+DNK,Denmark,AV_PRTN,Aviation connectivity,partner economies,True,2024,141.0
+DOM,Dominican Republic,AV_PRTN,Aviation connectivity,partner economies,True,2023,64.5
+DOM,Dominican Republic,AV_PRTN,Aviation connectivity,partner economies,True,2024,70.5
+DZA,Algeria,AV_PRTN,Aviation connectivity,partner economies,True,2023,69.0
+DZA,Algeria,AV_PRTN,Aviation connectivity,partner economies,True,2024,70.5
+EAS,East Asia & Pacific,AV_PRTN,Aviation connectivity,partner economies,True,2023,103.9
+EAS,East Asia & Pacific,AV_PRTN,Aviation connectivity,partner economies,True,2024,108.4
+ECS,Europe & Central Asia,AV_PRTN,Aviation connectivity,partner economies,True,2023,109.6
+ECS,Europe & Central Asia,AV_PRTN,Aviation connectivity,partner economies,True,2024,113.0
+ECU,Ecuador,AV_PRTN,Aviation connectivity,partner economies,True,2023,75.0
+ECU,Ecuador,AV_PRTN,Aviation connectivity,partner economies,True,2024,88.0
+EGY,"Egypt, Arab Rep.",AV_PRTN,Aviation connectivity,partner economies,True,2023,120.0
+EGY,"Egypt, Arab Rep.",AV_PRTN,Aviation connectivity,partner economies,True,2024,122.0
+ESP,Spain,AV_PRTN,Aviation connectivity,partner economies,True,2023,147.0
+ESP,Spain,AV_PRTN,Aviation connectivity,partner economies,True,2024,152.0
+EST,Estonia,AV_PRTN,Aviation connectivity,partner economies,True,2023,89.0
+EST,Estonia,AV_PRTN,Aviation connectivity,partner economies,True,2024,81.0
+ETH,Ethiopia,AV_PRTN,Aviation connectivity,partner economies,True,2023,86.5
+ETH,Ethiopia,AV_PRTN,Aviation connectivity,partner economies,True,2024,83.0
+FIN,Finland,AV_PRTN,Aviation connectivity,partner economies,True,2023,115.5
+FIN,Finland,AV_PRTN,Aviation connectivity,partner economies,True,2024,115.5
+FRA,France,AV_PRTN,Aviation connectivity,partner economies,True,2023,154.5
+FRA,France,AV_PRTN,Aviation connectivity,partner economies,True,2024,157.5
+GAB,Gabon,AV_PRTN,Aviation connectivity,partner economies,True,2023,31.0
+GAB,Gabon,AV_PRTN,Aviation connectivity,partner economies,True,2024,29.0
+GBR,United Kingdom,AV_PRTN,Aviation connectivity,partner economies,True,2023,158.5
+GBR,United Kingdom,AV_PRTN,Aviation connectivity,partner economies,True,2024,159.0
+GEO,Georgia,AV_PRTN,Aviation connectivity,partner economies,True,2023,78.5
+GEO,Georgia,AV_PRTN,Aviation connectivity,partner economies,True,2024,79.0
+GHA,Ghana,AV_PRTN,Aviation connectivity,partner economies,True,2023,92.5
+GHA,Ghana,AV_PRTN,Aviation connectivity,partner economies,True,2024,92.5
+GIN,Guinea,AV_PRTN,Aviation connectivity,partner economies,True,2023,36.0
+GIN,Guinea,AV_PRTN,Aviation connectivity,partner economies,True,2024,44.0
+GMB,"Gambia, The",AV_PRTN,Aviation connectivity,partner economies,True,2023,32.5
+GRC,Greece,AV_PRTN,Aviation connectivity,partner economies,True,2023,127.0
+GRC,Greece,AV_PRTN,Aviation connectivity,partner economies,True,2024,123.5
+GRD,Grenada,AV_PRTN,Aviation connectivity,partner economies,True,2023,10.0
+GTM,Guatemala,AV_PRTN,Aviation connectivity,partner economies,True,2023,40.5
+GTM,Guatemala,AV_PRTN,Aviation connectivity,partner economies,True,2024,53.0
+HIC,High income,AV_PRTN,Aviation connectivity,partner economies,True,2023,100.3
+HIC,High income,AV_PRTN,Aviation connectivity,partner economies,True,2024,106.3
+HKG,"Hong Kong SAR, China",AV_PRTN,Aviation connectivity,partner economies,True,2023,140.5
+HKG,"Hong Kong SAR, China",AV_PRTN,Aviation connectivity,partner economies,True,2024,143.0
+HND,Honduras,AV_PRTN,Aviation connectivity,partner economies,True,2023,25.5
+HND,Honduras,AV_PRTN,Aviation connectivity,partner economies,True,2024,37.5
+HRV,Croatia,AV_PRTN,Aviation connectivity,partner economies,True,2023,91.5
+HRV,Croatia,AV_PRTN,Aviation connectivity,partner economies,True,2024,82.5
+HUN,Hungary,AV_PRTN,Aviation connectivity,partner economies,True,2023,115.5
+HUN,Hungary,AV_PRTN,Aviation connectivity,partner economies,True,2024,115.0
+IDN,Indonesia,AV_PRTN,Aviation connectivity,partner economies,True,2023,112.5
+IDN,Indonesia,AV_PRTN,Aviation connectivity,partner economies,True,2024,107.0
+IND,India,AV_PRTN,Aviation connectivity,partner economies,True,2023,141.0
+IND,India,AV_PRTN,Aviation connectivity,partner economies,True,2024,140.5
+IRL,Ireland,AV_PRTN,Aviation connectivity,partner economies,True,2023,130.0
+IRL,Ireland,AV_PRTN,Aviation connectivity,partner economies,True,2024,128.5
+IRN,"Iran, Islamic Rep.",AV_PRTN,Aviation connectivity,partner economies,True,2023,81.0
+IRN,"Iran, Islamic Rep.",AV_PRTN,Aviation connectivity,partner economies,True,2024,79.0
+IRQ,Iraq,AV_PRTN,Aviation connectivity,partner economies,True,2023,73.5
+IRQ,Iraq,AV_PRTN,Aviation connectivity,partner economies,True,2024,77.0
+ISL,Iceland,AV_PRTN,Aviation connectivity,partner economies,True,2023,2.0
+ISR,Israel,AV_PRTN,Aviation connectivity,partner economies,True,2023,106.0
+ISR,Israel,AV_PRTN,Aviation connectivity,partner economies,True,2024,102.0
+ITA,Italy,AV_PRTN,Aviation connectivity,partner economies,True,2023,145.0
+ITA,Italy,AV_PRTN,Aviation connectivity,partner economies,True,2024,149.5
+JAM,Jamaica,AV_PRTN,Aviation connectivity,partner economies,True,2023,38.0
+JAM,Jamaica,AV_PRTN,Aviation connectivity,partner economies,True,2024,38.5
+JOR,Jordan,AV_PRTN,Aviation connectivity,partner economies,True,2023,96.0
+JOR,Jordan,AV_PRTN,Aviation connectivity,partner economies,True,2024,94.5
+JPN,Japan,AV_PRTN,Aviation connectivity,partner economies,True,2023,145.0
+JPN,Japan,AV_PRTN,Aviation connectivity,partner economies,True,2024,138.5
+KAZ,Kazakhstan,AV_PRTN,Aviation connectivity,partner economies,True,2023,76.5
+KAZ,Kazakhstan,AV_PRTN,Aviation connectivity,partner economies,True,2024,78.0
+KEN,Kenya,AV_PRTN,Aviation connectivity,partner economies,True,2023,110.5
+KEN,Kenya,AV_PRTN,Aviation connectivity,partner economies,True,2024,113.0
+KHM,Cambodia,AV_PRTN,Aviation connectivity,partner economies,True,2023,60.0
+KHM,Cambodia,AV_PRTN,Aviation connectivity,partner economies,True,2024,65.0
+KOR,"Korea, Rep.",AV_PRTN,Aviation connectivity,partner economies,True,2023,138.5
+KOR,"Korea, Rep.",AV_PRTN,Aviation connectivity,partner economies,True,2024,137.0
+KWT,Kuwait,AV_PRTN,Aviation connectivity,partner economies,True,2023,100.0
+KWT,Kuwait,AV_PRTN,Aviation connectivity,partner economies,True,2024,96.0
+LBN,Lebanon,AV_PRTN,Aviation connectivity,partner economies,True,2023,104.5
+LBN,Lebanon,AV_PRTN,Aviation connectivity,partner economies,True,2024,103.5
+LCA,St. Lucia,AV_PRTN,Aviation connectivity,partner economies,True,2023,11.5
+LCA,St. Lucia,AV_PRTN,Aviation connectivity,partner economies,True,2024,20.0
+LCN,Latin America & Caribbean,AV_PRTN,Aviation connectivity,partner economies,True,2023,50.6
+LCN,Latin America & Caribbean,AV_PRTN,Aviation connectivity,partner economies,True,2024,63.8
+LIC,Low income,AV_PRTN,Aviation connectivity,partner economies,True,2023,50.8
+LIC,Low income,AV_PRTN,Aviation connectivity,partner economies,True,2024,56.3
+LKA,Sri Lanka,AV_PRTN,Aviation connectivity,partner economies,True,2023,97.0
+LKA,Sri Lanka,AV_PRTN,Aviation connectivity,partner economies,True,2024,92.0
+LMC,Lower middle income,AV_PRTN,Aviation connectivity,partner economies,True,2023,75.9
+LMC,Lower middle income,AV_PRTN,Aviation connectivity,partner economies,True,2024,76.2
+LTU,Lithuania,AV_PRTN,Aviation connectivity,partner economies,True,2023,93.5
+LTU,Lithuania,AV_PRTN,Aviation connectivity,partner economies,True,2024,93.5
+LVA,Latvia,AV_PRTN,Aviation connectivity,partner economies,True,2023,84.0
+LVA,Latvia,AV_PRTN,Aviation connectivity,partner economies,True,2024,80.5
+MAC,"Macao SAR, China",AV_PRTN,Aviation connectivity,partner economies,True,2023,56.5
+MAC,"Macao SAR, China",AV_PRTN,Aviation connectivity,partner economies,True,2024,58.5
+MAR,Morocco,AV_PRTN,Aviation connectivity,partner economies,True,2023,98.5
+MAR,Morocco,AV_PRTN,Aviation connectivity,partner economies,True,2024,101.0
+MDG,Madagascar,AV_PRTN,Aviation connectivity,partner economies,True,2023,57.5
+MDG,Madagascar,AV_PRTN,Aviation connectivity,partner economies,True,2024,63.5
+MDV,Maldives,AV_PRTN,Aviation connectivity,partner economies,True,2023,67.0
+MDV,Maldives,AV_PRTN,Aviation connectivity,partner economies,True,2024,68.5
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",AV_PRTN,Aviation connectivity,partner economies,True,2023,94.5
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",AV_PRTN,Aviation connectivity,partner economies,True,2024,93.6
+MEX,Mexico,AV_PRTN,Aviation connectivity,partner economies,True,2023,120.0
+MEX,Mexico,AV_PRTN,Aviation connectivity,partner economies,True,2024,122.5
+MLI,Mali,AV_PRTN,Aviation connectivity,partner economies,True,2023,53.0
+MLT,Malta,AV_PRTN,Aviation connectivity,partner economies,True,2023,84.5
+MLT,Malta,AV_PRTN,Aviation connectivity,partner economies,True,2024,85.5
+MMR,Myanmar,AV_PRTN,Aviation connectivity,partner economies,True,2023,43.0
+MMR,Myanmar,AV_PRTN,Aviation connectivity,partner economies,True,2024,28.0
+MOZ,Mozambique,AV_PRTN,Aviation connectivity,partner economies,True,2023,40.0
+MOZ,Mozambique,AV_PRTN,Aviation connectivity,partner economies,True,2024,41.5
+MUS,Mauritius,AV_PRTN,Aviation connectivity,partner economies,True,2023,76.5
+MUS,Mauritius,AV_PRTN,Aviation connectivity,partner economies,True,2024,80.5
+MYS,Malaysia,AV_PRTN,Aviation connectivity,partner economies,True,2023,118.5
+MYS,Malaysia,AV_PRTN,Aviation connectivity,partner economies,True,2024,116.5
+NAC,North America,AV_PRTN,Aviation connectivity,partner economies,True,2023,114.2
+NAC,North America,AV_PRTN,Aviation connectivity,partner economies,True,2024,115.3
+NAM,Namibia,AV_PRTN,Aviation connectivity,partner economies,True,2023,61.0
+NGA,Nigeria,AV_PRTN,Aviation connectivity,partner economies,True,2023,99.0
+NGA,Nigeria,AV_PRTN,Aviation connectivity,partner economies,True,2024,102.5
+NIC,Nicaragua,AV_PRTN,Aviation connectivity,partner economies,True,2023,12.0
+NIC,Nicaragua,AV_PRTN,Aviation connectivity,partner economies,True,2024,24.0
+NLD,Netherlands,AV_PRTN,Aviation connectivity,partner economies,True,2023,153.0
+NLD,Netherlands,AV_PRTN,Aviation connectivity,partner economies,True,2024,153.0
+NOR,Norway,AV_PRTN,Aviation connectivity,partner economies,True,2023,122.5
+NOR,Norway,AV_PRTN,Aviation connectivity,partner economies,True,2024,125.5
+NPL,Nepal,AV_PRTN,Aviation connectivity,partner economies,True,2023,73.5
+NPL,Nepal,AV_PRTN,Aviation connectivity,partner economies,True,2024,72.0
+NZL,New Zealand,AV_PRTN,Aviation connectivity,partner economies,True,2023,91.0
+NZL,New Zealand,AV_PRTN,Aviation connectivity,partner economies,True,2024,93.5
+OMN,Oman,AV_PRTN,Aviation connectivity,partner economies,True,2023,98.0
+OMN,Oman,AV_PRTN,Aviation connectivity,partner economies,True,2024,90.5
+PAK,Pakistan,AV_PRTN,Aviation connectivity,partner economies,True,2023,104.0
+PAK,Pakistan,AV_PRTN,Aviation connectivity,partner economies,True,2024,105.5
+PAN,Panama,AV_PRTN,Aviation connectivity,partner economies,True,2023,74.0
+PAN,Panama,AV_PRTN,Aviation connectivity,partner economies,True,2024,85.0
+PER,Peru,AV_PRTN,Aviation connectivity,partner economies,True,2023,67.5
+PER,Peru,AV_PRTN,Aviation connectivity,partner economies,True,2024,77.5
+PHL,Philippines,AV_PRTN,Aviation connectivity,partner economies,True,2023,104.5
+PHL,Philippines,AV_PRTN,Aviation connectivity,partner economies,True,2024,104.0
+POL,Poland,AV_PRTN,Aviation connectivity,partner economies,True,2023,121.0
+POL,Poland,AV_PRTN,Aviation connectivity,partner economies,True,2024,121.0
+PRI,Puerto Rico,AV_PRTN,Aviation connectivity,partner economies,True,2023,61.0
+PRI,Puerto Rico,AV_PRTN,Aviation connectivity,partner economies,True,2024,62.5
+PRT,Portugal,AV_PRTN,Aviation connectivity,partner economies,True,2023,124.5
+PRT,Portugal,AV_PRTN,Aviation connectivity,partner economies,True,2024,126.0
+QAT,Qatar,AV_PRTN,Aviation connectivity,partner economies,True,2023,105.5
+QAT,Qatar,AV_PRTN,Aviation connectivity,partner economies,True,2024,104.5
+ROU,Romania,AV_PRTN,Aviation connectivity,partner economies,True,2023,103.0
+ROU,Romania,AV_PRTN,Aviation connectivity,partner economies,True,2024,107.0
+RUS,Russian Federation,AV_PRTN,Aviation connectivity,partner economies,True,2023,92.0
+RUS,Russian Federation,AV_PRTN,Aviation connectivity,partner economies,True,2024,92.5
+RWA,Rwanda,AV_PRTN,Aviation connectivity,partner economies,True,2023,44.0
+RWA,Rwanda,AV_PRTN,Aviation connectivity,partner economies,True,2024,41.5
+SAS,South Asia,AV_PRTN,Aviation connectivity,partner economies,True,2023,92.3
+SAS,South Asia,AV_PRTN,Aviation connectivity,partner economies,True,2024,90.9
+SAU,Saudi Arabia,AV_PRTN,Aviation connectivity,partner economies,True,2023,110.5
+SAU,Saudi Arabia,AV_PRTN,Aviation connectivity,partner economies,True,2024,114.5
+SDN,Sudan,AV_PRTN,Aviation connectivity,partner economies,True,2023,45.0
+SGP,Singapore,AV_PRTN,Aviation connectivity,partner economies,True,2023,135.0
+SGP,Singapore,AV_PRTN,Aviation connectivity,partner economies,True,2024,138.5
+SLV,El Salvador,AV_PRTN,Aviation connectivity,partner economies,True,2023,26.5
+SLV,El Salvador,AV_PRTN,Aviation connectivity,partner economies,True,2024,47.0
+SRB,Serbia,AV_PRTN,Aviation connectivity,partner economies,True,2023,106.5
+SRB,Serbia,AV_PRTN,Aviation connectivity,partner economies,True,2024,96.5
+SSF,Sub-Saharan Africa,AV_PRTN,Aviation connectivity,partner economies,True,2023,64.2
+SSF,Sub-Saharan Africa,AV_PRTN,Aviation connectivity,partner economies,True,2024,69.1
+SVK,Slovak Republic,AV_PRTN,Aviation connectivity,partner economies,True,2024,84.0
+SVN,Slovenia,AV_PRTN,Aviation connectivity,partner economies,True,2023,85.5
+SVN,Slovenia,AV_PRTN,Aviation connectivity,partner economies,True,2024,86.5
+SWE,Sweden,AV_PRTN,Aviation connectivity,partner economies,True,2023,132.5
+SWE,Sweden,AV_PRTN,Aviation connectivity,partner economies,True,2024,132.0
+SXM,Sint Maarten (Dutch part),AV_PRTN,Aviation connectivity,partner economies,True,2023,36.5
+SXM,Sint Maarten (Dutch part),AV_PRTN,Aviation connectivity,partner economies,True,2024,41.5
+SYC,Seychelles,AV_PRTN,Aviation connectivity,partner economies,True,2023,57.5
+TGO,Togo,AV_PRTN,Aviation connectivity,partner economies,True,2023,48.5
+TGO,Togo,AV_PRTN,Aviation connectivity,partner economies,True,2024,49.5
+THA,Thailand,AV_PRTN,Aviation connectivity,partner economies,True,2023,124.0
+THA,Thailand,AV_PRTN,Aviation connectivity,partner economies,True,2024,122.5
+TTO,Trinidad and Tobago,AV_PRTN,Aviation connectivity,partner economies,True,2023,41.0
+TUN,Tunisia,AV_PRTN,Aviation connectivity,partner economies,True,2023,91.0
+TUN,Tunisia,AV_PRTN,Aviation connectivity,partner economies,True,2024,91.0
+TUR,Türkiye,AV_PRTN,Aviation connectivity,partner economies,True,2023,127.0
+TUR,Türkiye,AV_PRTN,Aviation connectivity,partner economies,True,2024,126.0
+TWN,"Taiwan, China",AV_PRTN,Aviation connectivity,partner economies,True,2023,108.5
+TWN,"Taiwan, China",AV_PRTN,Aviation connectivity,partner economies,True,2024,116.0
+TZA,Tanzania,AV_PRTN,Aviation connectivity,partner economies,True,2023,85.0
+TZA,Tanzania,AV_PRTN,Aviation connectivity,partner economies,True,2024,84.0
+UGA,Uganda,AV_PRTN,Aviation connectivity,partner economies,True,2023,92.5
+UGA,Uganda,AV_PRTN,Aviation connectivity,partner economies,True,2024,93.5
+UMC,Upper middle income,AV_PRTN,Aviation connectivity,partner economies,True,2023,78.4
+UMC,Upper middle income,AV_PRTN,Aviation connectivity,partner economies,True,2024,85.8
+URY,Uruguay,AV_PRTN,Aviation connectivity,partner economies,True,2023,58.0
+URY,Uruguay,AV_PRTN,Aviation connectivity,partner economies,True,2024,66.0
+USA,United States,AV_PRTN,Aviation connectivity,partner economies,True,2023,164.0
+USA,United States,AV_PRTN,Aviation connectivity,partner economies,True,2024,167.0
+UZB,Uzbekistan,AV_PRTN,Aviation connectivity,partner economies,True,2023,47.0
+UZB,Uzbekistan,AV_PRTN,Aviation connectivity,partner economies,True,2024,38.0
+VEN,"Venezuela, RB",AV_PRTN,Aviation connectivity,partner economies,True,2023,3.5
+VNM,Vietnam,AV_PRTN,Aviation connectivity,partner economies,True,2023,110.0
+VNM,Vietnam,AV_PRTN,Aviation connectivity,partner economies,True,2024,108.0
+XKX,Kosovo,AV_PRTN,Aviation connectivity,partner economies,True,2023,51.0
+XKX,Kosovo,AV_PRTN,Aviation connectivity,partner economies,True,2024,47.0
+ZAF,South Africa,AV_PRTN,Aviation connectivity,partner economies,True,2023,141.5
+ZAF,South Africa,AV_PRTN,Aviation connectivity,partner economies,True,2024,140.5
+ZMB,Zambia,AV_PRTN,Aviation connectivity,partner economies,True,2023,68.5
+ZMB,Zambia,AV_PRTN,Aviation connectivity,partner economies,True,2024,63.5
+ZWE,Zimbabwe,AV_PRTN,Aviation connectivity,partner economies,True,2023,56.5
+ZWE,Zimbabwe,AV_PRTN,Aviation connectivity,partner economies,True,2024,54.0
+ABW,Aruba,CT_DT_M,Container import dwell time at port,days (median),False,2023,4.0
+ABW,Aruba,CT_DT_M,Container import dwell time at port,days (median),False,2024,4.2
+AGO,Angola,CT_DT_M,Container import dwell time at port,days (median),False,2023,3.6
+AGO,Angola,CT_DT_M,Container import dwell time at port,days (median),False,2024,3.6
+AIA,Anguilla,CT_DT_M,Container import dwell time at port,days (median),False,2023,1.3
+AIA,Anguilla,CT_DT_M,Container import dwell time at port,days (median),False,2024,1.9
+ALB,Albania,CT_DT_M,Container import dwell time at port,days (median),False,2023,3.8
+ALB,Albania,CT_DT_M,Container import dwell time at port,days (median),False,2024,3.3
+ARE,United Arab Emirates,CT_DT_M,Container import dwell time at port,days (median),False,2023,4.1
+ARE,United Arab Emirates,CT_DT_M,Container import dwell time at port,days (median),False,2024,4.2
+ARG,Argentina,CT_DT_M,Container import dwell time at port,days (median),False,2023,6.6
+ARG,Argentina,CT_DT_M,Container import dwell time at port,days (median),False,2024,6.0
+ASM,American Samoa,CT_DT_M,Container import dwell time at port,days (median),False,2023,8.0
+ASM,American Samoa,CT_DT_M,Container import dwell time at port,days (median),False,2024,6.8
+ATG,Antigua and Barbuda,CT_DT_M,Container import dwell time at port,days (median),False,2023,2.1
+ATG,Antigua and Barbuda,CT_DT_M,Container import dwell time at port,days (median),False,2024,3.1
+AUS,Australia,CT_DT_M,Container import dwell time at port,days (median),False,2023,1.8
+AUS,Australia,CT_DT_M,Container import dwell time at port,days (median),False,2024,1.9
+BEL,Belgium,CT_DT_M,Container import dwell time at port,days (median),False,2023,3.4
+BEL,Belgium,CT_DT_M,Container import dwell time at port,days (median),False,2024,3.6
+BEN,Benin,CT_DT_M,Container import dwell time at port,days (median),False,2023,10.1
+BEN,Benin,CT_DT_M,Container import dwell time at port,days (median),False,2024,7.6
+BES,Bonaire (Neth.),CT_DT_M,Container import dwell time at port,days (median),False,2023,1.2
+BES,Bonaire (Neth.),CT_DT_M,Container import dwell time at port,days (median),False,2024,1.2
+BGD,Bangladesh,CT_DT_M,Container import dwell time at port,days (median),False,2023,5.3
+BGD,Bangladesh,CT_DT_M,Container import dwell time at port,days (median),False,2024,6.2
+BGR,Bulgaria,CT_DT_M,Container import dwell time at port,days (median),False,2023,5.1
+BGR,Bulgaria,CT_DT_M,Container import dwell time at port,days (median),False,2024,4.9
+BHR,Bahrain,CT_DT_M,Container import dwell time at port,days (median),False,2023,4.4
+BHR,Bahrain,CT_DT_M,Container import dwell time at port,days (median),False,2024,4.5
+BHS,"Bahamas, The",CT_DT_M,Container import dwell time at port,days (median),False,2023,8.1
+BHS,"Bahamas, The",CT_DT_M,Container import dwell time at port,days (median),False,2024,6.1
+BLZ,Belize,CT_DT_M,Container import dwell time at port,days (median),False,2023,5.5
+BLZ,Belize,CT_DT_M,Container import dwell time at port,days (median),False,2024,5.5
+BRA,Brazil,CT_DT_M,Container import dwell time at port,days (median),False,2023,5.1
+BRA,Brazil,CT_DT_M,Container import dwell time at port,days (median),False,2024,5.6
+BRB,Barbados,CT_DT_M,Container import dwell time at port,days (median),False,2023,6.4
+BRB,Barbados,CT_DT_M,Container import dwell time at port,days (median),False,2024,6.1
+BRN,Brunei Darussalam,CT_DT_M,Container import dwell time at port,days (median),False,2023,1.3
+BRN,Brunei Darussalam,CT_DT_M,Container import dwell time at port,days (median),False,2024,1.1
+CAN,Canada,CT_DT_M,Container import dwell time at port,days (median),False,2023,3.1
+CAN,Canada,CT_DT_M,Container import dwell time at port,days (median),False,2024,3.6
+CHL,Chile,CT_DT_M,Container import dwell time at port,days (median),False,2023,2.8
+CHL,Chile,CT_DT_M,Container import dwell time at port,days (median),False,2024,2.9
+CHN,China,CT_DT_M,Container import dwell time at port,days (median),False,2023,3.9
+CHN,China,CT_DT_M,Container import dwell time at port,days (median),False,2024,4.0
+CIV,Côte d’Ivoire,CT_DT_M,Container import dwell time at port,days (median),False,2023,5.6
+CIV,Côte d’Ivoire,CT_DT_M,Container import dwell time at port,days (median),False,2024,6.2
+CMR,Cameroon,CT_DT_M,Container import dwell time at port,days (median),False,2023,12.1
+CMR,Cameroon,CT_DT_M,Container import dwell time at port,days (median),False,2024,14.1
+COD,"Congo, Dem. Rep.",CT_DT_M,Container import dwell time at port,days (median),False,2023,19.2
+COD,"Congo, Dem. Rep.",CT_DT_M,Container import dwell time at port,days (median),False,2024,16.0
+COG,"Congo, Rep.",CT_DT_M,Container import dwell time at port,days (median),False,2023,7.0
+COG,"Congo, Rep.",CT_DT_M,Container import dwell time at port,days (median),False,2024,7.4
+COL,Colombia,CT_DT_M,Container import dwell time at port,days (median),False,2023,5.4
+COL,Colombia,CT_DT_M,Container import dwell time at port,days (median),False,2024,6.2
+COM,Comoros,CT_DT_M,Container import dwell time at port,days (median),False,2023,9.8
+COM,Comoros,CT_DT_M,Container import dwell time at port,days (median),False,2024,9.0
+CPV,Cabo Verde,CT_DT_M,Container import dwell time at port,days (median),False,2023,6.0
+CPV,Cabo Verde,CT_DT_M,Container import dwell time at port,days (median),False,2024,6.0
+CRI,Costa Rica,CT_DT_M,Container import dwell time at port,days (median),False,2023,5.3
+CRI,Costa Rica,CT_DT_M,Container import dwell time at port,days (median),False,2024,6.1
+CUB,Cuba,CT_DT_M,Container import dwell time at port,days (median),False,2023,12.1
+CUB,Cuba,CT_DT_M,Container import dwell time at port,days (median),False,2024,15.2
+CUW,Curaçao,CT_DT_M,Container import dwell time at port,days (median),False,2023,6.2
+CUW,Curaçao,CT_DT_M,Container import dwell time at port,days (median),False,2024,10.1
+CYM,Cayman Islands,CT_DT_M,Container import dwell time at port,days (median),False,2023,5.7
+CYM,Cayman Islands,CT_DT_M,Container import dwell time at port,days (median),False,2024,5.1
+CYP,Cyprus,CT_DT_M,Container import dwell time at port,days (median),False,2023,2.2
+CYP,Cyprus,CT_DT_M,Container import dwell time at port,days (median),False,2024,2.0
+DEU,Germany,CT_DT_M,Container import dwell time at port,days (median),False,2023,2.8
+DEU,Germany,CT_DT_M,Container import dwell time at port,days (median),False,2024,2.8
+DJI,Djibouti,CT_DT_M,Container import dwell time at port,days (median),False,2023,9.5
+DJI,Djibouti,CT_DT_M,Container import dwell time at port,days (median),False,2024,10.5
+DMA,Dominica,CT_DT_M,Container import dwell time at port,days (median),False,2023,1.6
+DMA,Dominica,CT_DT_M,Container import dwell time at port,days (median),False,2024,1.5
+DNK,Denmark,CT_DT_M,Container import dwell time at port,days (median),False,2023,2.0
+DNK,Denmark,CT_DT_M,Container import dwell time at port,days (median),False,2024,2.7
+DOM,Dominican Republic,CT_DT_M,Container import dwell time at port,days (median),False,2023,4.9
+DOM,Dominican Republic,CT_DT_M,Container import dwell time at port,days (median),False,2024,5.3
+DZA,Algeria,CT_DT_M,Container import dwell time at port,days (median),False,2023,16.0
+DZA,Algeria,CT_DT_M,Container import dwell time at port,days (median),False,2024,16.7
+EAS,East Asia & Pacific,CT_DT_M,Container import dwell time at port,days (median),False,2023,3.6
+EAS,East Asia & Pacific,CT_DT_M,Container import dwell time at port,days (median),False,2024,3.6
+ECS,Europe & Central Asia,CT_DT_M,Container import dwell time at port,days (median),False,2023,3.7
+ECS,Europe & Central Asia,CT_DT_M,Container import dwell time at port,days (median),False,2024,3.3
+ECU,Ecuador,CT_DT_M,Container import dwell time at port,days (median),False,2023,5.6
+ECU,Ecuador,CT_DT_M,Container import dwell time at port,days (median),False,2024,5.9
+EGY,"Egypt, Arab Rep.",CT_DT_M,Container import dwell time at port,days (median),False,2023,11.6
+EGY,"Egypt, Arab Rep.",CT_DT_M,Container import dwell time at port,days (median),False,2024,10.9
+ERI,Eritrea,CT_DT_M,Container import dwell time at port,days (median),False,2023,18.3
+ERI,Eritrea,CT_DT_M,Container import dwell time at port,days (median),False,2024,14.8
+ESP,Spain,CT_DT_M,Container import dwell time at port,days (median),False,2023,4.1
+ESP,Spain,CT_DT_M,Container import dwell time at port,days (median),False,2024,4.4
+EST,Estonia,CT_DT_M,Container import dwell time at port,days (median),False,2023,4.0
+EST,Estonia,CT_DT_M,Container import dwell time at port,days (median),False,2024,2.5
+FIN,Finland,CT_DT_M,Container import dwell time at port,days (median),False,2023,3.2
+FIN,Finland,CT_DT_M,Container import dwell time at port,days (median),False,2024,2.6
+FJI,Fiji,CT_DT_M,Container import dwell time at port,days (median),False,2023,3.5
+FJI,Fiji,CT_DT_M,Container import dwell time at port,days (median),False,2024,3.2
+FRA,France,CT_DT_M,Container import dwell time at port,days (median),False,2023,4.0
+FRA,France,CT_DT_M,Container import dwell time at port,days (median),False,2024,3.7
+GAB,Gabon,CT_DT_M,Container import dwell time at port,days (median),False,2023,9.5
+GAB,Gabon,CT_DT_M,Container import dwell time at port,days (median),False,2024,9.4
+GBR,United Kingdom,CT_DT_M,Container import dwell time at port,days (median),False,2023,3.1
+GBR,United Kingdom,CT_DT_M,Container import dwell time at port,days (median),False,2024,3.0
+GEO,Georgia,CT_DT_M,Container import dwell time at port,days (median),False,2023,5.0
+GEO,Georgia,CT_DT_M,Container import dwell time at port,days (median),False,2024,2.6
+GHA,Ghana,CT_DT_M,Container import dwell time at port,days (median),False,2023,6.6
+GHA,Ghana,CT_DT_M,Container import dwell time at port,days (median),False,2024,8.2
+GIB,Gibraltar,CT_DT_M,Container import dwell time at port,days (median),False,2024,1.0
+GIN,Guinea,CT_DT_M,Container import dwell time at port,days (median),False,2023,6.3
+GIN,Guinea,CT_DT_M,Container import dwell time at port,days (median),False,2024,6.6
+GLP,Guadeloupe,CT_DT_M,Container import dwell time at port,days (median),False,2023,4.0
+GLP,Guadeloupe,CT_DT_M,Container import dwell time at port,days (median),False,2024,4.0
+GMB,"Gambia, The",CT_DT_M,Container import dwell time at port,days (median),False,2023,5.0
+GMB,"Gambia, The",CT_DT_M,Container import dwell time at port,days (median),False,2024,3.5
+GNB,Guinea-Bissau,CT_DT_M,Container import dwell time at port,days (median),False,2023,8.2
+GNB,Guinea-Bissau,CT_DT_M,Container import dwell time at port,days (median),False,2024,7.5
+GNQ,Equatorial Guinea,CT_DT_M,Container import dwell time at port,days (median),False,2023,5.6
+GNQ,Equatorial Guinea,CT_DT_M,Container import dwell time at port,days (median),False,2024,5.0
+GRC,Greece,CT_DT_M,Container import dwell time at port,days (median),False,2023,3.1
+GRC,Greece,CT_DT_M,Container import dwell time at port,days (median),False,2024,2.9
+GRD,Grenada,CT_DT_M,Container import dwell time at port,days (median),False,2023,2.1
+GRD,Grenada,CT_DT_M,Container import dwell time at port,days (median),False,2024,2.0
+GTM,Guatemala,CT_DT_M,Container import dwell time at port,days (median),False,2023,6.3
+GTM,Guatemala,CT_DT_M,Container import dwell time at port,days (median),False,2024,6.2
+GUF,French Guiana,CT_DT_M,Container import dwell time at port,days (median),False,2023,5.0
+GUF,French Guiana,CT_DT_M,Container import dwell time at port,days (median),False,2024,6.0
+GUM,Guam,CT_DT_M,Container import dwell time at port,days (median),False,2023,3.3
+GUM,Guam,CT_DT_M,Container import dwell time at port,days (median),False,2024,2.3
+GUY,Guyana,CT_DT_M,Container import dwell time at port,days (median),False,2023,8.1
+GUY,Guyana,CT_DT_M,Container import dwell time at port,days (median),False,2024,8.1
+HIC,High income,CT_DT_M,Container import dwell time at port,days (median),False,2023,3.9
+HIC,High income,CT_DT_M,Container import dwell time at port,days (median),False,2024,3.8
+HKG,"Hong Kong SAR, China",CT_DT_M,Container import dwell time at port,days (median),False,2023,2.7
+HKG,"Hong Kong SAR, China",CT_DT_M,Container import dwell time at port,days (median),False,2024,2.7
+HND,Honduras,CT_DT_M,Container import dwell time at port,days (median),False,2023,7.5
+HND,Honduras,CT_DT_M,Container import dwell time at port,days (median),False,2024,7.7
+HRV,Croatia,CT_DT_M,Container import dwell time at port,days (median),False,2023,3.3
+HRV,Croatia,CT_DT_M,Container import dwell time at port,days (median),False,2024,3.2
+HTI,Haiti,CT_DT_M,Container import dwell time at port,days (median),False,2023,23.2
+HTI,Haiti,CT_DT_M,Container import dwell time at port,days (median),False,2024,21.6
+IDN,Indonesia,CT_DT_M,Container import dwell time at port,days (median),False,2023,1.8
+IDN,Indonesia,CT_DT_M,Container import dwell time at port,days (median),False,2024,2.0
+IND,India,CT_DT_M,Container import dwell time at port,days (median),False,2023,3.5
+IND,India,CT_DT_M,Container import dwell time at port,days (median),False,2024,3.0
+IRL,Ireland,CT_DT_M,Container import dwell time at port,days (median),False,2023,2.7
+IRL,Ireland,CT_DT_M,Container import dwell time at port,days (median),False,2024,2.4
+IRQ,Iraq,CT_DT_M,Container import dwell time at port,days (median),False,2023,3.4
+IRQ,Iraq,CT_DT_M,Container import dwell time at port,days (median),False,2024,4.2
+ISL,Iceland,CT_DT_M,Container import dwell time at port,days (median),False,2023,3.0
+ISL,Iceland,CT_DT_M,Container import dwell time at port,days (median),False,2024,5.0
+ITA,Italy,CT_DT_M,Container import dwell time at port,days (median),False,2023,4.1
+ITA,Italy,CT_DT_M,Container import dwell time at port,days (median),False,2024,4.0
+JAM,Jamaica,CT_DT_M,Container import dwell time at port,days (median),False,2023,6.6
+JAM,Jamaica,CT_DT_M,Container import dwell time at port,days (median),False,2024,6.4
+JOR,Jordan,CT_DT_M,Container import dwell time at port,days (median),False,2023,4.0
+JOR,Jordan,CT_DT_M,Container import dwell time at port,days (median),False,2024,4.6
+JPN,Japan,CT_DT_M,Container import dwell time at port,days (median),False,2023,5.5
+JPN,Japan,CT_DT_M,Container import dwell time at port,days (median),False,2024,5.6
+KEN,Kenya,CT_DT_M,Container import dwell time at port,days (median),False,2023,1.8
+KEN,Kenya,CT_DT_M,Container import dwell time at port,days (median),False,2024,2.8
+KHM,Cambodia,CT_DT_M,Container import dwell time at port,days (median),False,2023,3.7
+KHM,Cambodia,CT_DT_M,Container import dwell time at port,days (median),False,2024,3.3
+KNA,St. Kitts and Nevis,CT_DT_M,Container import dwell time at port,days (median),False,2023,1.8
+KNA,St. Kitts and Nevis,CT_DT_M,Container import dwell time at port,days (median),False,2024,1.8
+KOR,"Korea, Rep.",CT_DT_M,Container import dwell time at port,days (median),False,2023,4.4
+KOR,"Korea, Rep.",CT_DT_M,Container import dwell time at port,days (median),False,2024,4.1
+KWT,Kuwait,CT_DT_M,Container import dwell time at port,days (median),False,2023,4.5
+KWT,Kuwait,CT_DT_M,Container import dwell time at port,days (median),False,2024,5.0
+LBN,Lebanon,CT_DT_M,Container import dwell time at port,days (median),False,2023,8.4
+LBN,Lebanon,CT_DT_M,Container import dwell time at port,days (median),False,2024,8.7
+LBR,Liberia,CT_DT_M,Container import dwell time at port,days (median),False,2023,4.1
+LBR,Liberia,CT_DT_M,Container import dwell time at port,days (median),False,2024,3.2
+LBY,Libya,CT_DT_M,Container import dwell time at port,days (median),False,2023,2.2
+LBY,Libya,CT_DT_M,Container import dwell time at port,days (median),False,2024,2.1
+LCA,St. Lucia,CT_DT_M,Container import dwell time at port,days (median),False,2023,5.1
+LCA,St. Lucia,CT_DT_M,Container import dwell time at port,days (median),False,2024,4.9
+LCN,Latin America & Caribbean,CT_DT_M,Container import dwell time at port,days (median),False,2023,5.5
+LCN,Latin America & Caribbean,CT_DT_M,Container import dwell time at port,days (median),False,2024,5.6
+LIC,Low income,CT_DT_M,Container import dwell time at port,days (median),False,2023,9.8
+LIC,Low income,CT_DT_M,Container import dwell time at port,days (median),False,2024,8.8
+LKA,Sri Lanka,CT_DT_M,Container import dwell time at port,days (median),False,2023,3.4
+LKA,Sri Lanka,CT_DT_M,Container import dwell time at port,days (median),False,2024,3.4
+LMC,Lower middle income,CT_DT_M,Container import dwell time at port,days (median),False,2023,7.1
+LMC,Lower middle income,CT_DT_M,Container import dwell time at port,days (median),False,2024,7.1
+LTU,Lithuania,CT_DT_M,Container import dwell time at port,days (median),False,2023,6.0
+LTU,Lithuania,CT_DT_M,Container import dwell time at port,days (median),False,2024,4.4
+LVA,Latvia,CT_DT_M,Container import dwell time at port,days (median),False,2023,4.7
+LVA,Latvia,CT_DT_M,Container import dwell time at port,days (median),False,2024,3.4
+MAC,"Macao SAR, China",CT_DT_M,Container import dwell time at port,days (median),False,2023,1.4
+MAC,"Macao SAR, China",CT_DT_M,Container import dwell time at port,days (median),False,2024,1.4
+MAR,Morocco,CT_DT_M,Container import dwell time at port,days (median),False,2023,5.7
+MAR,Morocco,CT_DT_M,Container import dwell time at port,days (median),False,2024,6.5
+MDG,Madagascar,CT_DT_M,Container import dwell time at port,days (median),False,2023,6.0
+MDG,Madagascar,CT_DT_M,Container import dwell time at port,days (median),False,2024,5.5
+MDV,Maldives,CT_DT_M,Container import dwell time at port,days (median),False,2023,8.0
+MDV,Maldives,CT_DT_M,Container import dwell time at port,days (median),False,2024,7.0
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",CT_DT_M,Container import dwell time at port,days (median),False,2023,6.3
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",CT_DT_M,Container import dwell time at port,days (median),False,2024,6.6
+MEX,Mexico,CT_DT_M,Container import dwell time at port,days (median),False,2023,6.3
+MEX,Mexico,CT_DT_M,Container import dwell time at port,days (median),False,2024,6.9
+MLT,Malta,CT_DT_M,Container import dwell time at port,days (median),False,2023,2.8
+MLT,Malta,CT_DT_M,Container import dwell time at port,days (median),False,2024,2.9
+MMR,Myanmar,CT_DT_M,Container import dwell time at port,days (median),False,2023,8.0
+MMR,Myanmar,CT_DT_M,Container import dwell time at port,days (median),False,2024,10.2
+MNE,Montenegro,CT_DT_M,Container import dwell time at port,days (median),False,2023,3.2
+MNE,Montenegro,CT_DT_M,Container import dwell time at port,days (median),False,2024,3.4
+MNP,Northern Mariana Islands,CT_DT_M,Container import dwell time at port,days (median),False,2023,1.0
+MNP,Northern Mariana Islands,CT_DT_M,Container import dwell time at port,days (median),False,2024,1.2
+MOZ,Mozambique,CT_DT_M,Container import dwell time at port,days (median),False,2023,4.8
+MOZ,Mozambique,CT_DT_M,Container import dwell time at port,days (median),False,2024,4.4
+MRT,Mauritania,CT_DT_M,Container import dwell time at port,days (median),False,2023,6.7
+MRT,Mauritania,CT_DT_M,Container import dwell time at port,days (median),False,2024,6.5
+MSR,Montserrat,CT_DT_M,Container import dwell time at port,days (median),False,2023,1.2
+MSR,Montserrat,CT_DT_M,Container import dwell time at port,days (median),False,2024,1.2
+MTQ,Martinique,CT_DT_M,Container import dwell time at port,days (median),False,2023,4.3
+MTQ,Martinique,CT_DT_M,Container import dwell time at port,days (median),False,2024,4.9
+MUS,Mauritius,CT_DT_M,Container import dwell time at port,days (median),False,2023,3.1
+MUS,Mauritius,CT_DT_M,Container import dwell time at port,days (median),False,2024,3.4
+MYS,Malaysia,CT_DT_M,Container import dwell time at port,days (median),False,2023,3.0
+MYS,Malaysia,CT_DT_M,Container import dwell time at port,days (median),False,2024,3.5
+MYT,Mayotte,CT_DT_M,Container import dwell time at port,days (median),False,2023,8.8
+MYT,Mayotte,CT_DT_M,Container import dwell time at port,days (median),False,2024,11.0
+NAC,North America,CT_DT_M,Container import dwell time at port,days (median),False,2023,3.1
+NAC,North America,CT_DT_M,Container import dwell time at port,days (median),False,2024,3.5
+NAM,Namibia,CT_DT_M,Container import dwell time at port,days (median),False,2023,4.5
+NAM,Namibia,CT_DT_M,Container import dwell time at port,days (median),False,2024,4.8
+NCL,New Caledonia,CT_DT_M,Container import dwell time at port,days (median),False,2023,5.0
+NCL,New Caledonia,CT_DT_M,Container import dwell time at port,days (median),False,2024,5.3
+NGA,Nigeria,CT_DT_M,Container import dwell time at port,days (median),False,2023,13.2
+NGA,Nigeria,CT_DT_M,Container import dwell time at port,days (median),False,2024,12.4
+NIC,Nicaragua,CT_DT_M,Container import dwell time at port,days (median),False,2023,6.4
+NIC,Nicaragua,CT_DT_M,Container import dwell time at port,days (median),False,2024,5.5
+NLD,Netherlands,CT_DT_M,Container import dwell time at port,days (median),False,2023,2.8
+NLD,Netherlands,CT_DT_M,Container import dwell time at port,days (median),False,2024,3.0
+NOR,Norway,CT_DT_M,Container import dwell time at port,days (median),False,2023,2.9
+NOR,Norway,CT_DT_M,Container import dwell time at port,days (median),False,2024,2.6
+NZL,New Zealand,CT_DT_M,Container import dwell time at port,days (median),False,2023,2.0
+NZL,New Zealand,CT_DT_M,Container import dwell time at port,days (median),False,2024,1.8
+OMN,Oman,CT_DT_M,Container import dwell time at port,days (median),False,2023,4.7
+OMN,Oman,CT_DT_M,Container import dwell time at port,days (median),False,2024,5.5
+PAK,Pakistan,CT_DT_M,Container import dwell time at port,days (median),False,2023,7.7
+PAK,Pakistan,CT_DT_M,Container import dwell time at port,days (median),False,2024,6.1
+PAN,Panama,CT_DT_M,Container import dwell time at port,days (median),False,2023,4.8
+PAN,Panama,CT_DT_M,Container import dwell time at port,days (median),False,2024,4.9
+PER,Peru,CT_DT_M,Container import dwell time at port,days (median),False,2023,1.5
+PER,Peru,CT_DT_M,Container import dwell time at port,days (median),False,2024,1.7
+PHL,Philippines,CT_DT_M,Container import dwell time at port,days (median),False,2023,5.5
+PHL,Philippines,CT_DT_M,Container import dwell time at port,days (median),False,2024,5.2
+PNG,Papua New Guinea,CT_DT_M,Container import dwell time at port,days (median),False,2023,3.4
+PNG,Papua New Guinea,CT_DT_M,Container import dwell time at port,days (median),False,2024,2.9
+POL,Poland,CT_DT_M,Container import dwell time at port,days (median),False,2023,4.3
+POL,Poland,CT_DT_M,Container import dwell time at port,days (median),False,2024,4.0
+PRI,Puerto Rico,CT_DT_M,Container import dwell time at port,days (median),False,2023,5.0
+PRI,Puerto Rico,CT_DT_M,Container import dwell time at port,days (median),False,2024,5.3
+PRT,Portugal,CT_DT_M,Container import dwell time at port,days (median),False,2023,3.5
+PRT,Portugal,CT_DT_M,Container import dwell time at port,days (median),False,2024,3.2
+PYF,French Polynesia,CT_DT_M,Container import dwell time at port,days (median),False,2023,4.2
+PYF,French Polynesia,CT_DT_M,Container import dwell time at port,days (median),False,2024,4.6
+QAT,Qatar,CT_DT_M,Container import dwell time at port,days (median),False,2023,2.5
+QAT,Qatar,CT_DT_M,Container import dwell time at port,days (median),False,2024,2.5
+REU,Reunion,CT_DT_M,Container import dwell time at port,days (median),False,2023,4.0
+REU,Reunion,CT_DT_M,Container import dwell time at port,days (median),False,2024,3.8
+ROU,Romania,CT_DT_M,Container import dwell time at port,days (median),False,2023,4.2
+ROU,Romania,CT_DT_M,Container import dwell time at port,days (median),False,2024,4.8
+SAS,South Asia,CT_DT_M,Container import dwell time at port,days (median),False,2023,5.1
+SAS,South Asia,CT_DT_M,Container import dwell time at port,days (median),False,2024,4.9
+SAU,Saudi Arabia,CT_DT_M,Container import dwell time at port,days (median),False,2023,2.6
+SAU,Saudi Arabia,CT_DT_M,Container import dwell time at port,days (median),False,2024,3.3
+SDN,Sudan,CT_DT_M,Container import dwell time at port,days (median),False,2023,22.0
+SDN,Sudan,CT_DT_M,Container import dwell time at port,days (median),False,2024,18.1
+SEN,Senegal,CT_DT_M,Container import dwell time at port,days (median),False,2023,8.9
+SEN,Senegal,CT_DT_M,Container import dwell time at port,days (median),False,2024,8.1
+SGP,Singapore,CT_DT_M,Container import dwell time at port,days (median),False,2023,1.1
+SGP,Singapore,CT_DT_M,Container import dwell time at port,days (median),False,2024,1.2
+SLB,Solomon Islands,CT_DT_M,Container import dwell time at port,days (median),False,2023,3.8
+SLB,Solomon Islands,CT_DT_M,Container import dwell time at port,days (median),False,2024,3.0
+SLE,Sierra Leone,CT_DT_M,Container import dwell time at port,days (median),False,2023,5.9
+SLE,Sierra Leone,CT_DT_M,Container import dwell time at port,days (median),False,2024,4.9
+SLV,El Salvador,CT_DT_M,Container import dwell time at port,days (median),False,2023,5.7
+SLV,El Salvador,CT_DT_M,Container import dwell time at port,days (median),False,2024,5.2
+SOM,"Somalia, Federal Republic of",CT_DT_M,Container import dwell time at port,days (median),False,2023,6.3
+SOM,"Somalia, Federal Republic of",CT_DT_M,Container import dwell time at port,days (median),False,2024,7.1
+SSF,Sub-Saharan Africa,CT_DT_M,Container import dwell time at port,days (median),False,2023,8.0
+SSF,Sub-Saharan Africa,CT_DT_M,Container import dwell time at port,days (median),False,2024,7.7
+STP,São Tomé and Príncipe,CT_DT_M,Container import dwell time at port,days (median),False,2023,8.0
+STP,São Tomé and Príncipe,CT_DT_M,Container import dwell time at port,days (median),False,2024,10.0
+SUR,Suriname,CT_DT_M,Container import dwell time at port,days (median),False,2023,4.1
+SUR,Suriname,CT_DT_M,Container import dwell time at port,days (median),False,2024,3.9
+SVN,Slovenia,CT_DT_M,Container import dwell time at port,days (median),False,2023,3.5
+SVN,Slovenia,CT_DT_M,Container import dwell time at port,days (median),False,2024,3.6
+SWE,Sweden,CT_DT_M,Container import dwell time at port,days (median),False,2023,4.0
+SWE,Sweden,CT_DT_M,Container import dwell time at port,days (median),False,2024,4.1
+SXM,Sint Maarten (Dutch part),CT_DT_M,Container import dwell time at port,days (median),False,2023,2.6
+SXM,Sint Maarten (Dutch part),CT_DT_M,Container import dwell time at port,days (median),False,2024,2.3
+SYC,Seychelles,CT_DT_M,Container import dwell time at port,days (median),False,2023,8.0
+SYC,Seychelles,CT_DT_M,Container import dwell time at port,days (median),False,2024,8.8
+SYR,Syrian Arab Republic,CT_DT_M,Container import dwell time at port,days (median),False,2023,11.6
+SYR,Syrian Arab Republic,CT_DT_M,Container import dwell time at port,days (median),False,2024,12.8
+TGO,Togo,CT_DT_M,Container import dwell time at port,days (median),False,2023,8.8
+TGO,Togo,CT_DT_M,Container import dwell time at port,days (median),False,2024,9.8
+THA,Thailand,CT_DT_M,Container import dwell time at port,days (median),False,2023,3.0
+THA,Thailand,CT_DT_M,Container import dwell time at port,days (median),False,2024,2.9
+TLS,Timor-Leste,CT_DT_M,Container import dwell time at port,days (median),False,2023,3.3
+TLS,Timor-Leste,CT_DT_M,Container import dwell time at port,days (median),False,2024,3.1
+TON,Tonga,CT_DT_M,Container import dwell time at port,days (median),False,2023,1.9
+TON,Tonga,CT_DT_M,Container import dwell time at port,days (median),False,2024,1.9
+TTO,Trinidad and Tobago,CT_DT_M,Container import dwell time at port,days (median),False,2023,6.9
+TTO,Trinidad and Tobago,CT_DT_M,Container import dwell time at port,days (median),False,2024,6.3
+TUN,Tunisia,CT_DT_M,Container import dwell time at port,days (median),False,2023,7.9
+TUN,Tunisia,CT_DT_M,Container import dwell time at port,days (median),False,2024,7.6
+TUR,Türkiye,CT_DT_M,Container import dwell time at port,days (median),False,2023,5.1
+TUR,Türkiye,CT_DT_M,Container import dwell time at port,days (median),False,2024,4.8
+TWN,"Taiwan, China",CT_DT_M,Container import dwell time at port,days (median),False,2023,3.8
+TWN,"Taiwan, China",CT_DT_M,Container import dwell time at port,days (median),False,2024,3.9
+TZA,Tanzania,CT_DT_M,Container import dwell time at port,days (median),False,2023,8.9
+TZA,Tanzania,CT_DT_M,Container import dwell time at port,days (median),False,2024,8.8
+UKR,Ukraine,CT_DT_M,Container import dwell time at port,days (median),False,2023,3.8
+UKR,Ukraine,CT_DT_M,Container import dwell time at port,days (median),False,2024,2.2
+UMC,Upper middle income,CT_DT_M,Container import dwell time at port,days (median),False,2023,4.9
+UMC,Upper middle income,CT_DT_M,Container import dwell time at port,days (median),False,2024,4.9
+URY,Uruguay,CT_DT_M,Container import dwell time at port,days (median),False,2023,1.7
+URY,Uruguay,CT_DT_M,Container import dwell time at port,days (median),False,2024,1.5
+USA,United States,CT_DT_M,Container import dwell time at port,days (median),False,2023,3.1
+USA,United States,CT_DT_M,Container import dwell time at port,days (median),False,2024,3.4
+VCT,St. Vincent and the Grenadines,CT_DT_M,Container import dwell time at port,days (median),False,2023,3.0
+VCT,St. Vincent and the Grenadines,CT_DT_M,Container import dwell time at port,days (median),False,2024,3.3
+VEN,"Venezuela, RB",CT_DT_M,Container import dwell time at port,days (median),False,2023,4.1
+VEN,"Venezuela, RB",CT_DT_M,Container import dwell time at port,days (median),False,2024,3.8
+VGB,British Virgin Islands,CT_DT_M,Container import dwell time at port,days (median),False,2023,2.4
+VGB,British Virgin Islands,CT_DT_M,Container import dwell time at port,days (median),False,2024,2.2
+VIR,Virgin Islands (U.S.),CT_DT_M,Container import dwell time at port,days (median),False,2023,6.8
+VIR,Virgin Islands (U.S.),CT_DT_M,Container import dwell time at port,days (median),False,2024,5.1
+VNM,Vietnam,CT_DT_M,Container import dwell time at port,days (median),False,2023,3.9
+VNM,Vietnam,CT_DT_M,Container import dwell time at port,days (median),False,2024,3.6
+VUT,Vanuatu,CT_DT_M,Container import dwell time at port,days (median),False,2023,6.9
+VUT,Vanuatu,CT_DT_M,Container import dwell time at port,days (median),False,2024,7.0
+WLF,Wallis-et-Futuna (Fr.),CT_DT_M,Container import dwell time at port,days (median),False,2023,2.7
+WLF,Wallis-et-Futuna (Fr.),CT_DT_M,Container import dwell time at port,days (median),False,2024,2.7
+WSM,Samoa,CT_DT_M,Container import dwell time at port,days (median),False,2023,3.2
+WSM,Samoa,CT_DT_M,Container import dwell time at port,days (median),False,2024,3.8
+YEM,"Yemen, Rep.",CT_DT_M,Container import dwell time at port,days (median),False,2023,7.0
+YEM,"Yemen, Rep.",CT_DT_M,Container import dwell time at port,days (median),False,2024,7.4
+ZAF,South Africa,CT_DT_M,Container import dwell time at port,days (median),False,2023,2.0
+ZAF,South Africa,CT_DT_M,Container import dwell time at port,days (median),False,2024,2.2
+ABW,Aruba,CT_MC,Maritime connectivity,partner economies,True,2023,9.0
+ABW,Aruba,CT_MC,Maritime connectivity,partner economies,True,2024,12.0
+AGO,Angola,CT_MC,Maritime connectivity,partner economies,True,2023,22.0
+AGO,Angola,CT_MC,Maritime connectivity,partner economies,True,2024,28.0
+ALB,Albania,CT_MC,Maritime connectivity,partner economies,True,2023,6.0
+ALB,Albania,CT_MC,Maritime connectivity,partner economies,True,2024,5.0
+ARE,United Arab Emirates,CT_MC,Maritime connectivity,partner economies,True,2023,60.0
+ARE,United Arab Emirates,CT_MC,Maritime connectivity,partner economies,True,2024,61.0
+ARG,Argentina,CT_MC,Maritime connectivity,partner economies,True,2023,22.0
+ARG,Argentina,CT_MC,Maritime connectivity,partner economies,True,2024,23.0
+ASM,American Samoa,CT_MC,Maritime connectivity,partner economies,True,2023,18.0
+ASM,American Samoa,CT_MC,Maritime connectivity,partner economies,True,2024,17.0
+ATG,Antigua and Barbuda,CT_MC,Maritime connectivity,partner economies,True,2023,22.0
+ATG,Antigua and Barbuda,CT_MC,Maritime connectivity,partner economies,True,2024,23.0
+AUS,Australia,CT_MC,Maritime connectivity,partner economies,True,2023,43.0
+AUS,Australia,CT_MC,Maritime connectivity,partner economies,True,2024,41.0
+BEL,Belgium,CT_MC,Maritime connectivity,partner economies,True,2023,90.0
+BEL,Belgium,CT_MC,Maritime connectivity,partner economies,True,2024,88.0
+BEN,Benin,CT_MC,Maritime connectivity,partner economies,True,2023,27.0
+BEN,Benin,CT_MC,Maritime connectivity,partner economies,True,2024,25.0
+BGD,Bangladesh,CT_MC,Maritime connectivity,partner economies,True,2023,19.0
+BGD,Bangladesh,CT_MC,Maritime connectivity,partner economies,True,2024,13.0
+BGR,Bulgaria,CT_MC,Maritime connectivity,partner economies,True,2023,10.0
+BGR,Bulgaria,CT_MC,Maritime connectivity,partner economies,True,2024,12.0
+BHR,Bahrain,CT_MC,Maritime connectivity,partner economies,True,2023,13.0
+BHR,Bahrain,CT_MC,Maritime connectivity,partner economies,True,2024,14.0
+BHS,"Bahamas, The",CT_MC,Maritime connectivity,partner economies,True,2023,40.0
+BHS,"Bahamas, The",CT_MC,Maritime connectivity,partner economies,True,2024,44.0
+BLZ,Belize,CT_MC,Maritime connectivity,partner economies,True,2023,9.0
+BLZ,Belize,CT_MC,Maritime connectivity,partner economies,True,2024,9.0
+BMU,Bermuda,CT_MC,Maritime connectivity,partner economies,True,2023,1.0
+BMU,Bermuda,CT_MC,Maritime connectivity,partner economies,True,2024,1.0
+BRA,Brazil,CT_MC,Maritime connectivity,partner economies,True,2023,42.0
+BRA,Brazil,CT_MC,Maritime connectivity,partner economies,True,2024,43.0
+BRB,Barbados,CT_MC,Maritime connectivity,partner economies,True,2023,23.0
+BRB,Barbados,CT_MC,Maritime connectivity,partner economies,True,2024,25.0
+BRN,Brunei Darussalam,CT_MC,Maritime connectivity,partner economies,True,2023,9.0
+BRN,Brunei Darussalam,CT_MC,Maritime connectivity,partner economies,True,2024,10.0
+CAN,Canada,CT_MC,Maritime connectivity,partner economies,True,2023,46.0
+CAN,Canada,CT_MC,Maritime connectivity,partner economies,True,2024,46.0
+CHL,Chile,CT_MC,Maritime connectivity,partner economies,True,2023,22.0
+CHL,Chile,CT_MC,Maritime connectivity,partner economies,True,2024,22.0
+CHN,China,CT_MC,Maritime connectivity,partner economies,True,2023,92.0
+CHN,China,CT_MC,Maritime connectivity,partner economies,True,2024,94.0
+CIV,Côte d’Ivoire,CT_MC,Maritime connectivity,partner economies,True,2023,32.0
+CIV,Côte d’Ivoire,CT_MC,Maritime connectivity,partner economies,True,2024,34.0
+CMR,Cameroon,CT_MC,Maritime connectivity,partner economies,True,2023,27.0
+CMR,Cameroon,CT_MC,Maritime connectivity,partner economies,True,2024,27.0
+COD,"Congo, Dem. Rep.",CT_MC,Maritime connectivity,partner economies,True,2023,7.0
+COD,"Congo, Dem. Rep.",CT_MC,Maritime connectivity,partner economies,True,2024,7.0
+COG,"Congo, Rep.",CT_MC,Maritime connectivity,partner economies,True,2023,27.0
+COG,"Congo, Rep.",CT_MC,Maritime connectivity,partner economies,True,2024,28.0
+COL,Colombia,CT_MC,Maritime connectivity,partner economies,True,2023,57.0
+COL,Colombia,CT_MC,Maritime connectivity,partner economies,True,2024,56.0
+COM,Comoros,CT_MC,Maritime connectivity,partner economies,True,2023,9.0
+COM,Comoros,CT_MC,Maritime connectivity,partner economies,True,2024,9.0
+CPV,Cabo Verde,CT_MC,Maritime connectivity,partner economies,True,2023,4.0
+CPV,Cabo Verde,CT_MC,Maritime connectivity,partner economies,True,2024,4.0
+CRI,Costa Rica,CT_MC,Maritime connectivity,partner economies,True,2023,32.0
+CRI,Costa Rica,CT_MC,Maritime connectivity,partner economies,True,2024,35.0
+CUB,Cuba,CT_MC,Maritime connectivity,partner economies,True,2023,12.0
+CUB,Cuba,CT_MC,Maritime connectivity,partner economies,True,2024,11.0
+CUW,Curaçao,CT_MC,Maritime connectivity,partner economies,True,2023,17.0
+CUW,Curaçao,CT_MC,Maritime connectivity,partner economies,True,2024,18.0
+CYM,Cayman Islands,CT_MC,Maritime connectivity,partner economies,True,2023,3.0
+CYM,Cayman Islands,CT_MC,Maritime connectivity,partner economies,True,2024,3.0
+CYP,Cyprus,CT_MC,Maritime connectivity,partner economies,True,2023,21.0
+CYP,Cyprus,CT_MC,Maritime connectivity,partner economies,True,2024,16.0
+DEU,Germany,CT_MC,Maritime connectivity,partner economies,True,2023,72.0
+DEU,Germany,CT_MC,Maritime connectivity,partner economies,True,2024,70.0
+DJI,Djibouti,CT_MC,Maritime connectivity,partner economies,True,2023,32.0
+DJI,Djibouti,CT_MC,Maritime connectivity,partner economies,True,2024,22.0
+DMA,Dominica,CT_MC,Maritime connectivity,partner economies,True,2023,19.0
+DMA,Dominica,CT_MC,Maritime connectivity,partner economies,True,2024,20.0
+DNK,Denmark,CT_MC,Maritime connectivity,partner economies,True,2023,21.0
+DNK,Denmark,CT_MC,Maritime connectivity,partner economies,True,2024,18.0
+DOM,Dominican Republic,CT_MC,Maritime connectivity,partner economies,True,2023,50.0
+DOM,Dominican Republic,CT_MC,Maritime connectivity,partner economies,True,2024,47.0
+DZA,Algeria,CT_MC,Maritime connectivity,partner economies,True,2023,19.0
+DZA,Algeria,CT_MC,Maritime connectivity,partner economies,True,2024,16.0
+EAS,East Asia & Pacific,CT_MC,Maritime connectivity,partner economies,True,2023,30.5
+EAS,East Asia & Pacific,CT_MC,Maritime connectivity,partner economies,True,2024,30.3
+ECS,Europe & Central Asia,CT_MC,Maritime connectivity,partner economies,True,2023,34.3
+ECS,Europe & Central Asia,CT_MC,Maritime connectivity,partner economies,True,2024,33.8
+ECU,Ecuador,CT_MC,Maritime connectivity,partner economies,True,2023,33.0
+ECU,Ecuador,CT_MC,Maritime connectivity,partner economies,True,2024,36.0
+EGY,"Egypt, Arab Rep.",CT_MC,Maritime connectivity,partner economies,True,2023,52.0
+EGY,"Egypt, Arab Rep.",CT_MC,Maritime connectivity,partner economies,True,2024,55.0
+ERI,Eritrea,CT_MC,Maritime connectivity,partner economies,True,2023,3.0
+ERI,Eritrea,CT_MC,Maritime connectivity,partner economies,True,2024,4.0
+ESP,Spain,CT_MC,Maritime connectivity,partner economies,True,2023,95.0
+ESP,Spain,CT_MC,Maritime connectivity,partner economies,True,2024,95.0
+EST,Estonia,CT_MC,Maritime connectivity,partner economies,True,2023,12.0
+EST,Estonia,CT_MC,Maritime connectivity,partner economies,True,2024,11.0
+FIN,Finland,CT_MC,Maritime connectivity,partner economies,True,2023,16.0
+FIN,Finland,CT_MC,Maritime connectivity,partner economies,True,2024,16.0
+FJI,Fiji,CT_MC,Maritime connectivity,partner economies,True,2023,25.0
+FJI,Fiji,CT_MC,Maritime connectivity,partner economies,True,2024,24.0
+FRA,France,CT_MC,Maritime connectivity,partner economies,True,2023,82.0
+FRA,France,CT_MC,Maritime connectivity,partner economies,True,2024,83.0
+FRO,Faroe Islands,CT_MC,Maritime connectivity,partner economies,True,2023,8.0
+FRO,Faroe Islands,CT_MC,Maritime connectivity,partner economies,True,2024,8.0
+FSM,"Micronesia, Fed. Sts.",CT_MC,Maritime connectivity,partner economies,True,2023,12.0
+FSM,"Micronesia, Fed. Sts.",CT_MC,Maritime connectivity,partner economies,True,2024,12.0
+GAB,Gabon,CT_MC,Maritime connectivity,partner economies,True,2023,17.0
+GAB,Gabon,CT_MC,Maritime connectivity,partner economies,True,2024,18.0
+GBR,United Kingdom,CT_MC,Maritime connectivity,partner economies,True,2023,93.0
+GBR,United Kingdom,CT_MC,Maritime connectivity,partner economies,True,2024,93.0
+GEO,Georgia,CT_MC,Maritime connectivity,partner economies,True,2023,5.0
+GEO,Georgia,CT_MC,Maritime connectivity,partner economies,True,2024,11.0
+GHA,Ghana,CT_MC,Maritime connectivity,partner economies,True,2023,34.0
+GHA,Ghana,CT_MC,Maritime connectivity,partner economies,True,2024,37.0
+GIB,Gibraltar,CT_MC,Maritime connectivity,partner economies,True,2024,5.0
+GIN,Guinea,CT_MC,Maritime connectivity,partner economies,True,2023,13.0
+GIN,Guinea,CT_MC,Maritime connectivity,partner economies,True,2024,16.0
+GLP,Guadeloupe,CT_MC,Maritime connectivity,partner economies,True,2023,28.0
+GLP,Guadeloupe,CT_MC,Maritime connectivity,partner economies,True,2024,28.0
+GMB,"Gambia, The",CT_MC,Maritime connectivity,partner economies,True,2023,7.0
+GMB,"Gambia, The",CT_MC,Maritime connectivity,partner economies,True,2024,5.0
+GNB,Guinea-Bissau,CT_MC,Maritime connectivity,partner economies,True,2023,7.0
+GNB,Guinea-Bissau,CT_MC,Maritime connectivity,partner economies,True,2024,8.0
+GNQ,Equatorial Guinea,CT_MC,Maritime connectivity,partner economies,True,2023,19.0
+GNQ,Equatorial Guinea,CT_MC,Maritime connectivity,partner economies,True,2024,19.0
+GRC,Greece,CT_MC,Maritime connectivity,partner economies,True,2023,47.0
+GRC,Greece,CT_MC,Maritime connectivity,partner economies,True,2024,48.0
+GRD,Grenada,CT_MC,Maritime connectivity,partner economies,True,2023,20.0
+GRD,Grenada,CT_MC,Maritime connectivity,partner economies,True,2024,19.0
+GRL,Greenland,CT_MC,Maritime connectivity,partner economies,True,2023,4.0
+GRL,Greenland,CT_MC,Maritime connectivity,partner economies,True,2024,4.0
+GTM,Guatemala,CT_MC,Maritime connectivity,partner economies,True,2023,20.0
+GTM,Guatemala,CT_MC,Maritime connectivity,partner economies,True,2024,22.0
+GUF,French Guiana,CT_MC,Maritime connectivity,partner economies,True,2023,11.0
+GUF,French Guiana,CT_MC,Maritime connectivity,partner economies,True,2024,16.0
+GUM,Guam,CT_MC,Maritime connectivity,partner economies,True,2023,10.0
+GUM,Guam,CT_MC,Maritime connectivity,partner economies,True,2024,10.0
+GUY,Guyana,CT_MC,Maritime connectivity,partner economies,True,2023,20.0
+GUY,Guyana,CT_MC,Maritime connectivity,partner economies,True,2024,19.0
+HIC,High income,CT_MC,Maritime connectivity,partner economies,True,2023,33.8
+HIC,High income,CT_MC,Maritime connectivity,partner economies,True,2024,33.3
+HKG,"Hong Kong SAR, China",CT_MC,Maritime connectivity,partner economies,True,2023,60.0
+HKG,"Hong Kong SAR, China",CT_MC,Maritime connectivity,partner economies,True,2024,62.0
+HND,Honduras,CT_MC,Maritime connectivity,partner economies,True,2023,15.0
+HND,Honduras,CT_MC,Maritime connectivity,partner economies,True,2024,17.0
+HRV,Croatia,CT_MC,Maritime connectivity,partner economies,True,2023,15.0
+HRV,Croatia,CT_MC,Maritime connectivity,partner economies,True,2024,16.0
+HTI,Haiti,CT_MC,Maritime connectivity,partner economies,True,2023,11.0
+HTI,Haiti,CT_MC,Maritime connectivity,partner economies,True,2024,13.0
+IDN,Indonesia,CT_MC,Maritime connectivity,partner economies,True,2023,32.0
+IDN,Indonesia,CT_MC,Maritime connectivity,partner economies,True,2024,28.0
+IND,India,CT_MC,Maritime connectivity,partner economies,True,2023,68.0
+IND,India,CT_MC,Maritime connectivity,partner economies,True,2024,64.0
+IRL,Ireland,CT_MC,Maritime connectivity,partner economies,True,2023,19.0
+IRL,Ireland,CT_MC,Maritime connectivity,partner economies,True,2024,17.0
+IRN,"Iran, Islamic Rep.",CT_MC,Maritime connectivity,partner economies,True,2023,11.0
+IRN,"Iran, Islamic Rep.",CT_MC,Maritime connectivity,partner economies,True,2024,12.0
+IRQ,Iraq,CT_MC,Maritime connectivity,partner economies,True,2023,19.0
+IRQ,Iraq,CT_MC,Maritime connectivity,partner economies,True,2024,20.0
+ISL,Iceland,CT_MC,Maritime connectivity,partner economies,True,2023,10.0
+ISL,Iceland,CT_MC,Maritime connectivity,partner economies,True,2024,10.0
+ISR,Israel,CT_MC,Maritime connectivity,partner economies,True,2023,37.0
+ISR,Israel,CT_MC,Maritime connectivity,partner economies,True,2024,27.0
+ITA,Italy,CT_MC,Maritime connectivity,partner economies,True,2023,77.0
+ITA,Italy,CT_MC,Maritime connectivity,partner economies,True,2024,76.0
+JAM,Jamaica,CT_MC,Maritime connectivity,partner economies,True,2023,53.0
+JAM,Jamaica,CT_MC,Maritime connectivity,partner economies,True,2024,52.0
+JOR,Jordan,CT_MC,Maritime connectivity,partner economies,True,2023,24.0
+JOR,Jordan,CT_MC,Maritime connectivity,partner economies,True,2024,23.0
+JPN,Japan,CT_MC,Maritime connectivity,partner economies,True,2023,46.0
+JPN,Japan,CT_MC,Maritime connectivity,partner economies,True,2024,48.0
+KEN,Kenya,CT_MC,Maritime connectivity,partner economies,True,2023,20.0
+KEN,Kenya,CT_MC,Maritime connectivity,partner economies,True,2024,23.0
+KHM,Cambodia,CT_MC,Maritime connectivity,partner economies,True,2023,11.0
+KHM,Cambodia,CT_MC,Maritime connectivity,partner economies,True,2024,11.0
+KIR,Kiribati,CT_MC,Maritime connectivity,partner economies,True,2023,13.0
+KIR,Kiribati,CT_MC,Maritime connectivity,partner economies,True,2024,13.0
+KNA,St. Kitts and Nevis,CT_MC,Maritime connectivity,partner economies,True,2023,13.0
+KNA,St. Kitts and Nevis,CT_MC,Maritime connectivity,partner economies,True,2024,6.0
+KOR,"Korea, Rep.",CT_MC,Maritime connectivity,partner economies,True,2023,83.0
+KOR,"Korea, Rep.",CT_MC,Maritime connectivity,partner economies,True,2024,82.0
+KWT,Kuwait,CT_MC,Maritime connectivity,partner economies,True,2023,11.0
+KWT,Kuwait,CT_MC,Maritime connectivity,partner economies,True,2024,10.0
+LBN,Lebanon,CT_MC,Maritime connectivity,partner economies,True,2023,29.0
+LBN,Lebanon,CT_MC,Maritime connectivity,partner economies,True,2024,31.0
+LBR,Liberia,CT_MC,Maritime connectivity,partner economies,True,2023,9.0
+LBR,Liberia,CT_MC,Maritime connectivity,partner economies,True,2024,11.0
+LBY,Libya,CT_MC,Maritime connectivity,partner economies,True,2023,24.0
+LBY,Libya,CT_MC,Maritime connectivity,partner economies,True,2024,27.0
+LCA,St. Lucia,CT_MC,Maritime connectivity,partner economies,True,2023,20.0
+LCA,St. Lucia,CT_MC,Maritime connectivity,partner economies,True,2024,23.0
+LCN,Latin America & Caribbean,CT_MC,Maritime connectivity,partner economies,True,2023,24.1
+LCN,Latin America & Caribbean,CT_MC,Maritime connectivity,partner economies,True,2024,24.8
+LIC,Low income,CT_MC,Maritime connectivity,partner economies,True,2023,11.8
+LIC,Low income,CT_MC,Maritime connectivity,partner economies,True,2024,13.7
+LKA,Sri Lanka,CT_MC,Maritime connectivity,partner economies,True,2023,61.0
+LKA,Sri Lanka,CT_MC,Maritime connectivity,partner economies,True,2024,63.0
+LMC,Lower middle income,CT_MC,Maritime connectivity,partner economies,True,2023,25.2
+LMC,Lower middle income,CT_MC,Maritime connectivity,partner economies,True,2024,25.9
+LTU,Lithuania,CT_MC,Maritime connectivity,partner economies,True,2023,23.0
+LTU,Lithuania,CT_MC,Maritime connectivity,partner economies,True,2024,25.0
+LVA,Latvia,CT_MC,Maritime connectivity,partner economies,True,2023,12.0
+LVA,Latvia,CT_MC,Maritime connectivity,partner economies,True,2024,11.0
+MAR,Morocco,CT_MC,Maritime connectivity,partner economies,True,2023,71.0
+MAR,Morocco,CT_MC,Maritime connectivity,partner economies,True,2024,82.0
+MDG,Madagascar,CT_MC,Maritime connectivity,partner economies,True,2023,9.0
+MDG,Madagascar,CT_MC,Maritime connectivity,partner economies,True,2024,12.0
+MDV,Maldives,CT_MC,Maritime connectivity,partner economies,True,2023,6.0
+MDV,Maldives,CT_MC,Maritime connectivity,partner economies,True,2024,6.0
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",CT_MC,Maritime connectivity,partner economies,True,2023,31.0
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",CT_MC,Maritime connectivity,partner economies,True,2024,30.7
+MEX,Mexico,CT_MC,Maritime connectivity,partner economies,True,2023,53.0
+MEX,Mexico,CT_MC,Maritime connectivity,partner economies,True,2024,52.0
+MHL,Marshall Islands,CT_MC,Maritime connectivity,partner economies,True,2023,17.0
+MHL,Marshall Islands,CT_MC,Maritime connectivity,partner economies,True,2024,17.0
+MLT,Malta,CT_MC,Maritime connectivity,partner economies,True,2023,49.0
+MLT,Malta,CT_MC,Maritime connectivity,partner economies,True,2024,47.0
+MMR,Myanmar,CT_MC,Maritime connectivity,partner economies,True,2023,15.0
+MMR,Myanmar,CT_MC,Maritime connectivity,partner economies,True,2024,15.0
+MNE,Montenegro,CT_MC,Maritime connectivity,partner economies,True,2023,7.0
+MNE,Montenegro,CT_MC,Maritime connectivity,partner economies,True,2024,7.0
+MNP,Northern Mariana Islands,CT_MC,Maritime connectivity,partner economies,True,2023,8.0
+MNP,Northern Mariana Islands,CT_MC,Maritime connectivity,partner economies,True,2024,8.0
+MOZ,Mozambique,CT_MC,Maritime connectivity,partner economies,True,2023,26.0
+MOZ,Mozambique,CT_MC,Maritime connectivity,partner economies,True,2024,28.0
+MRT,Mauritania,CT_MC,Maritime connectivity,partner economies,True,2023,9.0
+MRT,Mauritania,CT_MC,Maritime connectivity,partner economies,True,2024,10.0
+MTQ,Martinique,CT_MC,Maritime connectivity,partner economies,True,2023,28.0
+MTQ,Martinique,CT_MC,Maritime connectivity,partner economies,True,2024,26.0
+MUS,Mauritius,CT_MC,Maritime connectivity,partner economies,True,2023,26.0
+MUS,Mauritius,CT_MC,Maritime connectivity,partner economies,True,2024,32.0
+MYS,Malaysia,CT_MC,Maritime connectivity,partner economies,True,2023,79.0
+MYS,Malaysia,CT_MC,Maritime connectivity,partner economies,True,2024,74.0
+MYT,Mayotte,CT_MC,Maritime connectivity,partner economies,True,2023,9.0
+MYT,Mayotte,CT_MC,Maritime connectivity,partner economies,True,2024,9.0
+NAC,North America,CT_MC,Maritime connectivity,partner economies,True,2023,48.7
+NAC,North America,CT_MC,Maritime connectivity,partner economies,True,2024,48.0
+NAM,Namibia,CT_MC,Maritime connectivity,partner economies,True,2023,19.0
+NAM,Namibia,CT_MC,Maritime connectivity,partner economies,True,2024,22.0
+NCL,New Caledonia,CT_MC,Maritime connectivity,partner economies,True,2023,28.0
+NCL,New Caledonia,CT_MC,Maritime connectivity,partner economies,True,2024,29.0
+NGA,Nigeria,CT_MC,Maritime connectivity,partner economies,True,2023,32.0
+NGA,Nigeria,CT_MC,Maritime connectivity,partner economies,True,2024,35.0
+NIC,Nicaragua,CT_MC,Maritime connectivity,partner economies,True,2023,8.0
+NIC,Nicaragua,CT_MC,Maritime connectivity,partner economies,True,2024,8.0
+NLD,Netherlands,CT_MC,Maritime connectivity,partner economies,True,2023,91.0
+NLD,Netherlands,CT_MC,Maritime connectivity,partner economies,True,2024,91.0
+NOR,Norway,CT_MC,Maritime connectivity,partner economies,True,2023,15.0
+NOR,Norway,CT_MC,Maritime connectivity,partner economies,True,2024,14.0
+NZL,New Zealand,CT_MC,Maritime connectivity,partner economies,True,2023,37.0
+NZL,New Zealand,CT_MC,Maritime connectivity,partner economies,True,2024,37.0
+OMN,Oman,CT_MC,Maritime connectivity,partner economies,True,2023,42.0
+OMN,Oman,CT_MC,Maritime connectivity,partner economies,True,2024,38.0
+PAK,Pakistan,CT_MC,Maritime connectivity,partner economies,True,2023,48.0
+PAK,Pakistan,CT_MC,Maritime connectivity,partner economies,True,2024,45.0
+PAN,Panama,CT_MC,Maritime connectivity,partner economies,True,2023,55.0
+PAN,Panama,CT_MC,Maritime connectivity,partner economies,True,2024,59.0
+PER,Peru,CT_MC,Maritime connectivity,partner economies,True,2023,36.0
+PER,Peru,CT_MC,Maritime connectivity,partner economies,True,2024,39.0
+PHL,Philippines,CT_MC,Maritime connectivity,partner economies,True,2023,18.0
+PHL,Philippines,CT_MC,Maritime connectivity,partner economies,True,2024,18.0
+PLW,Palau,CT_MC,Maritime connectivity,partner economies,True,2023,5.0
+PLW,Palau,CT_MC,Maritime connectivity,partner economies,True,2024,5.0
+PNG,Papua New Guinea,CT_MC,Maritime connectivity,partner economies,True,2023,19.0
+PNG,Papua New Guinea,CT_MC,Maritime connectivity,partner economies,True,2024,19.0
+POL,Poland,CT_MC,Maritime connectivity,partner economies,True,2023,30.0
+POL,Poland,CT_MC,Maritime connectivity,partner economies,True,2024,35.0
+PRI,Puerto Rico,CT_MC,Maritime connectivity,partner economies,True,2023,23.0
+PRI,Puerto Rico,CT_MC,Maritime connectivity,partner economies,True,2024,23.0
+PRT,Portugal,CT_MC,Maritime connectivity,partner economies,True,2023,56.0
+PRT,Portugal,CT_MC,Maritime connectivity,partner economies,True,2024,60.0
+PYF,French Polynesia,CT_MC,Maritime connectivity,partner economies,True,2023,20.0
+PYF,French Polynesia,CT_MC,Maritime connectivity,partner economies,True,2024,20.0
+QAT,Qatar,CT_MC,Maritime connectivity,partner economies,True,2023,25.0
+QAT,Qatar,CT_MC,Maritime connectivity,partner economies,True,2024,28.0
+REU,Reunion,CT_MC,Maritime connectivity,partner economies,True,2023,21.0
+REU,Reunion,CT_MC,Maritime connectivity,partner economies,True,2024,26.0
+ROU,Romania,CT_MC,Maritime connectivity,partner economies,True,2023,21.0
+ROU,Romania,CT_MC,Maritime connectivity,partner economies,True,2024,22.0
+RUS,Russian Federation,CT_MC,Maritime connectivity,partner economies,True,2023,34.0
+RUS,Russian Federation,CT_MC,Maritime connectivity,partner economies,True,2024,30.0
+SAS,South Asia,CT_MC,Maritime connectivity,partner economies,True,2023,38.5
+SAS,South Asia,CT_MC,Maritime connectivity,partner economies,True,2024,36.5
+SAU,Saudi Arabia,CT_MC,Maritime connectivity,partner economies,True,2023,58.0
+SAU,Saudi Arabia,CT_MC,Maritime connectivity,partner economies,True,2024,53.0
+SDN,Sudan,CT_MC,Maritime connectivity,partner economies,True,2023,6.0
+SDN,Sudan,CT_MC,Maritime connectivity,partner economies,True,2024,6.0
+SEN,Senegal,CT_MC,Maritime connectivity,partner economies,True,2023,25.0
+SEN,Senegal,CT_MC,Maritime connectivity,partner economies,True,2024,25.0
+SGP,Singapore,CT_MC,Maritime connectivity,partner economies,True,2023,85.0
+SGP,Singapore,CT_MC,Maritime connectivity,partner economies,True,2024,83.0
+SLB,Solomon Islands,CT_MC,Maritime connectivity,partner economies,True,2023,20.0
+SLB,Solomon Islands,CT_MC,Maritime connectivity,partner economies,True,2024,18.0
+SLE,Sierra Leone,CT_MC,Maritime connectivity,partner economies,True,2023,11.0
+SLE,Sierra Leone,CT_MC,Maritime connectivity,partner economies,True,2024,16.0
+SLV,El Salvador,CT_MC,Maritime connectivity,partner economies,True,2023,7.0
+SLV,El Salvador,CT_MC,Maritime connectivity,partner economies,True,2024,8.0
+SOM,"Somalia, Federal Republic of",CT_MC,Maritime connectivity,partner economies,True,2023,18.0
+SOM,"Somalia, Federal Republic of",CT_MC,Maritime connectivity,partner economies,True,2024,21.0
+SSF,Sub-Saharan Africa,CT_MC,Maritime connectivity,partner economies,True,2023,18.6
+SSF,Sub-Saharan Africa,CT_MC,Maritime connectivity,partner economies,True,2024,20.2
+SUR,Suriname,CT_MC,Maritime connectivity,partner economies,True,2023,22.0
+SUR,Suriname,CT_MC,Maritime connectivity,partner economies,True,2024,23.0
+SVN,Slovenia,CT_MC,Maritime connectivity,partner economies,True,2023,20.0
+SVN,Slovenia,CT_MC,Maritime connectivity,partner economies,True,2024,19.0
+SWE,Sweden,CT_MC,Maritime connectivity,partner economies,True,2023,25.0
+SWE,Sweden,CT_MC,Maritime connectivity,partner economies,True,2024,30.0
+SXM,Sint Maarten (Dutch part),CT_MC,Maritime connectivity,partner economies,True,2023,24.0
+SXM,Sint Maarten (Dutch part),CT_MC,Maritime connectivity,partner economies,True,2024,25.0
+SYC,Seychelles,CT_MC,Maritime connectivity,partner economies,True,2023,16.0
+SYC,Seychelles,CT_MC,Maritime connectivity,partner economies,True,2024,17.0
+SYR,Syrian Arab Republic,CT_MC,Maritime connectivity,partner economies,True,2023,12.0
+SYR,Syrian Arab Republic,CT_MC,Maritime connectivity,partner economies,True,2024,15.0
+TGO,Togo,CT_MC,Maritime connectivity,partner economies,True,2023,33.0
+TGO,Togo,CT_MC,Maritime connectivity,partner economies,True,2024,35.0
+THA,Thailand,CT_MC,Maritime connectivity,partner economies,True,2023,39.0
+THA,Thailand,CT_MC,Maritime connectivity,partner economies,True,2024,38.0
+TLS,Timor-Leste,CT_MC,Maritime connectivity,partner economies,True,2023,4.0
+TLS,Timor-Leste,CT_MC,Maritime connectivity,partner economies,True,2024,4.0
+TON,Tonga,CT_MC,Maritime connectivity,partner economies,True,2023,17.0
+TON,Tonga,CT_MC,Maritime connectivity,partner economies,True,2024,17.0
+TTO,Trinidad and Tobago,CT_MC,Maritime connectivity,partner economies,True,2023,29.0
+TTO,Trinidad and Tobago,CT_MC,Maritime connectivity,partner economies,True,2024,29.0
+TUN,Tunisia,CT_MC,Maritime connectivity,partner economies,True,2023,8.0
+TUN,Tunisia,CT_MC,Maritime connectivity,partner economies,True,2024,8.0
+TUR,Türkiye,CT_MC,Maritime connectivity,partner economies,True,2023,58.0
+TUR,Türkiye,CT_MC,Maritime connectivity,partner economies,True,2024,64.0
+TUV,Tuvalu,CT_MC,Maritime connectivity,partner economies,True,2023,3.0
+TUV,Tuvalu,CT_MC,Maritime connectivity,partner economies,True,2024,3.0
+TWN,"Taiwan, China",CT_MC,Maritime connectivity,partner economies,True,2023,62.0
+TWN,"Taiwan, China",CT_MC,Maritime connectivity,partner economies,True,2024,61.0
+TZA,Tanzania,CT_MC,Maritime connectivity,partner economies,True,2023,21.0
+TZA,Tanzania,CT_MC,Maritime connectivity,partner economies,True,2024,21.0
+UKR,Ukraine,CT_MC,Maritime connectivity,partner economies,True,2023,2.0
+UKR,Ukraine,CT_MC,Maritime connectivity,partner economies,True,2024,4.0
+UMC,Upper middle income,CT_MC,Maritime connectivity,partner economies,True,2023,26.4
+UMC,Upper middle income,CT_MC,Maritime connectivity,partner economies,True,2024,26.9
+URY,Uruguay,CT_MC,Maritime connectivity,partner economies,True,2023,23.0
+URY,Uruguay,CT_MC,Maritime connectivity,partner economies,True,2024,24.0
+USA,United States,CT_MC,Maritime connectivity,partner economies,True,2023,99.0
+USA,United States,CT_MC,Maritime connectivity,partner economies,True,2024,97.0
+VCT,St. Vincent and the Grenadines,CT_MC,Maritime connectivity,partner economies,True,2023,19.0
+VCT,St. Vincent and the Grenadines,CT_MC,Maritime connectivity,partner economies,True,2024,18.0
+VEN,"Venezuela, RB",CT_MC,Maritime connectivity,partner economies,True,2023,15.0
+VEN,"Venezuela, RB",CT_MC,Maritime connectivity,partner economies,True,2024,17.0
+VGB,British Virgin Islands,CT_MC,Maritime connectivity,partner economies,True,2023,6.0
+VGB,British Virgin Islands,CT_MC,Maritime connectivity,partner economies,True,2024,6.0
+VIR,Virgin Islands (U.S.),CT_MC,Maritime connectivity,partner economies,True,2023,13.0
+VIR,Virgin Islands (U.S.),CT_MC,Maritime connectivity,partner economies,True,2024,13.0
+VNM,Vietnam,CT_MC,Maritime connectivity,partner economies,True,2023,41.0
+VNM,Vietnam,CT_MC,Maritime connectivity,partner economies,True,2024,48.0
+VUT,Vanuatu,CT_MC,Maritime connectivity,partner economies,True,2023,16.0
+VUT,Vanuatu,CT_MC,Maritime connectivity,partner economies,True,2024,17.0
+WLF,Wallis-et-Futuna (Fr.),CT_MC,Maritime connectivity,partner economies,True,2023,5.0
+WLF,Wallis-et-Futuna (Fr.),CT_MC,Maritime connectivity,partner economies,True,2024,5.0
+WSM,Samoa,CT_MC,Maritime connectivity,partner economies,True,2023,19.0
+WSM,Samoa,CT_MC,Maritime connectivity,partner economies,True,2024,18.0
+YEM,"Yemen, Rep.",CT_MC,Maritime connectivity,partner economies,True,2023,6.0
+YEM,"Yemen, Rep.",CT_MC,Maritime connectivity,partner economies,True,2024,10.0
+ZAF,South Africa,CT_MC,Maritime connectivity,partner economies,True,2023,41.0
+ZAF,South Africa,CT_MC,Maritime connectivity,partner economies,True,2024,42.0
+ABW,Aruba,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,33.5
+ABW,Aruba,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,34.5
+AFG,Afghanistan,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,25.5
+AFG,Afghanistan,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,26.0
+AGO,Angola,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,54.0
+AGO,Angola,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,44.5
+AIA,Anguilla,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,7.0
+AIA,Anguilla,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,7.0
+ALB,Albania,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,48.5
+ALB,Albania,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,61.0
+ARE,United Arab Emirates,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,146.5
+ARE,United Arab Emirates,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,144.0
+ARG,Argentina,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,87.5
+ARG,Argentina,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,84.0
+ARM,Armenia,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,78.5
+ARM,Armenia,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,76.0
+ATG,Antigua and Barbuda,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,19.5
+ATG,Antigua and Barbuda,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,23.5
+AUS,Australia,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,118.0
+AUS,Australia,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,119.0
+AUT,Austria,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,143.0
+AUT,Austria,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,139.5
+AZE,Azerbaijan,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,78.0
+AZE,Azerbaijan,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,83.0
+BDI,Burundi,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,26.5
+BDI,Burundi,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,26.5
+BEL,Belgium,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,149.5
+BEL,Belgium,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,153.0
+BES,Bonaire (Neth.),PC_B2B,Postal connectivity (B2B),partner economies,True,2023,6.0
+BES,Bonaire (Neth.),PC_B2B,Postal connectivity (B2B),partner economies,True,2024,5.5
+BGD,Bangladesh,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,50.5
+BGD,Bangladesh,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,55.5
+BGR,Bulgaria,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,87.5
+BGR,Bulgaria,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,92.0
+BHR,Bahrain,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,62.5
+BHR,Bahrain,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,66.5
+BHS,"Bahamas, The",PC_B2B,Postal connectivity (B2B),partner economies,True,2023,18.5
+BHS,"Bahamas, The",PC_B2B,Postal connectivity (B2B),partner economies,True,2024,19.0
+BIH,Bosnia and Herzegovina,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,51.0
+BIH,Bosnia and Herzegovina,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,56.0
+BLR,Belarus,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,80.0
+BLR,Belarus,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,91.5
+BLZ,Belize,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,26.5
+BLZ,Belize,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,26.5
+BMU,Bermuda,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,29.0
+BMU,Bermuda,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,26.5
+BOL,Bolivia,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,19.5
+BOL,Bolivia,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,23.5
+BRA,Brazil,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,112.0
+BRA,Brazil,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,116.5
+BRB,Barbados,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,32.5
+BRB,Barbados,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,37.0
+BRN,Brunei Darussalam,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,28.0
+BRN,Brunei Darussalam,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,31.0
+BTN,Bhutan,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,17.5
+BTN,Bhutan,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,18.0
+BWA,Botswana,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,30.0
+BWA,Botswana,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,30.0
+CAF,Central African Republic,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,9.5
+CAF,Central African Republic,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,10.0
+CAN,Canada,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,152.0
+CAN,Canada,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,153.0
+CHE,Switzerland,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,168.5
+CHE,Switzerland,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,171.0
+CHL,Chile,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,59.5
+CHL,Chile,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,58.5
+CHN,China,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,133.0
+CHN,China,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,145.0
+CIV,Côte d’Ivoire,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,44.5
+CIV,Côte d’Ivoire,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,45.0
+CMR,Cameroon,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,85.0
+CMR,Cameroon,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,79.0
+COD,"Congo, Dem. Rep.",PC_B2B,Postal connectivity (B2B),partner economies,True,2023,58.5
+COD,"Congo, Dem. Rep.",PC_B2B,Postal connectivity (B2B),partner economies,True,2024,55.0
+COG,"Congo, Rep.",PC_B2B,Postal connectivity (B2B),partner economies,True,2023,30.0
+COG,"Congo, Rep.",PC_B2B,Postal connectivity (B2B),partner economies,True,2024,24.5
+COK,Cook Islands,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,5.0
+COK,Cook Islands,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,4.5
+COL,Colombia,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,72.5
+COL,Colombia,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,72.0
+COM,Comoros,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,4.5
+COM,Comoros,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,6.0
+CPV,Cabo Verde,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,40.5
+CPV,Cabo Verde,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,37.0
+CRI,Costa Rica,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,56.0
+CRI,Costa Rica,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,61.0
+CUB,Cuba,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,47.5
+CUB,Cuba,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,48.0
+CUW,Curaçao,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,32.0
+CUW,Curaçao,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,30.0
+CYM,Cayman Islands,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,23.5
+CYM,Cayman Islands,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,25.0
+CYP,Cyprus,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,76.5
+CYP,Cyprus,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,79.0
+CZE,Czechia,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,106.5
+CZE,Czechia,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,110.5
+DEU,Germany,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,172.5
+DEU,Germany,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,173.0
+DMA,Dominica,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,15.5
+DMA,Dominica,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,13.5
+DNK,Denmark,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,135.0
+DNK,Denmark,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,133.0
+DOM,Dominican Republic,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,47.5
+DOM,Dominican Republic,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,46.5
+DZA,Algeria,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,57.5
+DZA,Algeria,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,59.0
+EAS,East Asia & Pacific,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,57.5
+EAS,East Asia & Pacific,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,59.9
+ECS,Europe & Central Asia,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,89.3
+ECS,Europe & Central Asia,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,91.2
+ECU,Ecuador,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,33.5
+ECU,Ecuador,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,34.5
+EGY,"Egypt, Arab Rep.",PC_B2B,Postal connectivity (B2B),partner economies,True,2023,100.0
+EGY,"Egypt, Arab Rep.",PC_B2B,Postal connectivity (B2B),partner economies,True,2024,105.5
+ERI,Eritrea,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,10.5
+ERI,Eritrea,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,10.5
+ESP,Spain,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,143.5
+ESP,Spain,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,148.5
+EST,Estonia,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,78.0
+EST,Estonia,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,77.0
+ETH,Ethiopia,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,63.5
+ETH,Ethiopia,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,68.5
+FIN,Finland,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,94.0
+FIN,Finland,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,97.5
+FJI,Fiji,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,23.0
+FJI,Fiji,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,23.5
+FRA,France,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,169.5
+FRA,France,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,170.0
+FRO,Faroe Islands,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,1.5
+FRO,Faroe Islands,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,1.5
+GAB,Gabon,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,21.0
+GAB,Gabon,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,23.0
+GBR,United Kingdom,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,173.5
+GBR,United Kingdom,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,175.5
+GEO,Georgia,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,83.5
+GEO,Georgia,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,81.5
+GHA,Ghana,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,68.5
+GHA,Ghana,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,70.5
+GIB,Gibraltar,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,8.0
+GIB,Gibraltar,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,8.0
+GMB,"Gambia, The",PC_B2B,Postal connectivity (B2B),partner economies,True,2023,19.5
+GMB,"Gambia, The",PC_B2B,Postal connectivity (B2B),partner economies,True,2024,20.0
+GNQ,Equatorial Guinea,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,4.0
+GNQ,Equatorial Guinea,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,11.0
+GRC,Greece,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,101.5
+GRC,Greece,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,105.5
+GRD,Grenada,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,19.5
+GRD,Grenada,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,19.0
+GRL,Greenland,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,1.0
+GRL,Greenland,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,1.0
+GTM,Guatemala,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,14.0
+GTM,Guatemala,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,14.5
+GUY,Guyana,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,25.0
+GUY,Guyana,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,26.0
+HIC,High income,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,78.5
+HIC,High income,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,80.0
+HKG,"Hong Kong SAR, China",PC_B2B,Postal connectivity (B2B),partner economies,True,2023,104.5
+HKG,"Hong Kong SAR, China",PC_B2B,Postal connectivity (B2B),partner economies,True,2024,103.5
+HND,Honduras,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,47.0
+HND,Honduras,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,44.5
+HRV,Croatia,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,80.0
+HRV,Croatia,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,83.5
+HTI,Haiti,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,7.5
+HTI,Haiti,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,6.0
+HUN,Hungary,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,107.5
+HUN,Hungary,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,110.0
+IDN,Indonesia,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,102.0
+IDN,Indonesia,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,98.5
+IND,India,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,122.5
+IND,India,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,126.0
+IRL,Ireland,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,116.5
+IRL,Ireland,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,115.0
+IRN,"Iran, Islamic Rep.",PC_B2B,Postal connectivity (B2B),partner economies,True,2023,71.0
+IRN,"Iran, Islamic Rep.",PC_B2B,Postal connectivity (B2B),partner economies,True,2024,71.5
+IRQ,Iraq,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,60.5
+IRQ,Iraq,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,56.5
+ISL,Iceland,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,41.5
+ISL,Iceland,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,45.5
+ISR,Israel,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,109.0
+ISR,Israel,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,103.5
+ITA,Italy,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,159.0
+ITA,Italy,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,155.5
+JAM,Jamaica,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,42.0
+JAM,Jamaica,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,50.0
+JOR,Jordan,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,73.5
+JOR,Jordan,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,71.0
+JPN,Japan,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,134.0
+JPN,Japan,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,135.5
+KAZ,Kazakhstan,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,70.5
+KAZ,Kazakhstan,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,73.5
+KEN,Kenya,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,91.0
+KEN,Kenya,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,84.5
+KGZ,Kyrgyz Republic,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,52.0
+KGZ,Kyrgyz Republic,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,56.5
+KHM,Cambodia,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,54.5
+KHM,Cambodia,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,59.5
+KIR,Kiribati,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,9.5
+KIR,Kiribati,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,9.5
+KNA,St. Kitts and Nevis,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,18.5
+KNA,St. Kitts and Nevis,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,18.5
+KOR,"Korea, Rep.",PC_B2B,Postal connectivity (B2B),partner economies,True,2023,114.0
+KOR,"Korea, Rep.",PC_B2B,Postal connectivity (B2B),partner economies,True,2024,121.0
+KWT,Kuwait,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,54.0
+KWT,Kuwait,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,57.0
+LAO,Lao PDR,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,38.0
+LAO,Lao PDR,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,46.0
+LBN,Lebanon,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,67.0
+LBN,Lebanon,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,68.0
+LBY,Libya,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,19.5
+LBY,Libya,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,23.5
+LCA,St. Lucia,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,19.5
+LCA,St. Lucia,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,17.5
+LCN,Latin America & Caribbean,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,35.9
+LCN,Latin America & Caribbean,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,36.5
+LIC,Low income,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,31.8
+LIC,Low income,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,30.0
+LIE,Liechtenstein,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,4.5
+LIE,Liechtenstein,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,5.5
+LKA,Sri Lanka,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,64.0
+LKA,Sri Lanka,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,63.0
+LMC,Lower middle income,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,45.2
+LMC,Lower middle income,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,46.8
+LSO,Lesotho,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,4.0
+LSO,Lesotho,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,6.5
+LTU,Lithuania,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,84.0
+LTU,Lithuania,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,85.5
+LUX,Luxembourg,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,50.0
+LUX,Luxembourg,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,52.5
+LVA,Latvia,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,71.5
+LVA,Latvia,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,73.0
+MAC,"Macao SAR, China",PC_B2B,Postal connectivity (B2B),partner economies,True,2023,30.5
+MAC,"Macao SAR, China",PC_B2B,Postal connectivity (B2B),partner economies,True,2024,37.0
+MAR,Morocco,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,74.0
+MAR,Morocco,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,79.5
+MDA,Moldova,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,78.0
+MDA,Moldova,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,74.0
+MDG,Madagascar,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,51.5
+MDG,Madagascar,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,48.5
+MDV,Maldives,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,59.5
+MDV,Maldives,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,54.0
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",PC_B2B,Postal connectivity (B2B),partner economies,True,2023,70.3
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",PC_B2B,Postal connectivity (B2B),partner economies,True,2024,71.0
+MEX,Mexico,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,81.5
+MEX,Mexico,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,84.0
+MKD,North Macedonia,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,62.0
+MKD,North Macedonia,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,61.5
+MLI,Mali,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,32.0
+MLI,Mali,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,26.5
+MLT,Malta,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,60.0
+MLT,Malta,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,63.5
+MMR,Myanmar,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,26.0
+MMR,Myanmar,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,35.5
+MNE,Montenegro,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,35.5
+MNE,Montenegro,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,39.0
+MNG,Mongolia,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,38.5
+MNG,Mongolia,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,42.5
+MOZ,Mozambique,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,27.0
+MOZ,Mozambique,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,28.0
+MRT,Mauritania,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,26.0
+MRT,Mauritania,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,22.0
+MSR,Montserrat,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,6.5
+MSR,Montserrat,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,8.0
+MUS,Mauritius,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,66.0
+MUS,Mauritius,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,67.0
+MWI,Malawi,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,25.5
+MWI,Malawi,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,26.5
+MYS,Malaysia,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,111.0
+MYS,Malaysia,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,110.5
+NAC,North America,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,123.0
+NAC,North America,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,123.2
+NAM,Namibia,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,23.0
+NAM,Namibia,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,28.0
+NCL,New Caledonia,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,15.5
+NCL,New Caledonia,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,18.0
+NER,Niger,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,19.5
+NER,Niger,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,20.5
+NGA,Nigeria,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,84.0
+NGA,Nigeria,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,90.0
+NIC,Nicaragua,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,9.0
+NIC,Nicaragua,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,13.5
+NLD,Netherlands,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,167.5
+NLD,Netherlands,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,167.0
+NOR,Norway,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,76.5
+NOR,Norway,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,77.5
+NPL,Nepal,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,39.5
+NPL,Nepal,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,45.5
+NRU,Naoero,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,2.0
+NRU,Naoero,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,2.5
+NZL,New Zealand,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,108.0
+NZL,New Zealand,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,108.5
+OMN,Oman,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,70.0
+OMN,Oman,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,74.0
+PAK,Pakistan,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,86.5
+PAK,Pakistan,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,81.5
+PAN,Panama,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,41.5
+PAN,Panama,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,37.0
+PER,Peru,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,59.0
+PER,Peru,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,58.0
+PHL,Philippines,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,69.5
+PHL,Philippines,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,76.5
+PNG,Papua New Guinea,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,10.5
+PNG,Papua New Guinea,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,10.5
+POL,Poland,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,117.0
+POL,Poland,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,117.0
+PRT,Portugal,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,123.0
+PRT,Portugal,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,127.0
+PRY,Paraguay,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,48.0
+PRY,Paraguay,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,38.5
+PSE,West Bank and Gaza,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,17.0
+PSE,West Bank and Gaza,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,14.5
+PYF,French Polynesia,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,13.0
+PYF,French Polynesia,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,15.0
+QAT,Qatar,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,85.5
+QAT,Qatar,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,85.0
+ROU,Romania,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,89.0
+ROU,Romania,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,91.5
+RUS,Russian Federation,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,96.0
+RUS,Russian Federation,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,105.5
+RWA,Rwanda,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,45.0
+RWA,Rwanda,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,41.5
+SAS,South Asia,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,58.9
+SAS,South Asia,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,60.3
+SAU,Saudi Arabia,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,98.5
+SAU,Saudi Arabia,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,101.5
+SDN,Sudan,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,38.5
+SDN,Sudan,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,21.5
+SEN,Senegal,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,60.5
+SEN,Senegal,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,60.5
+SGP,Singapore,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,126.5
+SGP,Singapore,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,127.5
+SLB,Solomon Islands,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,7.0
+SLB,Solomon Islands,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,7.0
+SLE,Sierra Leone,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,27.5
+SLE,Sierra Leone,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,30.0
+SLV,El Salvador,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,33.5
+SLV,El Salvador,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,35.5
+SRB,Serbia,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,78.0
+SRB,Serbia,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,77.0
+SSF,Sub-Saharan Africa,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,39.0
+SSF,Sub-Saharan Africa,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,39.1
+SUR,Suriname,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,26.0
+SUR,Suriname,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,24.5
+SVK,Slovak Republic,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,68.0
+SVK,Slovak Republic,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,70.5
+SVN,Slovenia,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,70.0
+SVN,Slovenia,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,71.5
+SWE,Sweden,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,135.0
+SWE,Sweden,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,133.0
+SWZ,Eswatini,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,7.0
+SWZ,Eswatini,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,8.0
+SXM,Sint Maarten (Dutch part),PC_B2B,Postal connectivity (B2B),partner economies,True,2023,20.0
+SXM,Sint Maarten (Dutch part),PC_B2B,Postal connectivity (B2B),partner economies,True,2024,19.5
+SYC,Seychelles,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,33.5
+SYC,Seychelles,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,39.5
+TCA,Turks and Caicos Islands,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,3.0
+TCA,Turks and Caicos Islands,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,8.0
+TCD,Chad,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,30.5
+TCD,Chad,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,20.5
+TGO,Togo,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,43.0
+TGO,Togo,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,42.5
+THA,Thailand,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,91.5
+THA,Thailand,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,101.5
+TJK,Tajikistan,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,17.5
+TJK,Tajikistan,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,19.0
+TLS,Timor-Leste,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,2.5
+TLS,Timor-Leste,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,2.0
+TTO,Trinidad and Tobago,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,34.0
+TTO,Trinidad and Tobago,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,43.5
+TUN,Tunisia,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,67.5
+TUN,Tunisia,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,69.5
+TUR,Türkiye,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,110.5
+TUR,Türkiye,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,114.0
+TUV,Tuvalu,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,4.0
+TUV,Tuvalu,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,4.0
+TWN,"Taiwan, China",PC_B2B,Postal connectivity (B2B),partner economies,True,2023,58.5
+TWN,"Taiwan, China",PC_B2B,Postal connectivity (B2B),partner economies,True,2024,57.0
+TZA,Tanzania,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,48.5
+TZA,Tanzania,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,66.0
+UGA,Uganda,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,51.0
+UGA,Uganda,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,56.0
+UKR,Ukraine,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,102.5
+UKR,Ukraine,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,101.0
+UMC,Upper middle income,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,56.6
+UMC,Upper middle income,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,57.9
+URY,Uruguay,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,49.0
+URY,Uruguay,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,46.5
+USA,United States,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,188.0
+USA,United States,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,190.0
+UZB,Uzbekistan,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,60.0
+UZB,Uzbekistan,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,62.5
+VEN,"Venezuela, RB",PC_B2B,Postal connectivity (B2B),partner economies,True,2023,17.0
+VEN,"Venezuela, RB",PC_B2B,Postal connectivity (B2B),partner economies,True,2024,17.5
+VGB,British Virgin Islands,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,12.5
+VGB,British Virgin Islands,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,12.5
+VNM,Vietnam,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,79.5
+VNM,Vietnam,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,83.0
+WLF,Wallis-et-Futuna (Fr.),PC_B2B,Postal connectivity (B2B),partner economies,True,2023,3.5
+WLF,Wallis-et-Futuna (Fr.),PC_B2B,Postal connectivity (B2B),partner economies,True,2024,4.0
+WSM,Samoa,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,15.0
+WSM,Samoa,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,8.0
+ZAF,South Africa,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,86.0
+ZAF,South Africa,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,98.5
+ZMB,Zambia,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,37.0
+ZMB,Zambia,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,37.5
+ZWE,Zimbabwe,PC_B2B,Postal connectivity (B2B),partner economies,True,2023,34.0
+ZWE,Zimbabwe,PC_B2B,Postal connectivity (B2B),partner economies,True,2024,33.5
+ABW,Aruba,PO_B2B,B2B postal delivery time,days (median),False,2023,2.9
+ABW,Aruba,PO_B2B,B2B postal delivery time,days (median),False,2024,2.5
+AFG,Afghanistan,PO_B2B,B2B postal delivery time,days (median),False,2023,2.6
+AFG,Afghanistan,PO_B2B,B2B postal delivery time,days (median),False,2024,3.6
+AGO,Angola,PO_B2B,B2B postal delivery time,days (median),False,2023,4.6
+AGO,Angola,PO_B2B,B2B postal delivery time,days (median),False,2024,6.6
+AIA,Anguilla,PO_B2B,B2B postal delivery time,days (median),False,2023,4.5
+AIA,Anguilla,PO_B2B,B2B postal delivery time,days (median),False,2024,9.1
+ALB,Albania,PO_B2B,B2B postal delivery time,days (median),False,2023,0.9
+ALB,Albania,PO_B2B,B2B postal delivery time,days (median),False,2024,1.3
+ARE,United Arab Emirates,PO_B2B,B2B postal delivery time,days (median),False,2023,1.5
+ARE,United Arab Emirates,PO_B2B,B2B postal delivery time,days (median),False,2024,1.9
+ARG,Argentina,PO_B2B,B2B postal delivery time,days (median),False,2023,14.6
+ARG,Argentina,PO_B2B,B2B postal delivery time,days (median),False,2024,17.2
+ARM,Armenia,PO_B2B,B2B postal delivery time,days (median),False,2023,1.8
+ARM,Armenia,PO_B2B,B2B postal delivery time,days (median),False,2024,1.0
+ATG,Antigua and Barbuda,PO_B2B,B2B postal delivery time,days (median),False,2023,3.5
+ATG,Antigua and Barbuda,PO_B2B,B2B postal delivery time,days (median),False,2024,4.1
+AUS,Australia,PO_B2B,B2B postal delivery time,days (median),False,2023,2.5
+AUS,Australia,PO_B2B,B2B postal delivery time,days (median),False,2024,2.4
+AUT,Austria,PO_B2B,B2B postal delivery time,days (median),False,2023,1.9
+AUT,Austria,PO_B2B,B2B postal delivery time,days (median),False,2024,2.0
+AZE,Azerbaijan,PO_B2B,B2B postal delivery time,days (median),False,2023,2.0
+AZE,Azerbaijan,PO_B2B,B2B postal delivery time,days (median),False,2024,2.0
+BDI,Burundi,PO_B2B,B2B postal delivery time,days (median),False,2023,0.8
+BDI,Burundi,PO_B2B,B2B postal delivery time,days (median),False,2024,1.0
+BEL,Belgium,PO_B2B,B2B postal delivery time,days (median),False,2023,3.6
+BEL,Belgium,PO_B2B,B2B postal delivery time,days (median),False,2024,2.8
+BES,Bonaire (Neth.),PO_B2B,B2B postal delivery time,days (median),False,2023,4.0
+BES,Bonaire (Neth.),PO_B2B,B2B postal delivery time,days (median),False,2024,6.1
+BGD,Bangladesh,PO_B2B,B2B postal delivery time,days (median),False,2023,6.5
+BGD,Bangladesh,PO_B2B,B2B postal delivery time,days (median),False,2024,7.0
+BGR,Bulgaria,PO_B2B,B2B postal delivery time,days (median),False,2023,3.5
+BGR,Bulgaria,PO_B2B,B2B postal delivery time,days (median),False,2024,4.2
+BHR,Bahrain,PO_B2B,B2B postal delivery time,days (median),False,2023,1.4
+BHR,Bahrain,PO_B2B,B2B postal delivery time,days (median),False,2024,1.1
+BHS,"Bahamas, The",PO_B2B,B2B postal delivery time,days (median),False,2023,4.5
+BHS,"Bahamas, The",PO_B2B,B2B postal delivery time,days (median),False,2024,6.2
+BIH,Bosnia and Herzegovina,PO_B2B,B2B postal delivery time,days (median),False,2023,2.5
+BIH,Bosnia and Herzegovina,PO_B2B,B2B postal delivery time,days (median),False,2024,2.5
+BLR,Belarus,PO_B2B,B2B postal delivery time,days (median),False,2023,1.0
+BLR,Belarus,PO_B2B,B2B postal delivery time,days (median),False,2024,1.0
+BLZ,Belize,PO_B2B,B2B postal delivery time,days (median),False,2023,1.7
+BLZ,Belize,PO_B2B,B2B postal delivery time,days (median),False,2024,2.1
+BMU,Bermuda,PO_B2B,B2B postal delivery time,days (median),False,2023,5.4
+BMU,Bermuda,PO_B2B,B2B postal delivery time,days (median),False,2024,5.1
+BOL,Bolivia,PO_B2B,B2B postal delivery time,days (median),False,2023,6.4
+BOL,Bolivia,PO_B2B,B2B postal delivery time,days (median),False,2024,6.5
+BRA,Brazil,PO_B2B,B2B postal delivery time,days (median),False,2023,15.3
+BRA,Brazil,PO_B2B,B2B postal delivery time,days (median),False,2024,14.4
+BRB,Barbados,PO_B2B,B2B postal delivery time,days (median),False,2023,4.5
+BRB,Barbados,PO_B2B,B2B postal delivery time,days (median),False,2024,3.6
+BRN,Brunei Darussalam,PO_B2B,B2B postal delivery time,days (median),False,2023,1.1
+BRN,Brunei Darussalam,PO_B2B,B2B postal delivery time,days (median),False,2024,1.5
+BTN,Bhutan,PO_B2B,B2B postal delivery time,days (median),False,2023,3.0
+BTN,Bhutan,PO_B2B,B2B postal delivery time,days (median),False,2024,3.5
+BWA,Botswana,PO_B2B,B2B postal delivery time,days (median),False,2023,7.7
+BWA,Botswana,PO_B2B,B2B postal delivery time,days (median),False,2024,8.1
+CAF,Central African Republic,PO_B2B,B2B postal delivery time,days (median),False,2023,1.0
+CAN,Canada,PO_B2B,B2B postal delivery time,days (median),False,2023,2.6
+CAN,Canada,PO_B2B,B2B postal delivery time,days (median),False,2024,2.5
+CHE,Switzerland,PO_B2B,B2B postal delivery time,days (median),False,2023,2.0
+CHE,Switzerland,PO_B2B,B2B postal delivery time,days (median),False,2024,1.1
+CHL,Chile,PO_B2B,B2B postal delivery time,days (median),False,2023,3.6
+CHL,Chile,PO_B2B,B2B postal delivery time,days (median),False,2024,3.2
+CHN,China,PO_B2B,B2B postal delivery time,days (median),False,2023,5.3
+CHN,China,PO_B2B,B2B postal delivery time,days (median),False,2024,4.9
+CIV,Côte d’Ivoire,PO_B2B,B2B postal delivery time,days (median),False,2023,4.1
+CIV,Côte d’Ivoire,PO_B2B,B2B postal delivery time,days (median),False,2024,1.8
+CMR,Cameroon,PO_B2B,B2B postal delivery time,days (median),False,2023,2.9
+CMR,Cameroon,PO_B2B,B2B postal delivery time,days (median),False,2024,3.9
+COD,"Congo, Dem. Rep.",PO_B2B,B2B postal delivery time,days (median),False,2023,3.1
+COD,"Congo, Dem. Rep.",PO_B2B,B2B postal delivery time,days (median),False,2024,7.1
+COG,"Congo, Rep.",PO_B2B,B2B postal delivery time,days (median),False,2023,7.1
+COG,"Congo, Rep.",PO_B2B,B2B postal delivery time,days (median),False,2024,37.0
+COK,Cook Islands,PO_B2B,B2B postal delivery time,days (median),False,2023,1.1
+COL,Colombia,PO_B2B,B2B postal delivery time,days (median),False,2023,2.4
+COL,Colombia,PO_B2B,B2B postal delivery time,days (median),False,2024,3.4
+COM,Comoros,PO_B2B,B2B postal delivery time,days (median),False,2023,2.2
+COM,Comoros,PO_B2B,B2B postal delivery time,days (median),False,2024,2.5
+CPV,Cabo Verde,PO_B2B,B2B postal delivery time,days (median),False,2023,2.6
+CPV,Cabo Verde,PO_B2B,B2B postal delivery time,days (median),False,2024,5.1
+CRI,Costa Rica,PO_B2B,B2B postal delivery time,days (median),False,2023,18.7
+CRI,Costa Rica,PO_B2B,B2B postal delivery time,days (median),False,2024,10.1
+CUB,Cuba,PO_B2B,B2B postal delivery time,days (median),False,2023,10.3
+CUB,Cuba,PO_B2B,B2B postal delivery time,days (median),False,2024,13.9
+CUW,Curaçao,PO_B2B,B2B postal delivery time,days (median),False,2023,5.3
+CUW,Curaçao,PO_B2B,B2B postal delivery time,days (median),False,2024,4.8
+CYM,Cayman Islands,PO_B2B,B2B postal delivery time,days (median),False,2023,5.0
+CYM,Cayman Islands,PO_B2B,B2B postal delivery time,days (median),False,2024,6.1
+CYP,Cyprus,PO_B2B,B2B postal delivery time,days (median),False,2023,2.0
+CYP,Cyprus,PO_B2B,B2B postal delivery time,days (median),False,2024,2.7
+CZE,Czechia,PO_B2B,B2B postal delivery time,days (median),False,2023,2.1
+CZE,Czechia,PO_B2B,B2B postal delivery time,days (median),False,2024,2.1
+DEU,Germany,PO_B2B,B2B postal delivery time,days (median),False,2023,1.6
+DEU,Germany,PO_B2B,B2B postal delivery time,days (median),False,2024,1.5
+DMA,Dominica,PO_B2B,B2B postal delivery time,days (median),False,2023,3.5
+DMA,Dominica,PO_B2B,B2B postal delivery time,days (median),False,2024,6.5
+DNK,Denmark,PO_B2B,B2B postal delivery time,days (median),False,2023,1.9
+DNK,Denmark,PO_B2B,B2B postal delivery time,days (median),False,2024,1.6
+DOM,Dominican Republic,PO_B2B,B2B postal delivery time,days (median),False,2023,16.6
+DOM,Dominican Republic,PO_B2B,B2B postal delivery time,days (median),False,2024,11.2
+DZA,Algeria,PO_B2B,B2B postal delivery time,days (median),False,2023,3.0
+DZA,Algeria,PO_B2B,B2B postal delivery time,days (median),False,2024,3.5
+EAS,East Asia & Pacific,PO_B2B,B2B postal delivery time,days (median),False,2023,2.9
+EAS,East Asia & Pacific,PO_B2B,B2B postal delivery time,days (median),False,2024,2.8
+ECS,Europe & Central Asia,PO_B2B,B2B postal delivery time,days (median),False,2023,2.6
+ECS,Europe & Central Asia,PO_B2B,B2B postal delivery time,days (median),False,2024,2.6
+ECU,Ecuador,PO_B2B,B2B postal delivery time,days (median),False,2023,31.1
+ECU,Ecuador,PO_B2B,B2B postal delivery time,days (median),False,2024,33.2
+EGY,"Egypt, Arab Rep.",PO_B2B,B2B postal delivery time,days (median),False,2023,1.7
+EGY,"Egypt, Arab Rep.",PO_B2B,B2B postal delivery time,days (median),False,2024,1.9
+ERI,Eritrea,PO_B2B,B2B postal delivery time,days (median),False,2023,12.0
+ERI,Eritrea,PO_B2B,B2B postal delivery time,days (median),False,2024,8.5
+ESP,Spain,PO_B2B,B2B postal delivery time,days (median),False,2023,2.8
+ESP,Spain,PO_B2B,B2B postal delivery time,days (median),False,2024,3.3
+EST,Estonia,PO_B2B,B2B postal delivery time,days (median),False,2023,1.5
+EST,Estonia,PO_B2B,B2B postal delivery time,days (median),False,2024,1.5
+ETH,Ethiopia,PO_B2B,B2B postal delivery time,days (median),False,2023,1.1
+ETH,Ethiopia,PO_B2B,B2B postal delivery time,days (median),False,2024,1.7
+FIN,Finland,PO_B2B,B2B postal delivery time,days (median),False,2023,2.6
+FIN,Finland,PO_B2B,B2B postal delivery time,days (median),False,2024,3.0
+FJI,Fiji,PO_B2B,B2B postal delivery time,days (median),False,2023,2.9
+FJI,Fiji,PO_B2B,B2B postal delivery time,days (median),False,2024,3.4
+FRA,France,PO_B2B,B2B postal delivery time,days (median),False,2023,2.0
+FRA,France,PO_B2B,B2B postal delivery time,days (median),False,2024,1.6
+FRO,Faroe Islands,PO_B2B,B2B postal delivery time,days (median),False,2023,2.6
+FRO,Faroe Islands,PO_B2B,B2B postal delivery time,days (median),False,2024,2.6
+GAB,Gabon,PO_B2B,B2B postal delivery time,days (median),False,2023,7.1
+GAB,Gabon,PO_B2B,B2B postal delivery time,days (median),False,2024,14.1
+GBR,United Kingdom,PO_B2B,B2B postal delivery time,days (median),False,2023,1.0
+GBR,United Kingdom,PO_B2B,B2B postal delivery time,days (median),False,2024,1.0
+GEO,Georgia,PO_B2B,B2B postal delivery time,days (median),False,2023,2.2
+GEO,Georgia,PO_B2B,B2B postal delivery time,days (median),False,2024,2.2
+GHA,Ghana,PO_B2B,B2B postal delivery time,days (median),False,2023,1.0
+GHA,Ghana,PO_B2B,B2B postal delivery time,days (median),False,2024,1.1
+GIB,Gibraltar,PO_B2B,B2B postal delivery time,days (median),False,2023,6.3
+GIB,Gibraltar,PO_B2B,B2B postal delivery time,days (median),False,2024,6.3
+GMB,"Gambia, The",PO_B2B,B2B postal delivery time,days (median),False,2023,5.6
+GMB,"Gambia, The",PO_B2B,B2B postal delivery time,days (median),False,2024,25.1
+GNQ,Equatorial Guinea,PO_B2B,B2B postal delivery time,days (median),False,2024,17.4
+GRC,Greece,PO_B2B,B2B postal delivery time,days (median),False,2023,5.5
+GRC,Greece,PO_B2B,B2B postal delivery time,days (median),False,2024,7.6
+GRD,Grenada,PO_B2B,B2B postal delivery time,days (median),False,2023,2.0
+GRD,Grenada,PO_B2B,B2B postal delivery time,days (median),False,2024,1.2
+GRL,Greenland,PO_B2B,B2B postal delivery time,days (median),False,2023,0.8
+GRL,Greenland,PO_B2B,B2B postal delivery time,days (median),False,2024,1.0
+GTM,Guatemala,PO_B2B,B2B postal delivery time,days (median),False,2023,14.5
+GTM,Guatemala,PO_B2B,B2B postal delivery time,days (median),False,2024,20.5
+GUY,Guyana,PO_B2B,B2B postal delivery time,days (median),False,2023,0.8
+HIC,High income,PO_B2B,B2B postal delivery time,days (median),False,2023,3.2
+HIC,High income,PO_B2B,B2B postal delivery time,days (median),False,2024,3.2
+HKG,"Hong Kong SAR, China",PO_B2B,B2B postal delivery time,days (median),False,2023,1.3
+HKG,"Hong Kong SAR, China",PO_B2B,B2B postal delivery time,days (median),False,2024,1.2
+HND,Honduras,PO_B2B,B2B postal delivery time,days (median),False,2023,9.6
+HND,Honduras,PO_B2B,B2B postal delivery time,days (median),False,2024,7.6
+HRV,Croatia,PO_B2B,B2B postal delivery time,days (median),False,2023,2.0
+HRV,Croatia,PO_B2B,B2B postal delivery time,days (median),False,2024,2.0
+HTI,Haiti,PO_B2B,B2B postal delivery time,days (median),False,2023,7.6
+HTI,Haiti,PO_B2B,B2B postal delivery time,days (median),False,2024,11.0
+HUN,Hungary,PO_B2B,B2B postal delivery time,days (median),False,2023,2.6
+HUN,Hungary,PO_B2B,B2B postal delivery time,days (median),False,2024,2.7
+IDN,Indonesia,PO_B2B,B2B postal delivery time,days (median),False,2023,6.4
+IDN,Indonesia,PO_B2B,B2B postal delivery time,days (median),False,2024,5.7
+IND,India,PO_B2B,B2B postal delivery time,days (median),False,2023,5.6
+IND,India,PO_B2B,B2B postal delivery time,days (median),False,2024,5.6
+IRL,Ireland,PO_B2B,B2B postal delivery time,days (median),False,2023,1.3
+IRL,Ireland,PO_B2B,B2B postal delivery time,days (median),False,2024,1.2
+IRN,"Iran, Islamic Rep.",PO_B2B,B2B postal delivery time,days (median),False,2023,3.7
+IRN,"Iran, Islamic Rep.",PO_B2B,B2B postal delivery time,days (median),False,2024,5.3
+IRQ,Iraq,PO_B2B,B2B postal delivery time,days (median),False,2023,7.5
+IRQ,Iraq,PO_B2B,B2B postal delivery time,days (median),False,2024,6.0
+ISL,Iceland,PO_B2B,B2B postal delivery time,days (median),False,2023,2.0
+ISL,Iceland,PO_B2B,B2B postal delivery time,days (median),False,2024,1.7
+ISR,Israel,PO_B2B,B2B postal delivery time,days (median),False,2023,5.6
+ISR,Israel,PO_B2B,B2B postal delivery time,days (median),False,2024,5.2
+ITA,Italy,PO_B2B,B2B postal delivery time,days (median),False,2023,1.9
+ITA,Italy,PO_B2B,B2B postal delivery time,days (median),False,2024,2.0
+JAM,Jamaica,PO_B2B,B2B postal delivery time,days (median),False,2023,4.0
+JAM,Jamaica,PO_B2B,B2B postal delivery time,days (median),False,2024,3.6
+JOR,Jordan,PO_B2B,B2B postal delivery time,days (median),False,2023,2.5
+JOR,Jordan,PO_B2B,B2B postal delivery time,days (median),False,2024,3.4
+JPN,Japan,PO_B2B,B2B postal delivery time,days (median),False,2023,1.5
+JPN,Japan,PO_B2B,B2B postal delivery time,days (median),False,2024,1.5
+KAZ,Kazakhstan,PO_B2B,B2B postal delivery time,days (median),False,2023,3.7
+KAZ,Kazakhstan,PO_B2B,B2B postal delivery time,days (median),False,2024,4.1
+KEN,Kenya,PO_B2B,B2B postal delivery time,days (median),False,2023,4.3
+KEN,Kenya,PO_B2B,B2B postal delivery time,days (median),False,2024,3.7
+KGZ,Kyrgyz Republic,PO_B2B,B2B postal delivery time,days (median),False,2023,3.5
+KGZ,Kyrgyz Republic,PO_B2B,B2B postal delivery time,days (median),False,2024,5.3
+KHM,Cambodia,PO_B2B,B2B postal delivery time,days (median),False,2023,1.1
+KHM,Cambodia,PO_B2B,B2B postal delivery time,days (median),False,2024,1.2
+KIR,Kiribati,PO_B2B,B2B postal delivery time,days (median),False,2023,0.9
+KIR,Kiribati,PO_B2B,B2B postal delivery time,days (median),False,2024,0.9
+KNA,St. Kitts and Nevis,PO_B2B,B2B postal delivery time,days (median),False,2023,1.0
+KNA,St. Kitts and Nevis,PO_B2B,B2B postal delivery time,days (median),False,2024,1.0
+KOR,"Korea, Rep.",PO_B2B,B2B postal delivery time,days (median),False,2023,1.1
+KOR,"Korea, Rep.",PO_B2B,B2B postal delivery time,days (median),False,2024,1.1
+KWT,Kuwait,PO_B2B,B2B postal delivery time,days (median),False,2023,4.9
+KWT,Kuwait,PO_B2B,B2B postal delivery time,days (median),False,2024,6.9
+LAO,Lao PDR,PO_B2B,B2B postal delivery time,days (median),False,2023,1.5
+LAO,Lao PDR,PO_B2B,B2B postal delivery time,days (median),False,2024,1.4
+LBN,Lebanon,PO_B2B,B2B postal delivery time,days (median),False,2023,6.4
+LBN,Lebanon,PO_B2B,B2B postal delivery time,days (median),False,2024,6.4
+LBY,Libya,PO_B2B,B2B postal delivery time,days (median),False,2023,2.3
+LBY,Libya,PO_B2B,B2B postal delivery time,days (median),False,2024,2.4
+LCA,St. Lucia,PO_B2B,B2B postal delivery time,days (median),False,2023,2.1
+LCA,St. Lucia,PO_B2B,B2B postal delivery time,days (median),False,2024,3.6
+LCN,Latin America & Caribbean,PO_B2B,B2B postal delivery time,days (median),False,2023,6.9
+LCN,Latin America & Caribbean,PO_B2B,B2B postal delivery time,days (median),False,2024,7.6
+LIC,Low income,PO_B2B,B2B postal delivery time,days (median),False,2023,3.4
+LIC,Low income,PO_B2B,B2B postal delivery time,days (median),False,2024,4.6
+LIE,Liechtenstein,PO_B2B,B2B postal delivery time,days (median),False,2023,1.1
+LIE,Liechtenstein,PO_B2B,B2B postal delivery time,days (median),False,2024,1.0
+LKA,Sri Lanka,PO_B2B,B2B postal delivery time,days (median),False,2023,3.7
+LKA,Sri Lanka,PO_B2B,B2B postal delivery time,days (median),False,2024,2.9
+LMC,Lower middle income,PO_B2B,B2B postal delivery time,days (median),False,2023,4.7
+LMC,Lower middle income,PO_B2B,B2B postal delivery time,days (median),False,2024,5.7
+LSO,Lesotho,PO_B2B,B2B postal delivery time,days (median),False,2023,9.5
+LSO,Lesotho,PO_B2B,B2B postal delivery time,days (median),False,2024,7.0
+LTU,Lithuania,PO_B2B,B2B postal delivery time,days (median),False,2023,2.5
+LTU,Lithuania,PO_B2B,B2B postal delivery time,days (median),False,2024,3.0
+LUX,Luxembourg,PO_B2B,B2B postal delivery time,days (median),False,2023,1.8
+LUX,Luxembourg,PO_B2B,B2B postal delivery time,days (median),False,2024,1.4
+LVA,Latvia,PO_B2B,B2B postal delivery time,days (median),False,2023,0.9
+LVA,Latvia,PO_B2B,B2B postal delivery time,days (median),False,2024,0.9
+MAC,"Macao SAR, China",PO_B2B,B2B postal delivery time,days (median),False,2023,0.8
+MAC,"Macao SAR, China",PO_B2B,B2B postal delivery time,days (median),False,2024,4.3
+MAR,Morocco,PO_B2B,B2B postal delivery time,days (median),False,2023,4.3
+MAR,Morocco,PO_B2B,B2B postal delivery time,days (median),False,2024,4.2
+MDA,Moldova,PO_B2B,B2B postal delivery time,days (median),False,2023,2.1
+MDA,Moldova,PO_B2B,B2B postal delivery time,days (median),False,2024,1.6
+MDG,Madagascar,PO_B2B,B2B postal delivery time,days (median),False,2023,0.9
+MDG,Madagascar,PO_B2B,B2B postal delivery time,days (median),False,2024,1.5
+MDV,Maldives,PO_B2B,B2B postal delivery time,days (median),False,2023,2.3
+MDV,Maldives,PO_B2B,B2B postal delivery time,days (median),False,2024,2.2
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",PO_B2B,B2B postal delivery time,days (median),False,2023,3.8
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",PO_B2B,B2B postal delivery time,days (median),False,2024,4.0
+MEX,Mexico,PO_B2B,B2B postal delivery time,days (median),False,2023,7.1
+MEX,Mexico,PO_B2B,B2B postal delivery time,days (median),False,2024,7.1
+MKD,North Macedonia,PO_B2B,B2B postal delivery time,days (median),False,2023,4.9
+MKD,North Macedonia,PO_B2B,B2B postal delivery time,days (median),False,2024,6.0
+MLT,Malta,PO_B2B,B2B postal delivery time,days (median),False,2023,2.3
+MLT,Malta,PO_B2B,B2B postal delivery time,days (median),False,2024,2.0
+MMR,Myanmar,PO_B2B,B2B postal delivery time,days (median),False,2023,1.0
+MMR,Myanmar,PO_B2B,B2B postal delivery time,days (median),False,2024,1.9
+MNE,Montenegro,PO_B2B,B2B postal delivery time,days (median),False,2023,1.2
+MNE,Montenegro,PO_B2B,B2B postal delivery time,days (median),False,2024,1.1
+MNG,Mongolia,PO_B2B,B2B postal delivery time,days (median),False,2023,1.0
+MNG,Mongolia,PO_B2B,B2B postal delivery time,days (median),False,2024,1.1
+MOZ,Mozambique,PO_B2B,B2B postal delivery time,days (median),False,2023,3.1
+MOZ,Mozambique,PO_B2B,B2B postal delivery time,days (median),False,2024,3.6
+MRT,Mauritania,PO_B2B,B2B postal delivery time,days (median),False,2023,1.1
+MRT,Mauritania,PO_B2B,B2B postal delivery time,days (median),False,2024,0.9
+MSR,Montserrat,PO_B2B,B2B postal delivery time,days (median),False,2023,3.0
+MUS,Mauritius,PO_B2B,B2B postal delivery time,days (median),False,2023,7.0
+MUS,Mauritius,PO_B2B,B2B postal delivery time,days (median),False,2024,8.1
+MWI,Malawi,PO_B2B,B2B postal delivery time,days (median),False,2023,3.9
+MWI,Malawi,PO_B2B,B2B postal delivery time,days (median),False,2024,3.6
+MYS,Malaysia,PO_B2B,B2B postal delivery time,days (median),False,2023,1.9
+MYS,Malaysia,PO_B2B,B2B postal delivery time,days (median),False,2024,1.3
+NAC,North America,PO_B2B,B2B postal delivery time,days (median),False,2023,3.9
+NAC,North America,PO_B2B,B2B postal delivery time,days (median),False,2024,3.7
+NAM,Namibia,PO_B2B,B2B postal delivery time,days (median),False,2023,8.1
+NAM,Namibia,PO_B2B,B2B postal delivery time,days (median),False,2024,12.8
+NCL,New Caledonia,PO_B2B,B2B postal delivery time,days (median),False,2023,1.0
+NCL,New Caledonia,PO_B2B,B2B postal delivery time,days (median),False,2024,1.0
+NER,Niger,PO_B2B,B2B postal delivery time,days (median),False,2023,3.2
+NER,Niger,PO_B2B,B2B postal delivery time,days (median),False,2024,1.5
+NGA,Nigeria,PO_B2B,B2B postal delivery time,days (median),False,2023,14.1
+NGA,Nigeria,PO_B2B,B2B postal delivery time,days (median),False,2024,12.0
+NIC,Nicaragua,PO_B2B,B2B postal delivery time,days (median),False,2023,2.1
+NIC,Nicaragua,PO_B2B,B2B postal delivery time,days (median),False,2024,2.3
+NLD,Netherlands,PO_B2B,B2B postal delivery time,days (median),False,2023,2.9
+NLD,Netherlands,PO_B2B,B2B postal delivery time,days (median),False,2024,2.5
+NOR,Norway,PO_B2B,B2B postal delivery time,days (median),False,2023,4.3
+NOR,Norway,PO_B2B,B2B postal delivery time,days (median),False,2024,3.6
+NPL,Nepal,PO_B2B,B2B postal delivery time,days (median),False,2023,3.1
+NPL,Nepal,PO_B2B,B2B postal delivery time,days (median),False,2024,4.1
+NRU,Naoero,PO_B2B,B2B postal delivery time,days (median),False,2024,1.0
+NZL,New Zealand,PO_B2B,B2B postal delivery time,days (median),False,2023,1.2
+NZL,New Zealand,PO_B2B,B2B postal delivery time,days (median),False,2024,1.2
+OMN,Oman,PO_B2B,B2B postal delivery time,days (median),False,2024,1.0
+PAK,Pakistan,PO_B2B,B2B postal delivery time,days (median),False,2023,4.8
+PAK,Pakistan,PO_B2B,B2B postal delivery time,days (median),False,2024,5.2
+PAN,Panama,PO_B2B,B2B postal delivery time,days (median),False,2023,4.6
+PAN,Panama,PO_B2B,B2B postal delivery time,days (median),False,2024,5.6
+PER,Peru,PO_B2B,B2B postal delivery time,days (median),False,2023,3.1
+PER,Peru,PO_B2B,B2B postal delivery time,days (median),False,2024,2.8
+PHL,Philippines,PO_B2B,B2B postal delivery time,days (median),False,2023,6.2
+PHL,Philippines,PO_B2B,B2B postal delivery time,days (median),False,2024,7.2
+PNG,Papua New Guinea,PO_B2B,B2B postal delivery time,days (median),False,2023,9.5
+PNG,Papua New Guinea,PO_B2B,B2B postal delivery time,days (median),False,2024,12.2
+POL,Poland,PO_B2B,B2B postal delivery time,days (median),False,2023,2.8
+POL,Poland,PO_B2B,B2B postal delivery time,days (median),False,2024,3.5
+PRT,Portugal,PO_B2B,B2B postal delivery time,days (median),False,2023,5.9
+PRT,Portugal,PO_B2B,B2B postal delivery time,days (median),False,2024,5.0
+PRY,Paraguay,PO_B2B,B2B postal delivery time,days (median),False,2023,7.3
+PRY,Paraguay,PO_B2B,B2B postal delivery time,days (median),False,2024,9.9
+PSE,West Bank and Gaza,PO_B2B,B2B postal delivery time,days (median),False,2023,9.4
+PSE,West Bank and Gaza,PO_B2B,B2B postal delivery time,days (median),False,2024,11.1
+PYF,French Polynesia,PO_B2B,B2B postal delivery time,days (median),False,2023,5.2
+PYF,French Polynesia,PO_B2B,B2B postal delivery time,days (median),False,2024,5.1
+QAT,Qatar,PO_B2B,B2B postal delivery time,days (median),False,2023,3.0
+QAT,Qatar,PO_B2B,B2B postal delivery time,days (median),False,2024,2.5
+ROU,Romania,PO_B2B,B2B postal delivery time,days (median),False,2023,1.8
+ROU,Romania,PO_B2B,B2B postal delivery time,days (median),False,2024,2.1
+RUS,Russian Federation,PO_B2B,B2B postal delivery time,days (median),False,2023,5.4
+RUS,Russian Federation,PO_B2B,B2B postal delivery time,days (median),False,2024,5.3
+RWA,Rwanda,PO_B2B,B2B postal delivery time,days (median),False,2023,2.0
+RWA,Rwanda,PO_B2B,B2B postal delivery time,days (median),False,2024,2.0
+SAS,South Asia,PO_B2B,B2B postal delivery time,days (median),False,2023,4.0
+SAS,South Asia,PO_B2B,B2B postal delivery time,days (median),False,2024,4.2
+SAU,Saudi Arabia,PO_B2B,B2B postal delivery time,days (median),False,2023,2.6
+SAU,Saudi Arabia,PO_B2B,B2B postal delivery time,days (median),False,2024,2.6
+SDN,Sudan,PO_B2B,B2B postal delivery time,days (median),False,2023,1.6
+SDN,Sudan,PO_B2B,B2B postal delivery time,days (median),False,2024,1.5
+SEN,Senegal,PO_B2B,B2B postal delivery time,days (median),False,2023,5.9
+SEN,Senegal,PO_B2B,B2B postal delivery time,days (median),False,2024,1.3
+SGP,Singapore,PO_B2B,B2B postal delivery time,days (median),False,2023,0.9
+SGP,Singapore,PO_B2B,B2B postal delivery time,days (median),False,2024,0.9
+SLB,Solomon Islands,PO_B2B,B2B postal delivery time,days (median),False,2023,3.5
+SLB,Solomon Islands,PO_B2B,B2B postal delivery time,days (median),False,2024,3.7
+SLE,Sierra Leone,PO_B2B,B2B postal delivery time,days (median),False,2023,4.2
+SLE,Sierra Leone,PO_B2B,B2B postal delivery time,days (median),False,2024,3.1
+SLV,El Salvador,PO_B2B,B2B postal delivery time,days (median),False,2023,2.2
+SLV,El Salvador,PO_B2B,B2B postal delivery time,days (median),False,2024,2.1
+SRB,Serbia,PO_B2B,B2B postal delivery time,days (median),False,2023,4.0
+SRB,Serbia,PO_B2B,B2B postal delivery time,days (median),False,2024,4.3
+SSF,Sub-Saharan Africa,PO_B2B,B2B postal delivery time,days (median),False,2023,4.9
+SSF,Sub-Saharan Africa,PO_B2B,B2B postal delivery time,days (median),False,2024,6.8
+SUR,Suriname,PO_B2B,B2B postal delivery time,days (median),False,2023,3.5
+SUR,Suriname,PO_B2B,B2B postal delivery time,days (median),False,2024,3.8
+SVK,Slovak Republic,PO_B2B,B2B postal delivery time,days (median),False,2023,1.6
+SVK,Slovak Republic,PO_B2B,B2B postal delivery time,days (median),False,2024,1.7
+SVN,Slovenia,PO_B2B,B2B postal delivery time,days (median),False,2023,1.2
+SVN,Slovenia,PO_B2B,B2B postal delivery time,days (median),False,2024,1.3
+SWE,Sweden,PO_B2B,B2B postal delivery time,days (median),False,2023,2.6
+SWE,Sweden,PO_B2B,B2B postal delivery time,days (median),False,2024,3.1
+SWZ,Eswatini,PO_B2B,B2B postal delivery time,days (median),False,2023,3.1
+SWZ,Eswatini,PO_B2B,B2B postal delivery time,days (median),False,2024,15.6
+SXM,Sint Maarten (Dutch part),PO_B2B,B2B postal delivery time,days (median),False,2023,5.0
+SXM,Sint Maarten (Dutch part),PO_B2B,B2B postal delivery time,days (median),False,2024,6.1
+SYC,Seychelles,PO_B2B,B2B postal delivery time,days (median),False,2023,4.9
+SYC,Seychelles,PO_B2B,B2B postal delivery time,days (median),False,2024,3.9
+TCA,Turks and Caicos Islands,PO_B2B,B2B postal delivery time,days (median),False,2023,2.4
+TCA,Turks and Caicos Islands,PO_B2B,B2B postal delivery time,days (median),False,2024,3.3
+TCD,Chad,PO_B2B,B2B postal delivery time,days (median),False,2023,6.7
+TCD,Chad,PO_B2B,B2B postal delivery time,days (median),False,2024,3.5
+TGO,Togo,PO_B2B,B2B postal delivery time,days (median),False,2023,2.3
+TGO,Togo,PO_B2B,B2B postal delivery time,days (median),False,2024,3.0
+THA,Thailand,PO_B2B,B2B postal delivery time,days (median),False,2023,1.7
+THA,Thailand,PO_B2B,B2B postal delivery time,days (median),False,2024,1.8
+TJK,Tajikistan,PO_B2B,B2B postal delivery time,days (median),False,2024,1.0
+TLS,Timor-Leste,PO_B2B,B2B postal delivery time,days (median),False,2023,2.0
+TLS,Timor-Leste,PO_B2B,B2B postal delivery time,days (median),False,2024,2.0
+TTO,Trinidad and Tobago,PO_B2B,B2B postal delivery time,days (median),False,2023,14.0
+TTO,Trinidad and Tobago,PO_B2B,B2B postal delivery time,days (median),False,2024,15.0
+TUN,Tunisia,PO_B2B,B2B postal delivery time,days (median),False,2023,3.5
+TUN,Tunisia,PO_B2B,B2B postal delivery time,days (median),False,2024,3.5
+TUR,Türkiye,PO_B2B,B2B postal delivery time,days (median),False,2023,6.1
+TUR,Türkiye,PO_B2B,B2B postal delivery time,days (median),False,2024,5.5
+TUV,Tuvalu,PO_B2B,B2B postal delivery time,days (median),False,2023,10.4
+TUV,Tuvalu,PO_B2B,B2B postal delivery time,days (median),False,2024,0.9
+TWN,"Taiwan, China",PO_B2B,B2B postal delivery time,days (median),False,2023,1.4
+TWN,"Taiwan, China",PO_B2B,B2B postal delivery time,days (median),False,2024,1.5
+TZA,Tanzania,PO_B2B,B2B postal delivery time,days (median),False,2023,3.5
+TZA,Tanzania,PO_B2B,B2B postal delivery time,days (median),False,2024,3.9
+UGA,Uganda,PO_B2B,B2B postal delivery time,days (median),False,2023,0.9
+UGA,Uganda,PO_B2B,B2B postal delivery time,days (median),False,2024,0.8
+UKR,Ukraine,PO_B2B,B2B postal delivery time,days (median),False,2023,3.6
+UKR,Ukraine,PO_B2B,B2B postal delivery time,days (median),False,2024,3.1
+UMC,Upper middle income,PO_B2B,B2B postal delivery time,days (median),False,2023,5.7
+UMC,Upper middle income,PO_B2B,B2B postal delivery time,days (median),False,2024,6.2
+URY,Uruguay,PO_B2B,B2B postal delivery time,days (median),False,2023,9.5
+URY,Uruguay,PO_B2B,B2B postal delivery time,days (median),False,2024,8.5
+USA,United States,PO_B2B,B2B postal delivery time,days (median),False,2023,3.5
+USA,United States,PO_B2B,B2B postal delivery time,days (median),False,2024,3.6
+UZB,Uzbekistan,PO_B2B,B2B postal delivery time,days (median),False,2023,2.8
+UZB,Uzbekistan,PO_B2B,B2B postal delivery time,days (median),False,2024,2.2
+VEN,"Venezuela, RB",PO_B2B,B2B postal delivery time,days (median),False,2023,6.6
+VEN,"Venezuela, RB",PO_B2B,B2B postal delivery time,days (median),False,2024,12.5
+VGB,British Virgin Islands,PO_B2B,B2B postal delivery time,days (median),False,2023,2.9
+VGB,British Virgin Islands,PO_B2B,B2B postal delivery time,days (median),False,2024,3.1
+VNM,Vietnam,PO_B2B,B2B postal delivery time,days (median),False,2023,5.0
+VNM,Vietnam,PO_B2B,B2B postal delivery time,days (median),False,2024,4.5
+WLF,Wallis-et-Futuna (Fr.),PO_B2B,B2B postal delivery time,days (median),False,2023,5.1
+WLF,Wallis-et-Futuna (Fr.),PO_B2B,B2B postal delivery time,days (median),False,2024,6.0
+WSM,Samoa,PO_B2B,B2B postal delivery time,days (median),False,2023,2.0
+WSM,Samoa,PO_B2B,B2B postal delivery time,days (median),False,2024,4.5
+ZAF,South Africa,PO_B2B,B2B postal delivery time,days (median),False,2023,20.4
+ZAF,South Africa,PO_B2B,B2B postal delivery time,days (median),False,2024,13.6
+ZMB,Zambia,PO_B2B,B2B postal delivery time,days (median),False,2023,6.8
+ZMB,Zambia,PO_B2B,B2B postal delivery time,days (median),False,2024,4.6
+ZWE,Zimbabwe,PO_B2B,B2B postal delivery time,days (median),False,2023,5.9
+ZWE,Zimbabwe,PO_B2B,B2B postal delivery time,days (median),False,2024,5.5
