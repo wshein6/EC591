@@ -16,5 +16,7 @@ pages = [
     st.Page("views/sources.py", title="Sources & methods"),
 ]
 nav = st.navigation(pages)
-st.sidebar.caption("EC591 Country Team Project · Vietnam. Live data: World Bank and IMF APIs, refreshed every 24 h.")
+st.sidebar.caption("EC591 Country Team Project · Vietnam. Live data: World Bank and IMF APIs, refreshed every 24 h. "
+                   "Sections 3–4 also use the team's WITS CSV files (partners, products, RCA, gravity), updated by hand; "
+                   "each chart names its source.")
 nav.run()
