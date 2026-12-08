@@ -1,0 +1,2492 @@
+iso3,country,region,year,score,rank
+DNK,Denmark,WE/EU,2012,90.0,
+FIN,Finland,WE/EU,2012,90.0,
+NZL,New Zealand,AP,2012,90.0,
+SWE,Sweden,WE/EU,2012,88.0,
+SGP,Singapore,AP,2012,87.0,
+CHE,Switzerland,WE/EU,2012,86.0,
+AUS,Australia,AP,2012,85.0,
+NOR,Norway,WE/EU,2012,85.0,
+CAN,Canada,AME,2012,84.0,
+NLD,Netherlands,WE/EU,2012,84.0,
+ISL,Iceland,WE/EU,2012,82.0,
+LUX,Luxembourg,WE/EU,2012,80.0,
+DEU,Germany,WE/EU,2012,79.0,
+HKG,Hong Kong,AP,2012,77.0,
+BRB,Barbados,AME,2012,76.0,
+BEL,Belgium,WE/EU,2012,75.0,
+GBR,United Kingdom,WE/EU,2012,74.0,
+JPN,Japan,AP,2012,74.0,
+USA,United States of America,AME,2012,73.0,
+CHL,Chile,AME,2012,72.0,
+URY,Uruguay,AME,2012,72.0,
+BHS,Bahamas,AME,2012,71.0,
+FRA,France,WE/EU,2012,71.0,
+LCA,Saint Lucia,AME,2012,71.0,
+IRL,Ireland,WE/EU,2012,69.0,
+AUT,Austria,WE/EU,2012,69.0,
+QAT,Qatar,MENA,2012,68.0,
+ARE,United Arab Emirates,MENA,2012,68.0,
+CYP,Cyprus,WE/EU,2012,66.0,
+BWA,Botswana,SSA,2012,65.0,
+ESP,Spain,WE/EU,2012,65.0,
+EST,Estonia,WE/EU,2012,64.0,
+BTN,Bhutan,AP,2012,63.0,
+PRT,Portugal,WE/EU,2012,63.0,
+VCT,Saint Vincent and the Grenadines,AME,2012,62.0,
+SVN,Slovenia,WE/EU,2012,61.0,
+TWN,Taiwan,AP,2012,61.0,
+CPV,Cabo Verde,SSA,2012,60.0,
+ISR,Israel,MENA,2012,60.0,
+DMA,Dominica,AME,2012,58.0,
+POL,Poland,WE/EU,2012,58.0,
+MUS,Mauritius,SSA,2012,57.0,
+MLT,Malta,WE/EU,2012,57.0,
+KOR,"Korea, South",AP,2012,56.0,
+BRN,Brunei Darussalam,AP,2012,55.0,
+HUN,Hungary,WE/EU,2012,55.0,
+CRI,Costa Rica,AME,2012,54.0,
+LTU,Lithuania,WE/EU,2012,54.0,
+RWA,Rwanda,SSA,2012,53.0,
+GEO,Georgia,ECA,2012,52.0,
+SYC,Seychelles,SSA,2012,52.0,
+BHR,Bahrain,MENA,2012,51.0,
+LVA,Latvia,WE/EU,2012,49.0,
+MYS,Malaysia,AP,2012,49.0,
+CZE,Czechia,WE/EU,2012,49.0,
+TUR,Turkey,ECA,2012,49.0,
+CUB,Cuba,AME,2012,48.0,
+JOR,Jordan,MENA,2012,48.0,
+NAM,Namibia,SSA,2012,48.0,
+OMN,Oman,MENA,2012,47.0,
+SVK,Slovakia,WE/EU,2012,46.0,
+HRV,Croatia,WE/EU,2012,46.0,
+GHA,Ghana,SSA,2012,45.0,
+LSO,Lesotho,SSA,2012,45.0,
+KWT,Kuwait,MENA,2012,44.0,
+SAU,Saudi Arabia,MENA,2012,44.0,
+ROU,Romania,WE/EU,2012,44.0,
+BRA,Brazil,AME,2012,43.0,
+MKD,North Macedonia,ECA,2012,43.0,
+ZAF,South Africa,SSA,2012,43.0,
+BIH,Bosnia and Herzegovina,ECA,2012,42.0,
+ITA,Italy,WE/EU,2012,42.0,
+STP,Sao Tome and Principe,SSA,2012,42.0,
+LBR,Liberia,SSA,2012,41.0,
+MNE,Montenegro,ECA,2012,41.0,
+BGR,Bulgaria,WE/EU,2012,41.0,
+TUN,Tunisia,MENA,2012,41.0,
+LKA,Sri Lanka,AP,2012,40.0,
+CHN,China,AP,2012,39.0,
+SRB,Serbia,ECA,2012,39.0,
+TTO,Trinidad and Tobago,AME,2012,39.0,
+BFA,Burkina Faso,SSA,2012,38.0,
+SLV,El Salvador,AME,2012,38.0,
+JAM,Jamaica,AME,2012,38.0,
+PAN,Panama,AME,2012,38.0,
+PER,Peru,AME,2012,38.0,
+SWZ,Eswatini,SSA,2012,37.0,
+MWI,Malawi,SSA,2012,37.0,
+MAR,Morocco,MENA,2012,37.0,
+SUR,Suriname,AME,2012,37.0,
+THA,Thailand,AP,2012,37.0,
+ZMB,Zambia,SSA,2012,37.0,
+BEN,Benin,SSA,2012,36.0,
+COL,Colombia,AME,2012,36.0,
+DJI,Djibouti,SSA,2012,36.0,
+IND,India,AP,2012,36.0,
+MDA,Moldova,ECA,2012,36.0,
+MNG,Mongolia,AP,2012,36.0,
+GRC,Greece,WE/EU,2012,36.0,
+SEN,Senegal,SSA,2012,36.0,
+ARG,Argentina,AME,2012,35.0,
+GAB,Gabon,SSA,2012,35.0,
+TZA,Tanzania,SSA,2012,35.0,
+DZA,Algeria,MENA,2012,34.0,
+ARM,Armenia,ECA,2012,34.0,
+BOL,Bolivia,AME,2012,34.0,
+GMB,Gambia,SSA,2012,34.0,
+KSV,Kosovo,ECA,2012,34.0,
+MLI,Mali,SSA,2012,34.0,
+MEX,Mexico,AME,2012,34.0,
+PHL,Philippines,AP,2012,34.0,
+ALB,Albania,ECA,2012,33.0,
+ETH,Ethiopia,SSA,2012,33.0,
+GTM,Guatemala,AME,2012,33.0,
+NER,Niger,SSA,2012,33.0,
+TLS,Timor-Leste,AP,2012,33.0,
+DOM,Dominican Republic,AME,2012,32.0,
+ECU,Ecuador,AME,2012,32.0,
+EGY,Egypt,MENA,2012,32.0,
+IDN,Indonesia,AP,2012,32.0,
+MDG,Madagascar,SSA,2012,32.0,
+BLR,Belarus,ECA,2012,31.0,
+MRT,Mauritania,SSA,2012,31.0,
+MOZ,Mozambique,SSA,2012,31.0,
+SLE,Sierra Leone,SSA,2012,31.0,
+VNM,Vietnam,AP,2012,31.0,
+LBN,Lebanon,MENA,2012,30.0,
+TGO,Togo,SSA,2012,30.0,
+CIV,Cote d'Ivoire,SSA,2012,29.0,
+NIC,Nicaragua,AME,2012,29.0,
+UGA,Uganda,SSA,2012,29.0,
+COM,Comoros,SSA,2012,28.0,
+GUY,Guyana,AME,2012,28.0,
+HND,Honduras,AME,2012,28.0,
+IRN,Iran,MENA,2012,28.0,
+KAZ,Kazakhstan,ECA,2012,28.0,
+RUS,Russia,ECA,2012,28.0,
+AZE,Azerbaijan,ECA,2012,27.0,
+KEN,Kenya,SSA,2012,27.0,
+NPL,Nepal,AP,2012,27.0,
+NGA,Nigeria,SSA,2012,27.0,
+PAK,Pakistan,AP,2012,27.0,
+BGD,Bangladesh,AP,2012,26.0,
+CMR,Cameroon,SSA,2012,26.0,
+CAF,Central African Republic,SSA,2012,26.0,
+COG,Congo,SSA,2012,26.0,
+SYR,Syria,MENA,2012,26.0,
+UKR,Ukraine,ECA,2012,26.0,
+ERI,Eritrea,SSA,2012,25.0,
+GNB,Guinea Bissau,SSA,2012,25.0,
+PNG,Papua New Guinea,AP,2012,25.0,
+PRY,Paraguay,AME,2012,25.0,
+GIN,Guinea,SSA,2012,24.0,
+KGZ,Kyrgyzstan,ECA,2012,24.0,
+YEM,Yemen,MENA,2012,23.0,
+AGO,Angola,SSA,2012,22.0,
+KHM,Cambodia,AP,2012,22.0,
+TJK,Tajikistan,ECA,2012,22.0,
+COD,Democratic Republic of the Congo,SSA,2012,21.0,
+LAO,Laos,AP,2012,21.0,
+LBY,Libya,MENA,2012,21.0,
+GNQ,Equatorial Guinea,SSA,2012,20.0,
+ZWE,Zimbabwe,SSA,2012,20.0,
+BDI,Burundi,SSA,2012,19.0,
+TCD,Chad,SSA,2012,19.0,
+HTI,Haiti,AME,2012,19.0,
+VEN,Venezuela,AME,2012,19.0,
+IRQ,Iraq,MENA,2012,18.0,
+TKM,Turkmenistan,ECA,2012,17.0,
+UZB,Uzbekistan,ECA,2012,17.0,
+MMR,Myanmar,AP,2012,15.0,
+SDN,Sudan,SSA,2012,13.0,
+AFG,Afghanistan,AP,2012,8.0,
+PRK,"Korea, North",AP,2012,8.0,
+SOM,Somalia,SSA,2012,8.0,
+DNK,Denmark,WE/EU,2013,91.0,
+NZL,New Zealand,AP,2013,91.0,
+FIN,Finland,WE/EU,2013,89.0,
+SWE,Sweden,WE/EU,2013,89.0,
+NOR,Norway,WE/EU,2013,86.0,
+SGP,Singapore,AP,2013,86.0,
+CHE,Switzerland,WE/EU,2013,85.0,
+NLD,Netherlands,WE/EU,2013,83.0,
+AUS,Australia,AP,2013,81.0,
+CAN,Canada,AME,2013,81.0,
+LUX,Luxembourg,WE/EU,2013,80.0,
+ISL,Iceland,WE/EU,2013,78.0,
+DEU,Germany,WE/EU,2013,78.0,
+GBR,United Kingdom,WE/EU,2013,76.0,
+BRB,Barbados,AME,2013,75.0,
+HKG,Hong Kong,AP,2013,75.0,
+BEL,Belgium,WE/EU,2013,75.0,
+JPN,Japan,AP,2013,74.0,
+USA,United States of America,AME,2013,73.0,
+URY,Uruguay,AME,2013,73.0,
+IRL,Ireland,WE/EU,2013,72.0,
+BHS,Bahamas,AME,2013,71.0,
+CHL,Chile,AME,2013,71.0,
+FRA,France,WE/EU,2013,71.0,
+LCA,Saint Lucia,AME,2013,71.0,
+AUT,Austria,WE/EU,2013,69.0,
+ARE,United Arab Emirates,MENA,2013,69.0,
+EST,Estonia,WE/EU,2013,68.0,
+QAT,Qatar,MENA,2013,68.0,
+BWA,Botswana,SSA,2013,64.0,
+BTN,Bhutan,AP,2013,63.0,
+CYP,Cyprus,WE/EU,2013,63.0,
+PRT,Portugal,WE/EU,2013,62.0,
+VCT,Saint Vincent and the Grenadines,AME,2013,62.0,
+ISR,Israel,MENA,2013,61.0,
+TWN,Taiwan,AP,2013,61.0,
+BRN,Brunei Darussalam,AP,2013,60.0,
+POL,Poland,WE/EU,2013,60.0,
+ESP,Spain,WE/EU,2013,59.0,
+CPV,Cabo Verde,SSA,2013,58.0,
+DMA,Dominica,AME,2013,58.0,
+LTU,Lithuania,WE/EU,2013,57.0,
+SVN,Slovenia,WE/EU,2013,57.0,
+MLT,Malta,WE/EU,2013,56.0,
+KOR,"Korea, South",AP,2013,55.0,
+SYC,Seychelles,SSA,2013,54.0,
+HUN,Hungary,WE/EU,2013,54.0,
+CRI,Costa Rica,AME,2013,53.0,
+LVA,Latvia,WE/EU,2013,53.0,
+RWA,Rwanda,SSA,2013,53.0,
+MUS,Mauritius,SSA,2013,52.0,
+MYS,Malaysia,AP,2013,50.0,
+TUR,Turkey,ECA,2013,50.0,
+GEO,Georgia,ECA,2013,49.0,
+LSO,Lesotho,SSA,2013,49.0,
+BHR,Bahrain,MENA,2013,48.0,
+NAM,Namibia,SSA,2013,48.0,
+CZE,Czechia,WE/EU,2013,48.0,
+HRV,Croatia,WE/EU,2013,48.0,
+OMN,Oman,MENA,2013,47.0,
+SVK,Slovakia,WE/EU,2013,47.0,
+CUB,Cuba,AME,2013,46.0,
+GHA,Ghana,SSA,2013,46.0,
+SAU,Saudi Arabia,MENA,2013,46.0,
+JOR,Jordan,MENA,2013,45.0,
+MNE,Montenegro,ECA,2013,44.0,
+MKD,North Macedonia,ECA,2013,44.0,
+KWT,Kuwait,MENA,2013,43.0,
+ITA,Italy,WE/EU,2013,43.0,
+ROU,Romania,WE/EU,2013,43.0,
+BIH,Bosnia and Herzegovina,ECA,2013,42.0,
+BRA,Brazil,AME,2013,42.0,
+STP,Sao Tome and Principe,SSA,2013,42.0,
+SRB,Serbia,ECA,2013,42.0,
+ZAF,South Africa,SSA,2013,42.0,
+SEN,Senegal,SSA,2013,41.0,
+BGR,Bulgaria,WE/EU,2013,41.0,
+TUN,Tunisia,MENA,2013,41.0,
+CHN,China,AP,2013,40.0,
+GRC,Greece,WE/EU,2013,40.0,
+SWZ,Eswatini,SSA,2013,39.0,
+BFA,Burkina Faso,SSA,2013,38.0,
+SLV,El Salvador,AME,2013,38.0,
+JAM,Jamaica,AME,2013,38.0,
+LBR,Liberia,SSA,2013,38.0,
+MNG,Mongolia,AP,2013,38.0,
+PER,Peru,AME,2013,38.0,
+TTO,Trinidad and Tobago,AME,2013,38.0,
+ZMB,Zambia,SSA,2013,38.0,
+MWI,Malawi,SSA,2013,37.0,
+MAR,Morocco,MENA,2013,37.0,
+LKA,Sri Lanka,AP,2013,37.0,
+DZA,Algeria,MENA,2013,36.0,
+ARM,Armenia,ECA,2013,36.0,
+BEN,Benin,SSA,2013,36.0,
+COL,Colombia,AME,2013,36.0,
+DJI,Djibouti,SSA,2013,36.0,
+IND,India,AP,2013,36.0,
+PHL,Philippines,AP,2013,36.0,
+SUR,Suriname,AME,2013,36.0,
+ECU,Ecuador,AME,2013,35.0,
+MDA,Moldova,ECA,2013,35.0,
+PAN,Panama,AME,2013,35.0,
+THA,Thailand,AP,2013,35.0,
+ARG,Argentina,AME,2013,34.0,
+BOL,Bolivia,AME,2013,34.0,
+GAB,Gabon,SSA,2013,34.0,
+MEX,Mexico,AME,2013,34.0,
+NER,Niger,SSA,2013,34.0,
+ETH,Ethiopia,SSA,2013,33.0,
+KSV,Kosovo,ECA,2013,33.0,
+TZA,Tanzania,SSA,2013,33.0,
+EGY,Egypt,MENA,2013,32.0,
+IDN,Indonesia,AP,2013,32.0,
+ALB,Albania,ECA,2013,31.0,
+NPL,Nepal,AP,2013,31.0,
+VNM,Vietnam,AP,2013,31.0,
+MRT,Mauritania,SSA,2013,30.0,
+MOZ,Mozambique,SSA,2013,30.0,
+SLE,Sierra Leone,SSA,2013,30.0,
+TLS,Timor-Leste,AP,2013,30.0,
+BLR,Belarus,ECA,2013,29.0,
+DOM,Dominican Republic,AME,2013,29.0,
+GTM,Guatemala,AME,2013,29.0,
+TGO,Togo,SSA,2013,29.0,
+AZE,Azerbaijan,ECA,2013,28.0,
+COM,Comoros,SSA,2013,28.0,
+GMB,Gambia,SSA,2013,28.0,
+LBN,Lebanon,MENA,2013,28.0,
+MDG,Madagascar,SSA,2013,28.0,
+MLI,Mali,SSA,2013,28.0,
+NIC,Nicaragua,AME,2013,28.0,
+PAK,Pakistan,AP,2013,28.0,
+RUS,Russia,ECA,2013,28.0,
+BGD,Bangladesh,AP,2013,27.0,
+CIV,Cote d'Ivoire,SSA,2013,27.0,
+GUY,Guyana,AME,2013,27.0,
+KEN,Kenya,SSA,2013,27.0,
+HND,Honduras,AME,2013,26.0,
+KAZ,Kazakhstan,ECA,2013,26.0,
+LAO,Laos,AP,2013,26.0,
+UGA,Uganda,SSA,2013,26.0,
+CMR,Cameroon,SSA,2013,25.0,
+CAF,Central African Republic,SSA,2013,25.0,
+IRN,Iran,MENA,2013,25.0,
+NGA,Nigeria,SSA,2013,25.0,
+PNG,Papua New Guinea,AP,2013,25.0,
+UKR,Ukraine,ECA,2013,25.0,
+GIN,Guinea,SSA,2013,24.0,
+KGZ,Kyrgyzstan,ECA,2013,24.0,
+PRY,Paraguay,AME,2013,24.0,
+AGO,Angola,SSA,2013,23.0,
+COG,Congo,SSA,2013,22.0,
+COD,Democratic Republic of the Congo,SSA,2013,22.0,
+TJK,Tajikistan,ECA,2013,22.0,
+BDI,Burundi,SSA,2013,21.0,
+MMR,Myanmar,AP,2013,21.0,
+ZWE,Zimbabwe,SSA,2013,21.0,
+KHM,Cambodia,AP,2013,20.0,
+ERI,Eritrea,SSA,2013,20.0,
+VEN,Venezuela,AME,2013,20.0,
+TCD,Chad,SSA,2013,19.0,
+GNQ,Equatorial Guinea,SSA,2013,19.0,
+GNB,Guinea Bissau,SSA,2013,19.0,
+HTI,Haiti,AME,2013,19.0,
+YEM,Yemen,MENA,2013,18.0,
+SYR,Syria,MENA,2013,17.0,
+TKM,Turkmenistan,ECA,2013,17.0,
+UZB,Uzbekistan,ECA,2013,17.0,
+IRQ,Iraq,MENA,2013,16.0,
+LBY,Libya,MENA,2013,15.0,
+SSD,South Sudan,SSA,2013,14.0,
+SDN,Sudan,SSA,2013,11.0,
+AFG,Afghanistan,AP,2013,8.0,
+PRK,"Korea, North",AP,2013,8.0,
+SOM,Somalia,SSA,2013,8.0,
+DNK,Denmark,WE/EU,2014,92.0,
+NZL,New Zealand,AP,2014,91.0,
+FIN,Finland,WE/EU,2014,89.0,
+SWE,Sweden,WE/EU,2014,87.0,
+NOR,Norway,WE/EU,2014,86.0,
+CHE,Switzerland,WE/EU,2014,86.0,
+SGP,Singapore,AP,2014,84.0,
+NLD,Netherlands,WE/EU,2014,83.0,
+LUX,Luxembourg,WE/EU,2014,82.0,
+CAN,Canada,AME,2014,81.0,
+AUS,Australia,AP,2014,80.0,
+ISL,Iceland,WE/EU,2014,79.0,
+DEU,Germany,WE/EU,2014,79.0,
+GBR,United Kingdom,WE/EU,2014,78.0,
+BEL,Belgium,WE/EU,2014,76.0,
+JPN,Japan,AP,2014,76.0,
+BRB,Barbados,AME,2014,74.0,
+IRL,Ireland,WE/EU,2014,74.0,
+HKG,Hong Kong,AP,2014,74.0,
+USA,United States of America,AME,2014,74.0,
+CHL,Chile,AME,2014,73.0,
+URY,Uruguay,AME,2014,73.0,
+AUT,Austria,WE/EU,2014,72.0,
+BHS,Bahamas,AME,2014,71.0,
+LCA,Saint Lucia,AME,2014,71.0,
+ARE,United Arab Emirates,MENA,2014,70.0,
+EST,Estonia,WE/EU,2014,69.0,
+FRA,France,WE/EU,2014,69.0,
+QAT,Qatar,MENA,2014,69.0,
+BTN,Bhutan,AP,2014,65.0,
+BWA,Botswana,SSA,2014,63.0,
+PRT,Portugal,WE/EU,2014,63.0,
+CYP,Cyprus,WE/EU,2014,63.0,
+VCT,Saint Vincent and the Grenadines,AME,2014,62.0,
+POL,Poland,WE/EU,2014,61.0,
+TWN,Taiwan,AP,2014,61.0,
+ISR,Israel,MENA,2014,60.0,
+ESP,Spain,WE/EU,2014,60.0,
+DMA,Dominica,AME,2014,58.0,
+LTU,Lithuania,WE/EU,2014,58.0,
+SVN,Slovenia,WE/EU,2014,58.0,
+CPV,Cabo Verde,SSA,2014,57.0,
+KOR,"Korea, South",AP,2014,55.0,
+LVA,Latvia,WE/EU,2014,55.0,
+SYC,Seychelles,SSA,2014,55.0,
+MLT,Malta,WE/EU,2014,55.0,
+CRI,Costa Rica,AME,2014,54.0,
+MUS,Mauritius,SSA,2014,54.0,
+HUN,Hungary,WE/EU,2014,54.0,
+GEO,Georgia,ECA,2014,52.0,
+MYS,Malaysia,AP,2014,52.0,
+CZE,Czechia,WE/EU,2014,51.0,
+SVK,Slovakia,WE/EU,2014,50.0,
+BHR,Bahrain,MENA,2014,49.0,
+JOR,Jordan,MENA,2014,49.0,
+LSO,Lesotho,SSA,2014,49.0,
+NAM,Namibia,SSA,2014,49.0,
+RWA,Rwanda,SSA,2014,49.0,
+SAU,Saudi Arabia,MENA,2014,49.0,
+GHA,Ghana,SSA,2014,48.0,
+HRV,Croatia,WE/EU,2014,48.0,
+CUB,Cuba,AME,2014,46.0,
+MKD,North Macedonia,ECA,2014,45.0,
+OMN,Oman,MENA,2014,45.0,
+TUR,Turkey,ECA,2014,45.0,
+KWT,Kuwait,MENA,2014,44.0,
+ZAF,South Africa,SSA,2014,44.0,
+BRA,Brazil,AME,2014,43.0,
+SWZ,Eswatini,SSA,2014,43.0,
+ITA,Italy,WE/EU,2014,43.0,
+GRC,Greece,WE/EU,2014,43.0,
+SEN,Senegal,SSA,2014,43.0,
+ROU,Romania,WE/EU,2014,43.0,
+BGR,Bulgaria,WE/EU,2014,43.0,
+MNE,Montenegro,ECA,2014,42.0,
+STP,Sao Tome and Principe,SSA,2014,42.0,
+SRB,Serbia,ECA,2014,41.0,
+TUN,Tunisia,MENA,2014,40.0,
+BEN,Benin,SSA,2014,39.0,
+BIH,Bosnia and Herzegovina,ECA,2014,39.0,
+SLV,El Salvador,AME,2014,39.0,
+MNG,Mongolia,AP,2014,39.0,
+MAR,Morocco,MENA,2014,39.0,
+BFA,Burkina Faso,SSA,2014,38.0,
+IND,India,AP,2014,38.0,
+JAM,Jamaica,AME,2014,38.0,
+PER,Peru,AME,2014,38.0,
+PHL,Philippines,AP,2014,38.0,
+LKA,Sri Lanka,AP,2014,38.0,
+THA,Thailand,AP,2014,38.0,
+TTO,Trinidad and Tobago,AME,2014,38.0,
+ZMB,Zambia,SSA,2014,38.0,
+ARM,Armenia,ECA,2014,37.0,
+COL,Colombia,AME,2014,37.0,
+EGY,Egypt,MENA,2014,37.0,
+GAB,Gabon,SSA,2014,37.0,
+LBR,Liberia,SSA,2014,37.0,
+PAN,Panama,AME,2014,37.0,
+DZA,Algeria,MENA,2014,36.0,
+CHN,China,AP,2014,36.0,
+SUR,Suriname,AME,2014,36.0,
+BOL,Bolivia,AME,2014,35.0,
+MEX,Mexico,AME,2014,35.0,
+MDA,Moldova,ECA,2014,35.0,
+NER,Niger,SSA,2014,35.0,
+ARG,Argentina,AME,2014,34.0,
+DJI,Djibouti,SSA,2014,34.0,
+IDN,Indonesia,AP,2014,34.0,
+ALB,Albania,ECA,2014,33.0,
+ECU,Ecuador,AME,2014,33.0,
+ETH,Ethiopia,SSA,2014,33.0,
+KSV,Kosovo,ECA,2014,33.0,
+MWI,Malawi,SSA,2014,33.0,
+CIV,Cote d'Ivoire,SSA,2014,32.0,
+DOM,Dominican Republic,AME,2014,32.0,
+GTM,Guatemala,AME,2014,32.0,
+MLI,Mali,SSA,2014,32.0,
+BLR,Belarus,ECA,2014,31.0,
+MOZ,Mozambique,SSA,2014,31.0,
+SLE,Sierra Leone,SSA,2014,31.0,
+TZA,Tanzania,SSA,2014,31.0,
+VNM,Vietnam,AP,2014,31.0,
+GUY,Guyana,AME,2014,30.0,
+MRT,Mauritania,SSA,2014,30.0,
+AZE,Azerbaijan,ECA,2014,29.0,
+GMB,Gambia,SSA,2014,29.0,
+HND,Honduras,AME,2014,29.0,
+KAZ,Kazakhstan,ECA,2014,29.0,
+NPL,Nepal,AP,2014,29.0,
+PAK,Pakistan,AP,2014,29.0,
+TGO,Togo,SSA,2014,29.0,
+MDG,Madagascar,SSA,2014,28.0,
+NIC,Nicaragua,AME,2014,28.0,
+TLS,Timor-Leste,AP,2014,28.0,
+CMR,Cameroon,SSA,2014,27.0,
+IRN,Iran,MENA,2014,27.0,
+KGZ,Kyrgyzstan,ECA,2014,27.0,
+LBN,Lebanon,MENA,2014,27.0,
+NGA,Nigeria,SSA,2014,27.0,
+RUS,Russia,ECA,2014,27.0,
+COM,Comoros,SSA,2014,26.0,
+UGA,Uganda,SSA,2014,26.0,
+UKR,Ukraine,ECA,2014,26.0,
+BGD,Bangladesh,AP,2014,25.0,
+GIN,Guinea,SSA,2014,25.0,
+KEN,Kenya,SSA,2014,25.0,
+LAO,Laos,AP,2014,25.0,
+PNG,Papua New Guinea,AP,2014,25.0,
+CAF,Central African Republic,SSA,2014,24.0,
+PRY,Paraguay,AME,2014,24.0,
+COG,Congo,SSA,2014,23.0,
+TJK,Tajikistan,ECA,2014,23.0,
+TCD,Chad,SSA,2014,22.0,
+COD,Democratic Republic of the Congo,SSA,2014,22.0,
+KHM,Cambodia,AP,2014,21.0,
+MMR,Myanmar,AP,2014,21.0,
+ZWE,Zimbabwe,SSA,2014,21.0,
+BDI,Burundi,SSA,2014,20.0,
+SYR,Syria,MENA,2014,20.0,
+AGO,Angola,SSA,2014,19.0,
+GNB,Guinea Bissau,SSA,2014,19.0,
+HTI,Haiti,AME,2014,19.0,
+VEN,Venezuela,AME,2014,19.0,
+YEM,Yemen,MENA,2014,19.0,
+ERI,Eritrea,SSA,2014,18.0,
+LBY,Libya,MENA,2014,18.0,
+UZB,Uzbekistan,ECA,2014,18.0,
+TKM,Turkmenistan,ECA,2014,17.0,
+IRQ,Iraq,MENA,2014,16.0,
+SSD,South Sudan,SSA,2014,15.0,
+AFG,Afghanistan,AP,2014,12.0,
+SDN,Sudan,SSA,2014,11.0,
+PRK,"Korea, North",AP,2014,8.0,
+SOM,Somalia,SSA,2014,8.0,
+DNK,Denmark,WE/EU,2015,91.0,
+NZL,New Zealand,AP,2015,91.0,
+FIN,Finland,WE/EU,2015,90.0,
+SWE,Sweden,WE/EU,2015,89.0,
+NOR,Norway,WE/EU,2015,88.0,
+CHE,Switzerland,WE/EU,2015,86.0,
+LUX,Luxembourg,WE/EU,2015,85.0,
+SGP,Singapore,AP,2015,85.0,
+NLD,Netherlands,WE/EU,2015,84.0,
+CAN,Canada,AME,2015,83.0,
+DEU,Germany,WE/EU,2015,81.0,
+GBR,United Kingdom,WE/EU,2015,81.0,
+AUS,Australia,AP,2015,79.0,
+ISL,Iceland,WE/EU,2015,79.0,
+BEL,Belgium,WE/EU,2015,77.0,
+AUT,Austria,WE/EU,2015,76.0,
+USA,United States of America,AME,2015,76.0,
+IRL,Ireland,WE/EU,2015,75.0,
+HKG,Hong Kong,AP,2015,75.0,
+JPN,Japan,AP,2015,75.0,
+URY,Uruguay,AME,2015,74.0,
+QAT,Qatar,MENA,2015,71.0,
+CHL,Chile,AME,2015,70.0,
+EST,Estonia,WE/EU,2015,70.0,
+FRA,France,WE/EU,2015,70.0,
+ARE,United Arab Emirates,MENA,2015,70.0,
+BTN,Bhutan,AP,2015,65.0,
+PRT,Portugal,WE/EU,2015,64.0,
+BWA,Botswana,SSA,2015,63.0,
+POL,Poland,WE/EU,2015,63.0,
+TWN,Taiwan,AP,2015,62.0,
+ISR,Israel,MENA,2015,61.0,
+CYP,Cyprus,WE/EU,2015,61.0,
+SVN,Slovenia,WE/EU,2015,60.0,
+MLT,Malta,WE/EU,2015,60.0,
+LTU,Lithuania,WE/EU,2015,59.0,
+ESP,Spain,WE/EU,2015,58.0,
+LVA,Latvia,WE/EU,2015,56.0,
+CZE,Czechia,WE/EU,2015,56.0,
+CPV,Cabo Verde,SSA,2015,55.0,
+CRI,Costa Rica,AME,2015,55.0,
+SYC,Seychelles,SSA,2015,55.0,
+KOR,"Korea, South",AP,2015,54.0,
+RWA,Rwanda,SSA,2015,54.0,
+JOR,Jordan,MENA,2015,53.0,
+MUS,Mauritius,SSA,2015,53.0,
+NAM,Namibia,SSA,2015,53.0,
+GEO,Georgia,ECA,2015,52.0,
+SAU,Saudi Arabia,MENA,2015,52.0,
+BHR,Bahrain,MENA,2015,51.0,
+SVK,Slovakia,WE/EU,2015,51.0,
+HRV,Croatia,WE/EU,2015,51.0,
+HUN,Hungary,WE/EU,2015,51.0,
+MYS,Malaysia,AP,2015,50.0,
+KWT,Kuwait,MENA,2015,49.0,
+CUB,Cuba,AME,2015,47.0,
+GHA,Ghana,SSA,2015,47.0,
+GRC,Greece,WE/EU,2015,46.0,
+ROU,Romania,WE/EU,2015,46.0,
+OMN,Oman,MENA,2015,45.0,
+LSO,Lesotho,SSA,2015,44.0,
+MNE,Montenegro,ECA,2015,44.0,
+ITA,Italy,WE/EU,2015,44.0,
+SEN,Senegal,SSA,2015,44.0,
+ZAF,South Africa,SSA,2015,44.0,
+MKD,North Macedonia,ECA,2015,42.0,
+STP,Sao Tome and Principe,SSA,2015,42.0,
+TUR,Turkey,ECA,2015,42.0,
+JAM,Jamaica,AME,2015,41.0,
+BGR,Bulgaria,WE/EU,2015,41.0,
+SRB,Serbia,ECA,2015,40.0,
+SLV,El Salvador,AME,2015,39.0,
+MNG,Mongolia,AP,2015,39.0,
+PAN,Panama,AME,2015,39.0,
+TTO,Trinidad and Tobago,AME,2015,39.0,
+BIH,Bosnia and Herzegovina,ECA,2015,38.0,
+BRA,Brazil,AME,2015,38.0,
+BFA,Burkina Faso,SSA,2015,38.0,
+IND,India,AP,2015,38.0,
+THA,Thailand,AP,2015,38.0,
+TUN,Tunisia,MENA,2015,38.0,
+ZMB,Zambia,SSA,2015,38.0,
+BEN,Benin,SSA,2015,37.0,
+CHN,China,AP,2015,37.0,
+COL,Colombia,AME,2015,37.0,
+LBR,Liberia,SSA,2015,37.0,
+LKA,Sri Lanka,AP,2015,37.0,
+ALB,Albania,ECA,2015,36.0,
+DZA,Algeria,MENA,2015,36.0,
+EGY,Egypt,MENA,2015,36.0,
+IDN,Indonesia,AP,2015,36.0,
+MAR,Morocco,MENA,2015,36.0,
+PER,Peru,AME,2015,36.0,
+SUR,Suriname,AME,2015,36.0,
+ARM,Armenia,ECA,2015,35.0,
+MLI,Mali,SSA,2015,35.0,
+PHL,Philippines,AP,2015,35.0,
+BOL,Bolivia,AME,2015,34.0,
+DJI,Djibouti,SSA,2015,34.0,
+GAB,Gabon,SSA,2015,34.0,
+NER,Niger,SSA,2015,34.0,
+DOM,Dominican Republic,AME,2015,33.0,
+ETH,Ethiopia,SSA,2015,33.0,
+KSV,Kosovo,ECA,2015,33.0,
+MDA,Moldova,ECA,2015,33.0,
+ARG,Argentina,AME,2015,32.0,
+BLR,Belarus,ECA,2015,32.0,
+CIV,Cote d'Ivoire,SSA,2015,32.0,
+ECU,Ecuador,AME,2015,32.0,
+TGO,Togo,SSA,2015,32.0,
+HND,Honduras,AME,2015,31.0,
+MWI,Malawi,SSA,2015,31.0,
+MRT,Mauritania,SSA,2015,31.0,
+MEX,Mexico,AME,2015,31.0,
+MOZ,Mozambique,SSA,2015,31.0,
+VNM,Vietnam,AP,2015,31.0,
+PAK,Pakistan,AP,2015,30.0,
+TZA,Tanzania,SSA,2015,30.0,
+AZE,Azerbaijan,ECA,2015,29.0,
+GUY,Guyana,AME,2015,29.0,
+RUS,Russia,ECA,2015,29.0,
+SLE,Sierra Leone,SSA,2015,29.0,
+GMB,Gambia,SSA,2015,28.0,
+GTM,Guatemala,AME,2015,28.0,
+KAZ,Kazakhstan,ECA,2015,28.0,
+KGZ,Kyrgyzstan,ECA,2015,28.0,
+LBN,Lebanon,MENA,2015,28.0,
+MDG,Madagascar,SSA,2015,28.0,
+TLS,Timor-Leste,AP,2015,28.0,
+CMR,Cameroon,SSA,2015,27.0,
+IRN,Iran,MENA,2015,27.0,
+NPL,Nepal,AP,2015,27.0,
+NIC,Nicaragua,AME,2015,27.0,
+PRY,Paraguay,AME,2015,27.0,
+UKR,Ukraine,ECA,2015,27.0,
+COM,Comoros,SSA,2015,26.0,
+NGA,Nigeria,SSA,2015,26.0,
+TJK,Tajikistan,ECA,2015,26.0,
+BGD,Bangladesh,AP,2015,25.0,
+GIN,Guinea,SSA,2015,25.0,
+KEN,Kenya,SSA,2015,25.0,
+LAO,Laos,AP,2015,25.0,
+PNG,Papua New Guinea,AP,2015,25.0,
+UGA,Uganda,SSA,2015,25.0,
+CAF,Central African Republic,SSA,2015,24.0,
+COG,Congo,SSA,2015,23.0,
+TCD,Chad,SSA,2015,22.0,
+COD,Democratic Republic of the Congo,SSA,2015,22.0,
+MMR,Myanmar,AP,2015,22.0,
+BDI,Burundi,SSA,2015,21.0,
+KHM,Cambodia,AP,2015,21.0,
+ZWE,Zimbabwe,SSA,2015,21.0,
+UZB,Uzbekistan,ECA,2015,19.0,
+ERI,Eritrea,SSA,2015,18.0,
+SYR,Syria,MENA,2015,18.0,
+TKM,Turkmenistan,ECA,2015,18.0,
+YEM,Yemen,MENA,2015,18.0,
+GNB,Guinea Bissau,SSA,2015,17.0,
+HTI,Haiti,AME,2015,17.0,
+VEN,Venezuela,AME,2015,17.0,
+IRQ,Iraq,MENA,2015,16.0,
+LBY,Libya,MENA,2015,16.0,
+AGO,Angola,SSA,2015,15.0,
+SSD,South Sudan,SSA,2015,15.0,
+SDN,Sudan,SSA,2015,12.0,
+AFG,Afghanistan,AP,2015,11.0,
+PRK,"Korea, North",AP,2015,8.0,
+SOM,Somalia,SSA,2015,8.0,
+DNK,Denmark,WE/EU,2016,90.0,
+NZL,New Zealand,AP,2016,90.0,
+FIN,Finland,WE/EU,2016,89.0,
+SWE,Sweden,WE/EU,2016,88.0,
+CHE,Switzerland,WE/EU,2016,86.0,
+NOR,Norway,WE/EU,2016,85.0,
+SGP,Singapore,AP,2016,84.0,
+NLD,Netherlands,WE/EU,2016,83.0,
+CAN,Canada,AME,2016,82.0,
+LUX,Luxembourg,WE/EU,2016,81.0,
+DEU,Germany,WE/EU,2016,81.0,
+GBR,United Kingdom,WE/EU,2016,81.0,
+AUS,Australia,AP,2016,79.0,
+ISL,Iceland,WE/EU,2016,78.0,
+HKG,Hong Kong,AP,2016,77.0,
+BEL,Belgium,WE/EU,2016,77.0,
+AUT,Austria,WE/EU,2016,75.0,
+USA,United States of America,AME,2016,74.0,
+IRL,Ireland,WE/EU,2016,73.0,
+JPN,Japan,AP,2016,72.0,
+URY,Uruguay,AME,2016,71.0,
+EST,Estonia,WE/EU,2016,70.0,
+FRA,France,WE/EU,2016,69.0,
+BHS,Bahamas,AME,2016,66.0,
+CHL,Chile,AME,2016,66.0,
+ARE,United Arab Emirates,MENA,2016,66.0,
+BTN,Bhutan,AP,2016,65.0,
+ISR,Israel,MENA,2016,64.0,
+PRT,Portugal,WE/EU,2016,62.0,
+POL,Poland,WE/EU,2016,62.0,
+BRB,Barbados,AME,2016,61.0,
+SVN,Slovenia,WE/EU,2016,61.0,
+QAT,Qatar,MENA,2016,61.0,
+TWN,Taiwan,AP,2016,61.0,
+BWA,Botswana,SSA,2016,60.0,
+LCA,Saint Lucia,AME,2016,60.0,
+VCT,Saint Vincent and the Grenadines,AME,2016,60.0,
+CPV,Cabo Verde,SSA,2016,59.0,
+DMA,Dominica,AME,2016,59.0,
+LTU,Lithuania,WE/EU,2016,59.0,
+BRN,Brunei Darussalam,AP,2016,58.0,
+CRI,Costa Rica,AME,2016,58.0,
+ESP,Spain,WE/EU,2016,58.0,
+GEO,Georgia,ECA,2016,57.0,
+LVA,Latvia,WE/EU,2016,57.0,
+GRD,Grenada,AME,2016,56.0,
+CYP,Cyprus,WE/EU,2016,55.0,
+CZE,Czechia,WE/EU,2016,55.0,
+MLT,Malta,WE/EU,2016,55.0,
+MUS,Mauritius,SSA,2016,54.0,
+RWA,Rwanda,SSA,2016,54.0,
+KOR,"Korea, South",AP,2016,53.0,
+NAM,Namibia,SSA,2016,52.0,
+SVK,Slovakia,WE/EU,2016,51.0,
+MYS,Malaysia,AP,2016,49.0,
+HRV,Croatia,WE/EU,2016,49.0,
+JOR,Jordan,MENA,2016,48.0,
+ROU,Romania,WE/EU,2016,48.0,
+HUN,Hungary,WE/EU,2016,48.0,
+CUB,Cuba,AME,2016,47.0,
+ITA,Italy,WE/EU,2016,47.0,
+STP,Sao Tome and Principe,SSA,2016,46.0,
+SAU,Saudi Arabia,MENA,2016,46.0,
+MNE,Montenegro,ECA,2016,45.0,
+OMN,Oman,MENA,2016,45.0,
+SEN,Senegal,SSA,2016,45.0,
+ZAF,South Africa,SSA,2016,45.0,
+SUR,Suriname,AME,2016,45.0,
+GRC,Greece,WE/EU,2016,44.0,
+BHR,Bahrain,MENA,2016,43.0,
+GHA,Ghana,SSA,2016,43.0,
+BFA,Burkina Faso,SSA,2016,42.0,
+SRB,Serbia,ECA,2016,42.0,
+SLB,Solomon Islands,AP,2016,42.0,
+KWT,Kuwait,MENA,2016,41.0,
+BGR,Bulgaria,WE/EU,2016,41.0,
+TUN,Tunisia,MENA,2016,41.0,
+TUR,Turkey,ECA,2016,41.0,
+BLR,Belarus,ECA,2016,40.0,
+BRA,Brazil,AME,2016,40.0,
+CHN,China,AP,2016,40.0,
+IND,India,AP,2016,40.0,
+ALB,Albania,ECA,2016,39.0,
+BIH,Bosnia and Herzegovina,ECA,2016,39.0,
+JAM,Jamaica,AME,2016,39.0,
+LSO,Lesotho,SSA,2016,39.0,
+MNG,Mongolia,AP,2016,38.0,
+PAN,Panama,AME,2016,38.0,
+ZMB,Zambia,SSA,2016,38.0,
+COL,Colombia,AME,2016,37.0,
+IDN,Indonesia,AP,2016,37.0,
+LBR,Liberia,SSA,2016,37.0,
+MAR,Morocco,MENA,2016,37.0,
+MKD,North Macedonia,ECA,2016,37.0,
+ARG,Argentina,AME,2016,36.0,
+BEN,Benin,SSA,2016,36.0,
+SLV,El Salvador,AME,2016,36.0,
+KSV,Kosovo,ECA,2016,36.0,
+MDV,Maldives,AP,2016,36.0,
+LKA,Sri Lanka,AP,2016,36.0,
+GAB,Gabon,SSA,2016,35.0,
+NER,Niger,SSA,2016,35.0,
+PER,Peru,AME,2016,35.0,
+PHL,Philippines,AP,2016,35.0,
+THA,Thailand,AP,2016,35.0,
+TLS,Timor-Leste,AP,2016,35.0,
+TTO,Trinidad and Tobago,AME,2016,35.0,
+DZA,Algeria,MENA,2016,34.0,
+CIV,Cote d'Ivoire,SSA,2016,34.0,
+EGY,Egypt,MENA,2016,34.0,
+ETH,Ethiopia,SSA,2016,34.0,
+GUY,Guyana,AME,2016,34.0,
+ARM,Armenia,ECA,2016,33.0,
+BOL,Bolivia,AME,2016,33.0,
+VNM,Vietnam,AP,2016,33.0,
+MLI,Mali,SSA,2016,32.0,
+PAK,Pakistan,AP,2016,32.0,
+TZA,Tanzania,SSA,2016,32.0,
+TGO,Togo,SSA,2016,32.0,
+DOM,Dominican Republic,AME,2016,31.0,
+ECU,Ecuador,AME,2016,31.0,
+MWI,Malawi,SSA,2016,31.0,
+AZE,Azerbaijan,ECA,2016,30.0,
+DJI,Djibouti,SSA,2016,30.0,
+HND,Honduras,AME,2016,30.0,
+LAO,Laos,AP,2016,30.0,
+MEX,Mexico,AME,2016,30.0,
+MDA,Moldova,ECA,2016,30.0,
+PRY,Paraguay,AME,2016,30.0,
+SLE,Sierra Leone,SSA,2016,30.0,
+IRN,Iran,MENA,2016,29.0,
+KAZ,Kazakhstan,ECA,2016,29.0,
+NPL,Nepal,AP,2016,29.0,
+RUS,Russia,ECA,2016,29.0,
+UKR,Ukraine,ECA,2016,29.0,
+GTM,Guatemala,AME,2016,28.0,
+KGZ,Kyrgyzstan,ECA,2016,28.0,
+LBN,Lebanon,MENA,2016,28.0,
+MMR,Myanmar,AP,2016,28.0,
+NGA,Nigeria,SSA,2016,28.0,
+PNG,Papua New Guinea,AP,2016,28.0,
+GIN,Guinea,SSA,2016,27.0,
+MRT,Mauritania,SSA,2016,27.0,
+MOZ,Mozambique,SSA,2016,27.0,
+BGD,Bangladesh,AP,2016,26.0,
+CMR,Cameroon,SSA,2016,26.0,
+GMB,Gambia,SSA,2016,26.0,
+KEN,Kenya,SSA,2016,26.0,
+MDG,Madagascar,SSA,2016,26.0,
+NIC,Nicaragua,AME,2016,26.0,
+TJK,Tajikistan,ECA,2016,25.0,
+UGA,Uganda,SSA,2016,25.0,
+COM,Comoros,SSA,2016,24.0,
+TKM,Turkmenistan,ECA,2016,22.0,
+ZWE,Zimbabwe,SSA,2016,22.0,
+KHM,Cambodia,AP,2016,21.0,
+COD,Democratic Republic of the Congo,SSA,2016,21.0,
+UZB,Uzbekistan,ECA,2016,21.0,
+BDI,Burundi,SSA,2016,20.0,
+CAF,Central African Republic,SSA,2016,20.0,
+TCD,Chad,SSA,2016,20.0,
+COG,Congo,SSA,2016,20.0,
+HTI,Haiti,AME,2016,20.0,
+AGO,Angola,SSA,2016,18.0,
+ERI,Eritrea,SSA,2016,18.0,
+IRQ,Iraq,MENA,2016,17.0,
+VEN,Venezuela,AME,2016,17.0,
+GNB,Guinea Bissau,SSA,2016,16.0,
+AFG,Afghanistan,AP,2016,15.0,
+LBY,Libya,MENA,2016,14.0,
+SDN,Sudan,SSA,2016,14.0,
+YEM,Yemen,MENA,2016,14.0,
+SYR,Syria,MENA,2016,13.0,
+PRK,"Korea, North",AP,2016,12.0,
+SSD,South Sudan,SSA,2016,11.0,
+SOM,Somalia,SSA,2016,10.0,
+NZL,New Zealand,AP,2017,89.0,1.0
+DNK,Denmark,WE/EU,2017,88.0,2.0
+FIN,Finland,WE/EU,2017,85.0,3.0
+NOR,Norway,WE/EU,2017,85.0,3.0
+CHE,Switzerland,WE/EU,2017,85.0,3.0
+SWE,Sweden,WE/EU,2017,84.0,6.0
+SGP,Singapore,AP,2017,84.0,6.0
+LUX,Luxembourg,WE/EU,2017,82.0,8.0
+CAN,Canada,AME,2017,82.0,8.0
+NLD,Netherlands,WE/EU,2017,82.0,8.0
+GBR,United Kingdom,WE/EU,2017,82.0,8.0
+DEU,Germany,WE/EU,2017,81.0,12.0
+AUS,Australia,AP,2017,77.0,13.0
+ISL,Iceland,WE/EU,2017,77.0,13.0
+HKG,Hong Kong,AP,2017,77.0,13.0
+BEL,Belgium,WE/EU,2017,75.0,16.0
+AUT,Austria,WE/EU,2017,75.0,16.0
+USA,United States of America,AME,2017,75.0,16.0
+IRL,Ireland,WE/EU,2017,74.0,19.0
+JPN,Japan,AP,2017,73.0,20.0
+EST,Estonia,WE/EU,2017,71.0,21.0
+ARE,United Arab Emirates,MENA,2017,71.0,21.0
+FRA,France,WE/EU,2017,70.0,23.0
+URY,Uruguay,AME,2017,70.0,23.0
+BRB,Barbados,AME,2017,68.0,25.0
+BTN,Bhutan,AP,2017,67.0,26.0
+CHL,Chile,AME,2017,67.0,26.0
+BHS,Bahamas,AME,2017,65.0,28.0
+PRT,Portugal,WE/EU,2017,63.0,29.0
+QAT,Qatar,MENA,2017,63.0,29.0
+TWN,Taiwan,AP,2017,63.0,29.0
+BRN,Brunei Darussalam,AP,2017,62.0,32.0
+ISR,Israel,MENA,2017,62.0,32.0
+BWA,Botswana,SSA,2017,61.0,34.0
+SVN,Slovenia,WE/EU,2017,61.0,34.0
+POL,Poland,WE/EU,2017,60.0,36.0
+SYC,Seychelles,SSA,2017,60.0,36.0
+CRI,Costa Rica,AME,2017,59.0,38.0
+LTU,Lithuania,WE/EU,2017,59.0,38.0
+LVA,Latvia,WE/EU,2017,58.0,40.0
+VCT,Saint Vincent and the Grenadines,AME,2017,58.0,40.0
+DMA,Dominica,AME,2017,57.0,42.0
+CYP,Cyprus,WE/EU,2017,57.0,42.0
+CZE,Czechia,WE/EU,2017,57.0,42.0
+ESP,Spain,WE/EU,2017,57.0,42.0
+GEO,Georgia,ECA,2017,56.0,46.0
+MLT,Malta,WE/EU,2017,56.0,46.0
+CPV,Cabo Verde,SSA,2017,55.0,48.0
+RWA,Rwanda,SSA,2017,55.0,48.0
+LCA,Saint Lucia,AME,2017,55.0,48.0
+KOR,"Korea, South",AP,2017,54.0,51.0
+GRD,Grenada,AME,2017,52.0,52.0
+NAM,Namibia,SSA,2017,51.0,53.0
+MUS,Mauritius,SSA,2017,50.0,54.0
+ITA,Italy,WE/EU,2017,50.0,54.0
+SVK,Slovakia,WE/EU,2017,50.0,54.0
+SAU,Saudi Arabia,MENA,2017,49.0,57.0
+HRV,Croatia,WE/EU,2017,49.0,57.0
+JOR,Jordan,MENA,2017,48.0,59.0
+GRC,Greece,WE/EU,2017,48.0,59.0
+ROU,Romania,WE/EU,2017,48.0,59.0
+CUB,Cuba,AME,2017,47.0,62.0
+MYS,Malaysia,AP,2017,47.0,62.0
+MNE,Montenegro,ECA,2017,46.0,64.0
+STP,Sao Tome and Principe,SSA,2017,46.0,64.0
+SEN,Senegal,SSA,2017,45.0,66.0
+HUN,Hungary,WE/EU,2017,45.0,66.0
+BLR,Belarus,ECA,2017,44.0,68.0
+JAM,Jamaica,AME,2017,44.0,68.0
+OMN,Oman,MENA,2017,44.0,68.0
+ZAF,South Africa,SSA,2017,43.0,71.0
+BGR,Bulgaria,WE/EU,2017,43.0,71.0
+VUT,Vanuatu,AP,2017,43.0,71.0
+BFA,Burkina Faso,SSA,2017,42.0,74.0
+LSO,Lesotho,SSA,2017,42.0,74.0
+TUN,Tunisia,MENA,2017,42.0,74.0
+CHN,China,AP,2017,41.0,77.0
+SRB,Serbia,ECA,2017,41.0,77.0
+SUR,Suriname,AME,2017,41.0,77.0
+TTO,Trinidad and Tobago,AME,2017,41.0,77.0
+GHA,Ghana,SSA,2017,40.0,81.0
+IND,India,AP,2017,40.0,81.0
+MAR,Morocco,MENA,2017,40.0,81.0
+TUR,Turkey,ECA,2017,40.0,81.0
+ARG,Argentina,AME,2017,39.0,85.0
+BEN,Benin,SSA,2017,39.0,85.0
+SWZ,Eswatini,SSA,2017,39.0,85.0
+KSV,Kosovo,ECA,2017,39.0,85.0
+KWT,Kuwait,MENA,2017,39.0,85.0
+SLB,Solomon Islands,AP,2017,39.0,85.0
+ALB,Albania,ECA,2017,38.0,91.0
+BIH,Bosnia and Herzegovina,ECA,2017,38.0,91.0
+GUY,Guyana,AME,2017,38.0,91.0
+LKA,Sri Lanka,AP,2017,38.0,91.0
+TLS,Timor-Leste,AP,2017,38.0,91.0
+BRA,Brazil,AME,2017,37.0,96.0
+COL,Colombia,AME,2017,37.0,96.0
+IDN,Indonesia,AP,2017,37.0,96.0
+PAN,Panama,AME,2017,37.0,96.0
+PER,Peru,AME,2017,37.0,96.0
+THA,Thailand,AP,2017,37.0,96.0
+ZMB,Zambia,SSA,2017,37.0,96.0
+BHR,Bahrain,MENA,2017,36.0,103.0
+CIV,Cote d'Ivoire,SSA,2017,36.0,103.0
+MNG,Mongolia,AP,2017,36.0,103.0
+TZA,Tanzania,SSA,2017,36.0,103.0
+ARM,Armenia,ECA,2017,35.0,107.0
+ETH,Ethiopia,SSA,2017,35.0,107.0
+MKD,North Macedonia,ECA,2017,35.0,107.0
+VNM,Vietnam,AP,2017,35.0,107.0
+PHL,Philippines,AP,2017,34.0,111.0
+DZA,Algeria,MENA,2017,33.0,112.0
+BOL,Bolivia,AME,2017,33.0,112.0
+SLV,El Salvador,AME,2017,33.0,112.0
+MDV,Maldives,AP,2017,33.0,112.0
+NER,Niger,SSA,2017,33.0,112.0
+ECU,Ecuador,AME,2017,32.0,117.0
+EGY,Egypt,MENA,2017,32.0,117.0
+GAB,Gabon,SSA,2017,32.0,117.0
+PAK,Pakistan,AP,2017,32.0,117.0
+TGO,Togo,SSA,2017,32.0,117.0
+AZE,Azerbaijan,ECA,2017,31.0,122.0
+DJI,Djibouti,SSA,2017,31.0,122.0
+KAZ,Kazakhstan,ECA,2017,31.0,122.0
+LBR,Liberia,SSA,2017,31.0,122.0
+MWI,Malawi,SSA,2017,31.0,122.0
+MLI,Mali,SSA,2017,31.0,122.0
+MDA,Moldova,ECA,2017,31.0,122.0
+NPL,Nepal,AP,2017,31.0,122.0
+GMB,Gambia,SSA,2017,30.0,130.0
+IRN,Iran,MENA,2017,30.0,130.0
+MMR,Myanmar,AP,2017,30.0,130.0
+SLE,Sierra Leone,SSA,2017,30.0,130.0
+UKR,Ukraine,ECA,2017,30.0,130.0
+DOM,Dominican Republic,AME,2017,29.0,135.0
+HND,Honduras,AME,2017,29.0,135.0
+KGZ,Kyrgyzstan,ECA,2017,29.0,135.0
+LAO,Laos,AP,2017,29.0,135.0
+MEX,Mexico,AME,2017,29.0,135.0
+PNG,Papua New Guinea,AP,2017,29.0,135.0
+PRY,Paraguay,AME,2017,29.0,135.0
+RUS,Russia,ECA,2017,29.0,135.0
+BGD,Bangladesh,AP,2017,28.0,143.0
+GTM,Guatemala,AME,2017,28.0,143.0
+KEN,Kenya,SSA,2017,28.0,143.0
+LBN,Lebanon,MENA,2017,28.0,143.0
+MRT,Mauritania,SSA,2017,28.0,143.0
+COM,Comoros,SSA,2017,27.0,148.0
+GIN,Guinea,SSA,2017,27.0,148.0
+NGA,Nigeria,SSA,2017,27.0,148.0
+NIC,Nicaragua,AME,2017,26.0,151.0
+UGA,Uganda,SSA,2017,26.0,151.0
+CMR,Cameroon,SSA,2017,25.0,153.0
+MOZ,Mozambique,SSA,2017,25.0,153.0
+MDG,Madagascar,SSA,2017,24.0,155.0
+CAF,Central African Republic,SSA,2017,23.0,156.0
+BDI,Burundi,SSA,2017,22.0,157.0
+HTI,Haiti,AME,2017,22.0,157.0
+UZB,Uzbekistan,ECA,2017,22.0,157.0
+ZWE,Zimbabwe,SSA,2017,22.0,157.0
+KHM,Cambodia,AP,2017,21.0,161.0
+COG,Congo,SSA,2017,21.0,161.0
+COD,Democratic Republic of the Congo,SSA,2017,21.0,161.0
+TJK,Tajikistan,ECA,2017,21.0,161.0
+TCD,Chad,SSA,2017,20.0,165.0
+ERI,Eritrea,SSA,2017,20.0,165.0
+AGO,Angola,SSA,2017,19.0,167.0
+TKM,Turkmenistan,ECA,2017,19.0,167.0
+IRQ,Iraq,MENA,2017,18.0,169.0
+VEN,Venezuela,AME,2017,18.0,169.0
+GNQ,Equatorial Guinea,SSA,2017,17.0,171.0
+GNB,Guinea Bissau,SSA,2017,17.0,171.0
+PRK,"Korea, North",AP,2017,17.0,171.0
+LBY,Libya,MENA,2017,17.0,171.0
+SDN,Sudan,SSA,2017,16.0,175.0
+YEM,Yemen,MENA,2017,16.0,175.0
+AFG,Afghanistan,AP,2017,15.0,177.0
+SYR,Syria,MENA,2017,14.0,178.0
+SSD,South Sudan,SSA,2017,12.0,179.0
+SOM,Somalia,SSA,2017,9.0,180.0
+DNK,Denmark,WE/EU,2018,88.0,1.0
+NZL,New Zealand,AP,2018,87.0,2.0
+FIN,Finland,WE/EU,2018,85.0,3.0
+CHE,Switzerland,WE/EU,2018,85.0,3.0
+SWE,Sweden,WE/EU,2018,85.0,3.0
+SGP,Singapore,AP,2018,85.0,3.0
+NOR,Norway,WE/EU,2018,84.0,7.0
+NLD,Netherlands,WE/EU,2018,82.0,8.0
+LUX,Luxembourg,WE/EU,2018,81.0,9.0
+CAN,Canada,AME,2018,81.0,9.0
+DEU,Germany,WE/EU,2018,80.0,11.0
+GBR,United Kingdom,WE/EU,2018,80.0,11.0
+AUS,Australia,AP,2018,77.0,13.0
+ISL,Iceland,WE/EU,2018,76.0,14.0
+HKG,Hong Kong,AP,2018,76.0,14.0
+AUT,Austria,WE/EU,2018,76.0,14.0
+BEL,Belgium,WE/EU,2018,75.0,17.0
+IRL,Ireland,WE/EU,2018,73.0,18.0
+EST,Estonia,WE/EU,2018,73.0,18.0
+JPN,Japan,AP,2018,73.0,18.0
+FRA,France,WE/EU,2018,72.0,21.0
+USA,United States of America,AME,2018,71.0,22.0
+ARE,United Arab Emirates,MENA,2018,70.0,23.0
+URY,Uruguay,AME,2018,70.0,23.0
+BRB,Barbados,AME,2018,68.0,25.0
+BTN,Bhutan,AP,2018,68.0,25.0
+CHL,Chile,AME,2018,67.0,27.0
+SYC,Seychelles,SSA,2018,66.0,28.0
+BHS,Bahamas,AME,2018,65.0,29.0
+PRT,Portugal,WE/EU,2018,64.0,30.0
+BRN,Brunei Darussalam,AP,2018,63.0,31.0
+TWN,Taiwan,AP,2018,63.0,31.0
+QAT,Qatar,MENA,2018,62.0,33.0
+BWA,Botswana,SSA,2018,61.0,34.0
+ISR,Israel,MENA,2018,61.0,34.0
+SVN,Slovenia,WE/EU,2018,60.0,36.0
+POL,Poland,WE/EU,2018,60.0,36.0
+LTU,Lithuania,WE/EU,2018,59.0,38.0
+CYP,Cyprus,WE/EU,2018,59.0,38.0
+CZE,Czechia,WE/EU,2018,59.0,38.0
+GEO,Georgia,ECA,2018,58.0,41.0
+LVA,Latvia,WE/EU,2018,58.0,41.0
+ESP,Spain,WE/EU,2018,58.0,41.0
+VCT,Saint Vincent and the Grenadines,AME,2018,58.0,41.0
+CPV,Cabo Verde,SSA,2018,57.0,45.0
+DMA,Dominica,AME,2018,57.0,45.0
+KOR,"Korea, South",AP,2018,57.0,45.0
+CRI,Costa Rica,AME,2018,56.0,48.0
+RWA,Rwanda,SSA,2018,56.0,48.0
+LCA,Saint Lucia,AME,2018,55.0,50.0
+MLT,Malta,WE/EU,2018,54.0,51.0
+NAM,Namibia,SSA,2018,53.0,52.0
+GRD,Grenada,AME,2018,52.0,53.0
+OMN,Oman,MENA,2018,52.0,53.0
+ITA,Italy,WE/EU,2018,52.0,53.0
+MUS,Mauritius,SSA,2018,51.0,56.0
+SVK,Slovakia,WE/EU,2018,50.0,57.0
+JOR,Jordan,MENA,2018,49.0,58.0
+SAU,Saudi Arabia,MENA,2018,49.0,58.0
+HRV,Croatia,WE/EU,2018,48.0,60.0
+CUB,Cuba,AME,2018,47.0,61.0
+MYS,Malaysia,AP,2018,47.0,61.0
+ROU,Romania,WE/EU,2018,47.0,61.0
+STP,Sao Tome and Principe,SSA,2018,46.0,64.0
+HUN,Hungary,WE/EU,2018,46.0,64.0
+VUT,Vanuatu,AP,2018,46.0,64.0
+MNE,Montenegro,ECA,2018,45.0,67.0
+GRC,Greece,WE/EU,2018,45.0,67.0
+SEN,Senegal,SSA,2018,45.0,67.0
+BLR,Belarus,ECA,2018,44.0,70.0
+JAM,Jamaica,AME,2018,44.0,70.0
+SLB,Solomon Islands,AP,2018,44.0,70.0
+MAR,Morocco,MENA,2018,43.0,73.0
+ZAF,South Africa,SSA,2018,43.0,73.0
+SUR,Suriname,AME,2018,43.0,73.0
+TUN,Tunisia,MENA,2018,43.0,73.0
+BGR,Bulgaria,WE/EU,2018,42.0,77.0
+BFA,Burkina Faso,SSA,2018,41.0,78.0
+GHA,Ghana,SSA,2018,41.0,78.0
+IND,India,AP,2018,41.0,78.0
+KWT,Kuwait,MENA,2018,41.0,78.0
+LSO,Lesotho,SSA,2018,41.0,78.0
+TTO,Trinidad and Tobago,AME,2018,41.0,78.0
+TUR,Turkey,ECA,2018,41.0,78.0
+ARG,Argentina,AME,2018,40.0,85.0
+BEN,Benin,SSA,2018,40.0,85.0
+CHN,China,AP,2018,39.0,87.0
+SRB,Serbia,ECA,2018,39.0,87.0
+BIH,Bosnia and Herzegovina,ECA,2018,38.0,89.0
+SWZ,Eswatini,SSA,2018,38.0,89.0
+IDN,Indonesia,AP,2018,38.0,89.0
+LKA,Sri Lanka,AP,2018,38.0,89.0
+GMB,Gambia,SSA,2018,37.0,93.0
+GUY,Guyana,AME,2018,37.0,93.0
+KSV,Kosovo,ECA,2018,37.0,93.0
+MNG,Mongolia,AP,2018,37.0,93.0
+MKD,North Macedonia,ECA,2018,37.0,93.0
+PAN,Panama,AME,2018,37.0,93.0
+ALB,Albania,ECA,2018,36.0,99.0
+BHR,Bahrain,MENA,2018,36.0,99.0
+COL,Colombia,AME,2018,36.0,99.0
+PHL,Philippines,AP,2018,36.0,99.0
+TZA,Tanzania,SSA,2018,36.0,99.0
+THA,Thailand,AP,2018,36.0,99.0
+DZA,Algeria,MENA,2018,35.0,105.0
+ARM,Armenia,ECA,2018,35.0,105.0
+BRA,Brazil,AME,2018,35.0,105.0
+CIV,Cote d'Ivoire,SSA,2018,35.0,105.0
+EGY,Egypt,MENA,2018,35.0,105.0
+SLV,El Salvador,AME,2018,35.0,105.0
+PER,Peru,AME,2018,35.0,105.0
+TLS,Timor-Leste,AP,2018,35.0,105.0
+ZMB,Zambia,SSA,2018,35.0,105.0
+ECU,Ecuador,AME,2018,34.0,114.0
+ETH,Ethiopia,SSA,2018,34.0,114.0
+NER,Niger,SSA,2018,34.0,114.0
+MDA,Moldova,ECA,2018,33.0,117.0
+PAK,Pakistan,AP,2018,33.0,117.0
+VNM,Vietnam,AP,2018,33.0,117.0
+LBR,Liberia,SSA,2018,32.0,120.0
+MWI,Malawi,SSA,2018,32.0,120.0
+MLI,Mali,SSA,2018,32.0,120.0
+UKR,Ukraine,ECA,2018,32.0,120.0
+DJI,Djibouti,SSA,2018,31.0,124.0
+GAB,Gabon,SSA,2018,31.0,124.0
+KAZ,Kazakhstan,ECA,2018,31.0,124.0
+MDV,Maldives,AP,2018,31.0,124.0
+NPL,Nepal,AP,2018,31.0,124.0
+DOM,Dominican Republic,AME,2018,30.0,129.0
+SLE,Sierra Leone,SSA,2018,30.0,129.0
+TGO,Togo,SSA,2018,30.0,129.0
+BOL,Bolivia,AME,2018,29.0,132.0
+HND,Honduras,AME,2018,29.0,132.0
+KGZ,Kyrgyzstan,ECA,2018,29.0,132.0
+LAO,Laos,AP,2018,29.0,132.0
+MMR,Myanmar,AP,2018,29.0,132.0
+PRY,Paraguay,AME,2018,29.0,132.0
+GIN,Guinea,SSA,2018,28.0,138.0
+IRN,Iran,MENA,2018,28.0,138.0
+LBN,Lebanon,MENA,2018,28.0,138.0
+MEX,Mexico,AME,2018,28.0,138.0
+PNG,Papua New Guinea,AP,2018,28.0,138.0
+RUS,Russia,ECA,2018,28.0,138.0
+COM,Comoros,SSA,2018,27.0,144.0
+GTM,Guatemala,AME,2018,27.0,144.0
+KEN,Kenya,SSA,2018,27.0,144.0
+MRT,Mauritania,SSA,2018,27.0,144.0
+NGA,Nigeria,SSA,2018,27.0,144.0
+BGD,Bangladesh,AP,2018,26.0,149.0
+CAF,Central African Republic,SSA,2018,26.0,149.0
+UGA,Uganda,SSA,2018,26.0,149.0
+AZE,Azerbaijan,ECA,2018,25.0,152.0
+CMR,Cameroon,SSA,2018,25.0,152.0
+MDG,Madagascar,SSA,2018,25.0,152.0
+NIC,Nicaragua,AME,2018,25.0,152.0
+TJK,Tajikistan,ECA,2018,25.0,152.0
+ERI,Eritrea,SSA,2018,24.0,157.0
+MOZ,Mozambique,SSA,2018,23.0,158.0
+UZB,Uzbekistan,ECA,2018,23.0,158.0
+ZWE,Zimbabwe,SSA,2018,22.0,160.0
+KHM,Cambodia,AP,2018,20.0,161.0
+COD,Democratic Republic of the Congo,SSA,2018,20.0,161.0
+HTI,Haiti,AME,2018,20.0,161.0
+TKM,Turkmenistan,ECA,2018,20.0,161.0
+AGO,Angola,SSA,2018,19.0,165.0
+TCD,Chad,SSA,2018,19.0,165.0
+COG,Congo,SSA,2018,19.0,165.0
+IRQ,Iraq,MENA,2018,18.0,168.0
+VEN,Venezuela,AME,2018,18.0,168.0
+BDI,Burundi,SSA,2018,17.0,170.0
+LBY,Libya,MENA,2018,17.0,170.0
+AFG,Afghanistan,AP,2018,16.0,172.0
+GNQ,Equatorial Guinea,SSA,2018,16.0,172.0
+GNB,Guinea Bissau,SSA,2018,16.0,172.0
+SDN,Sudan,SSA,2018,16.0,172.0
+PRK,"Korea, North",AP,2018,14.0,176.0
+YEM,Yemen,MENA,2018,14.0,176.0
+SSD,South Sudan,SSA,2018,13.0,178.0
+SYR,Syria,MENA,2018,13.0,178.0
+SOM,Somalia,SSA,2018,10.0,180.0
+DNK,Denmark,WE/EU,2019,87.0,1.0
+NZL,New Zealand,AP,2019,87.0,1.0
+FIN,Finland,WE/EU,2019,86.0,3.0
+CHE,Switzerland,WE/EU,2019,85.0,4.0
+SWE,Sweden,WE/EU,2019,85.0,4.0
+SGP,Singapore,AP,2019,85.0,4.0
+NOR,Norway,WE/EU,2019,84.0,7.0
+NLD,Netherlands,WE/EU,2019,82.0,8.0
+LUX,Luxembourg,WE/EU,2019,80.0,9.0
+DEU,Germany,WE/EU,2019,80.0,9.0
+ISL,Iceland,WE/EU,2019,78.0,11.0
+AUS,Australia,AP,2019,77.0,12.0
+CAN,Canada,AME,2019,77.0,12.0
+GBR,United Kingdom,WE/EU,2019,77.0,12.0
+AUT,Austria,WE/EU,2019,77.0,12.0
+HKG,Hong Kong,AP,2019,76.0,16.0
+BEL,Belgium,WE/EU,2019,75.0,17.0
+IRL,Ireland,WE/EU,2019,74.0,18.0
+EST,Estonia,WE/EU,2019,74.0,18.0
+JPN,Japan,AP,2019,73.0,20.0
+ARE,United Arab Emirates,MENA,2019,71.0,21.0
+URY,Uruguay,AME,2019,71.0,21.0
+FRA,France,WE/EU,2019,69.0,23.0
+USA,United States of America,AME,2019,69.0,23.0
+BTN,Bhutan,AP,2019,68.0,25.0
+CHL,Chile,AME,2019,67.0,26.0
+SYC,Seychelles,SSA,2019,66.0,27.0
+TWN,Taiwan,AP,2019,65.0,28.0
+BHS,Bahamas,AME,2019,64.0,29.0
+BRB,Barbados,AME,2019,62.0,30.0
+PRT,Portugal,WE/EU,2019,62.0,30.0
+ESP,Spain,WE/EU,2019,62.0,30.0
+QAT,Qatar,MENA,2019,62.0,30.0
+BWA,Botswana,SSA,2019,61.0,34.0
+BRN,Brunei Darussalam,AP,2019,60.0,35.0
+ISR,Israel,MENA,2019,60.0,35.0
+LTU,Lithuania,WE/EU,2019,60.0,35.0
+SVN,Slovenia,WE/EU,2019,60.0,35.0
+KOR,"Korea, South",AP,2019,59.0,39.0
+VCT,Saint Vincent and the Grenadines,AME,2019,59.0,39.0
+CPV,Cabo Verde,SSA,2019,58.0,41.0
+CYP,Cyprus,WE/EU,2019,58.0,41.0
+POL,Poland,WE/EU,2019,58.0,41.0
+CRI,Costa Rica,AME,2019,56.0,44.0
+GEO,Georgia,ECA,2019,56.0,44.0
+LVA,Latvia,WE/EU,2019,56.0,44.0
+CZE,Czechia,WE/EU,2019,56.0,44.0
+DMA,Dominica,AME,2019,55.0,48.0
+LCA,Saint Lucia,AME,2019,55.0,48.0
+MLT,Malta,WE/EU,2019,54.0,50.0
+GRD,Grenada,AME,2019,53.0,51.0
+MYS,Malaysia,AP,2019,53.0,51.0
+ITA,Italy,WE/EU,2019,53.0,51.0
+RWA,Rwanda,SSA,2019,53.0,51.0
+SAU,Saudi Arabia,MENA,2019,53.0,51.0
+MUS,Mauritius,SSA,2019,52.0,56.0
+NAM,Namibia,SSA,2019,52.0,56.0
+OMN,Oman,MENA,2019,52.0,56.0
+SVK,Slovakia,WE/EU,2019,50.0,59.0
+CUB,Cuba,AME,2019,48.0,60.0
+JOR,Jordan,MENA,2019,48.0,60.0
+GRC,Greece,WE/EU,2019,48.0,60.0
+HRV,Croatia,WE/EU,2019,47.0,63.0
+STP,Sao Tome and Principe,SSA,2019,46.0,64.0
+VUT,Vanuatu,AP,2019,46.0,64.0
+ARG,Argentina,AME,2019,45.0,66.0
+BLR,Belarus,ECA,2019,45.0,66.0
+MNE,Montenegro,ECA,2019,45.0,66.0
+SEN,Senegal,SSA,2019,45.0,66.0
+ZAF,South Africa,SSA,2019,44.0,70.0
+SUR,Suriname,AME,2019,44.0,70.0
+ROU,Romania,WE/EU,2019,44.0,70.0
+HUN,Hungary,WE/EU,2019,44.0,70.0
+JAM,Jamaica,AME,2019,43.0,74.0
+BGR,Bulgaria,WE/EU,2019,43.0,74.0
+TUN,Tunisia,MENA,2019,43.0,74.0
+ARM,Armenia,ECA,2019,42.0,77.0
+BHR,Bahrain,MENA,2019,42.0,77.0
+SLB,Solomon Islands,AP,2019,42.0,77.0
+BEN,Benin,SSA,2019,41.0,80.0
+CHN,China,AP,2019,41.0,80.0
+GHA,Ghana,SSA,2019,41.0,80.0
+IND,India,AP,2019,41.0,80.0
+MAR,Morocco,MENA,2019,41.0,80.0
+BFA,Burkina Faso,SSA,2019,40.0,85.0
+GUY,Guyana,AME,2019,40.0,85.0
+IDN,Indonesia,AP,2019,40.0,85.0
+KWT,Kuwait,MENA,2019,40.0,85.0
+LSO,Lesotho,SSA,2019,40.0,85.0
+TTO,Trinidad and Tobago,AME,2019,40.0,85.0
+SRB,Serbia,ECA,2019,39.0,91.0
+TUR,Turkey,ECA,2019,39.0,91.0
+ECU,Ecuador,AME,2019,38.0,93.0
+LKA,Sri Lanka,AP,2019,38.0,93.0
+TLS,Timor-Leste,AP,2019,38.0,93.0
+COL,Colombia,AME,2019,37.0,96.0
+ETH,Ethiopia,SSA,2019,37.0,96.0
+GMB,Gambia,SSA,2019,37.0,96.0
+TZA,Tanzania,SSA,2019,37.0,96.0
+VNM,Vietnam,AP,2019,37.0,96.0
+BIH,Bosnia and Herzegovina,ECA,2019,36.0,101.0
+KSV,Kosovo,ECA,2019,36.0,101.0
+PAN,Panama,AME,2019,36.0,101.0
+PER,Peru,AME,2019,36.0,101.0
+THA,Thailand,AP,2019,36.0,101.0
+ALB,Albania,ECA,2019,35.0,106.0
+DZA,Algeria,MENA,2019,35.0,106.0
+BRA,Brazil,AME,2019,35.0,106.0
+CIV,Cote d'Ivoire,SSA,2019,35.0,106.0
+EGY,Egypt,MENA,2019,35.0,106.0
+MNG,Mongolia,AP,2019,35.0,106.0
+MKD,North Macedonia,ECA,2019,35.0,106.0
+SLV,El Salvador,AME,2019,34.0,113.0
+SWZ,Eswatini,SSA,2019,34.0,113.0
+KAZ,Kazakhstan,ECA,2019,34.0,113.0
+NPL,Nepal,AP,2019,34.0,113.0
+PHL,Philippines,AP,2019,34.0,113.0
+ZMB,Zambia,SSA,2019,34.0,113.0
+SLE,Sierra Leone,SSA,2019,33.0,119.0
+MDA,Moldova,ECA,2019,32.0,120.0
+NER,Niger,SSA,2019,32.0,120.0
+PAK,Pakistan,AP,2019,32.0,120.0
+BOL,Bolivia,AME,2019,31.0,123.0
+GAB,Gabon,SSA,2019,31.0,123.0
+MWI,Malawi,SSA,2019,31.0,123.0
+AZE,Azerbaijan,ECA,2019,30.0,126.0
+DJI,Djibouti,SSA,2019,30.0,126.0
+KGZ,Kyrgyzstan,ECA,2019,30.0,126.0
+UKR,Ukraine,ECA,2019,30.0,126.0
+GIN,Guinea,SSA,2019,29.0,130.0
+LAO,Laos,AP,2019,29.0,130.0
+MDV,Maldives,AP,2019,29.0,130.0
+MLI,Mali,SSA,2019,29.0,130.0
+MEX,Mexico,AME,2019,29.0,130.0
+MMR,Myanmar,AP,2019,29.0,130.0
+TGO,Togo,SSA,2019,29.0,130.0
+DOM,Dominican Republic,AME,2019,28.0,137.0
+KEN,Kenya,SSA,2019,28.0,137.0
+LBN,Lebanon,MENA,2019,28.0,137.0
+LBR,Liberia,SSA,2019,28.0,137.0
+MRT,Mauritania,SSA,2019,28.0,137.0
+PNG,Papua New Guinea,AP,2019,28.0,137.0
+PRY,Paraguay,AME,2019,28.0,137.0
+RUS,Russia,ECA,2019,28.0,137.0
+UGA,Uganda,SSA,2019,28.0,137.0
+AGO,Angola,SSA,2019,26.0,146.0
+BGD,Bangladesh,AP,2019,26.0,146.0
+GTM,Guatemala,AME,2019,26.0,146.0
+HND,Honduras,AME,2019,26.0,146.0
+IRN,Iran,MENA,2019,26.0,146.0
+MOZ,Mozambique,SSA,2019,26.0,146.0
+NGA,Nigeria,SSA,2019,26.0,146.0
+CMR,Cameroon,SSA,2019,25.0,153.0
+CAF,Central African Republic,SSA,2019,25.0,153.0
+COM,Comoros,SSA,2019,25.0,153.0
+TJK,Tajikistan,ECA,2019,25.0,153.0
+UZB,Uzbekistan,ECA,2019,25.0,153.0
+MDG,Madagascar,SSA,2019,24.0,158.0
+ZWE,Zimbabwe,SSA,2019,24.0,158.0
+ERI,Eritrea,SSA,2019,23.0,160.0
+NIC,Nicaragua,AME,2019,22.0,161.0
+KHM,Cambodia,AP,2019,20.0,162.0
+TCD,Chad,SSA,2019,20.0,162.0
+IRQ,Iraq,MENA,2019,20.0,162.0
+BDI,Burundi,SSA,2019,19.0,165.0
+COG,Congo,SSA,2019,19.0,165.0
+TKM,Turkmenistan,ECA,2019,19.0,165.0
+COD,Democratic Republic of the Congo,SSA,2019,18.0,168.0
+GNB,Guinea Bissau,SSA,2019,18.0,168.0
+HTI,Haiti,AME,2019,18.0,168.0
+LBY,Libya,MENA,2019,18.0,168.0
+PRK,"Korea, North",AP,2019,17.0,172.0
+AFG,Afghanistan,AP,2019,16.0,173.0
+GNQ,Equatorial Guinea,SSA,2019,16.0,173.0
+SDN,Sudan,SSA,2019,16.0,173.0
+VEN,Venezuela,AME,2019,16.0,173.0
+YEM,Yemen,MENA,2019,15.0,177.0
+SYR,Syria,MENA,2019,13.0,178.0
+SSD,South Sudan,SSA,2019,12.0,179.0
+SOM,Somalia,SSA,2019,9.0,180.0
+DNK,Denmark,WE/EU,2020,88.0,1.0
+NZL,New Zealand,AP,2020,88.0,1.0
+FIN,Finland,WE/EU,2020,85.0,3.0
+CHE,Switzerland,WE/EU,2020,85.0,3.0
+SWE,Sweden,WE/EU,2020,85.0,3.0
+SGP,Singapore,AP,2020,85.0,3.0
+NOR,Norway,WE/EU,2020,84.0,7.0
+NLD,Netherlands,WE/EU,2020,82.0,8.0
+LUX,Luxembourg,WE/EU,2020,80.0,9.0
+DEU,Germany,WE/EU,2020,80.0,9.0
+AUS,Australia,AP,2020,77.0,11.0
+CAN,Canada,AME,2020,77.0,11.0
+GBR,United Kingdom,WE/EU,2020,77.0,11.0
+HKG,Hong Kong,AP,2020,77.0,11.0
+BEL,Belgium,WE/EU,2020,76.0,15.0
+AUT,Austria,WE/EU,2020,76.0,15.0
+ISL,Iceland,WE/EU,2020,75.0,17.0
+EST,Estonia,WE/EU,2020,75.0,17.0
+JPN,Japan,AP,2020,74.0,19.0
+IRL,Ireland,WE/EU,2020,72.0,20.0
+ARE,United Arab Emirates,MENA,2020,71.0,21.0
+URY,Uruguay,AME,2020,71.0,21.0
+FRA,France,WE/EU,2020,69.0,23.0
+BTN,Bhutan,AP,2020,68.0,24.0
+CHL,Chile,AME,2020,67.0,25.0
+USA,United States of America,AME,2020,67.0,25.0
+SYC,Seychelles,SSA,2020,66.0,27.0
+TWN,Taiwan,AP,2020,65.0,28.0
+BRB,Barbados,AME,2020,64.0,29.0
+BHS,Bahamas,AME,2020,63.0,30.0
+QAT,Qatar,MENA,2020,63.0,30.0
+ESP,Spain,WE/EU,2020,62.0,32.0
+KOR,"Korea, South",AP,2020,61.0,33.0
+PRT,Portugal,WE/EU,2020,61.0,33.0
+BWA,Botswana,SSA,2020,60.0,35.0
+BRN,Brunei Darussalam,AP,2020,60.0,35.0
+ISR,Israel,MENA,2020,60.0,35.0
+LTU,Lithuania,WE/EU,2020,60.0,35.0
+SVN,Slovenia,WE/EU,2020,60.0,35.0
+VCT,Saint Vincent and the Grenadines,AME,2020,59.0,40.0
+CPV,Cabo Verde,SSA,2020,58.0,41.0
+CRI,Costa Rica,AME,2020,57.0,42.0
+LVA,Latvia,WE/EU,2020,57.0,42.0
+CYP,Cyprus,WE/EU,2020,57.0,42.0
+GEO,Georgia,ECA,2020,56.0,45.0
+POL,Poland,WE/EU,2020,56.0,45.0
+LCA,Saint Lucia,AME,2020,56.0,45.0
+DMA,Dominica,AME,2020,55.0,48.0
+CZE,Czechia,WE/EU,2020,54.0,49.0
+OMN,Oman,MENA,2020,54.0,49.0
+RWA,Rwanda,SSA,2020,54.0,49.0
+GRD,Grenada,AME,2020,53.0,52.0
+MUS,Mauritius,SSA,2020,53.0,52.0
+ITA,Italy,WE/EU,2020,53.0,52.0
+SAU,Saudi Arabia,MENA,2020,53.0,52.0
+MLT,Malta,WE/EU,2020,53.0,52.0
+MYS,Malaysia,AP,2020,51.0,57.0
+NAM,Namibia,SSA,2020,51.0,57.0
+GRC,Greece,WE/EU,2020,50.0,59.0
+ARM,Armenia,ECA,2020,49.0,60.0
+JOR,Jordan,MENA,2020,49.0,60.0
+SVK,Slovakia,WE/EU,2020,49.0,60.0
+BLR,Belarus,ECA,2020,47.0,63.0
+CUB,Cuba,AME,2020,47.0,63.0
+STP,Sao Tome and Principe,SSA,2020,47.0,63.0
+HRV,Croatia,WE/EU,2020,47.0,63.0
+MNE,Montenegro,ECA,2020,45.0,67.0
+SEN,Senegal,SSA,2020,45.0,67.0
+JAM,Jamaica,AME,2020,44.0,69.0
+ZAF,South Africa,SSA,2020,44.0,69.0
+ROU,Romania,WE/EU,2020,44.0,69.0
+BGR,Bulgaria,WE/EU,2020,44.0,69.0
+TUN,Tunisia,MENA,2020,44.0,69.0
+HUN,Hungary,WE/EU,2020,44.0,69.0
+GHA,Ghana,SSA,2020,43.0,75.0
+MDV,Maldives,AP,2020,43.0,75.0
+VUT,Vanuatu,AP,2020,43.0,75.0
+ARG,Argentina,AME,2020,42.0,78.0
+BHR,Bahrain,MENA,2020,42.0,78.0
+CHN,China,AP,2020,42.0,78.0
+KWT,Kuwait,MENA,2020,42.0,78.0
+SLB,Solomon Islands,AP,2020,42.0,78.0
+BEN,Benin,SSA,2020,41.0,83.0
+GUY,Guyana,AME,2020,41.0,83.0
+LSO,Lesotho,SSA,2020,41.0,83.0
+BFA,Burkina Faso,SSA,2020,40.0,86.0
+IND,India,AP,2020,40.0,86.0
+MAR,Morocco,MENA,2020,40.0,86.0
+TLS,Timor-Leste,AP,2020,40.0,86.0
+TTO,Trinidad and Tobago,AME,2020,40.0,86.0
+TUR,Turkey,ECA,2020,40.0,86.0
+COL,Colombia,AME,2020,39.0,92.0
+ECU,Ecuador,AME,2020,39.0,92.0
+BRA,Brazil,AME,2020,38.0,94.0
+ETH,Ethiopia,SSA,2020,38.0,94.0
+KAZ,Kazakhstan,ECA,2020,38.0,94.0
+PER,Peru,AME,2020,38.0,94.0
+SRB,Serbia,ECA,2020,38.0,94.0
+LKA,Sri Lanka,AP,2020,38.0,94.0
+SUR,Suriname,AME,2020,38.0,94.0
+TZA,Tanzania,SSA,2020,38.0,94.0
+GMB,Gambia,SSA,2020,37.0,102.0
+IDN,Indonesia,AP,2020,37.0,102.0
+ALB,Albania,ECA,2020,36.0,104.0
+DZA,Algeria,MENA,2020,36.0,104.0
+CIV,Cote d'Ivoire,SSA,2020,36.0,104.0
+SLV,El Salvador,AME,2020,36.0,104.0
+KSV,Kosovo,ECA,2020,36.0,104.0
+THA,Thailand,AP,2020,36.0,104.0
+VNM,Vietnam,AP,2020,36.0,104.0
+BIH,Bosnia and Herzegovina,ECA,2020,35.0,111.0
+MNG,Mongolia,AP,2020,35.0,111.0
+MKD,North Macedonia,ECA,2020,35.0,111.0
+PAN,Panama,AME,2020,35.0,111.0
+MDA,Moldova,ECA,2020,34.0,115.0
+PHL,Philippines,AP,2020,34.0,115.0
+EGY,Egypt,MENA,2020,33.0,117.0
+SWZ,Eswatini,SSA,2020,33.0,117.0
+NPL,Nepal,AP,2020,33.0,117.0
+SLE,Sierra Leone,SSA,2020,33.0,117.0
+UKR,Ukraine,ECA,2020,33.0,117.0
+ZMB,Zambia,SSA,2020,33.0,117.0
+NER,Niger,SSA,2020,32.0,123.0
+BOL,Bolivia,AME,2020,31.0,124.0
+KEN,Kenya,SSA,2020,31.0,124.0
+KGZ,Kyrgyzstan,ECA,2020,31.0,124.0
+MEX,Mexico,AME,2020,31.0,124.0
+PAK,Pakistan,AP,2020,31.0,124.0
+AZE,Azerbaijan,ECA,2020,30.0,129.0
+GAB,Gabon,SSA,2020,30.0,129.0
+MWI,Malawi,SSA,2020,30.0,129.0
+MLI,Mali,SSA,2020,30.0,129.0
+RUS,Russia,ECA,2020,30.0,129.0
+LAO,Laos,AP,2020,29.0,134.0
+MRT,Mauritania,SSA,2020,29.0,134.0
+TGO,Togo,SSA,2020,29.0,134.0
+DOM,Dominican Republic,AME,2020,28.0,137.0
+GIN,Guinea,SSA,2020,28.0,137.0
+LBR,Liberia,SSA,2020,28.0,137.0
+MMR,Myanmar,AP,2020,28.0,137.0
+PRY,Paraguay,AME,2020,28.0,137.0
+AGO,Angola,SSA,2020,27.0,142.0
+DJI,Djibouti,SSA,2020,27.0,142.0
+PNG,Papua New Guinea,AP,2020,27.0,142.0
+UGA,Uganda,SSA,2020,27.0,142.0
+BGD,Bangladesh,AP,2020,26.0,146.0
+CAF,Central African Republic,SSA,2020,26.0,146.0
+UZB,Uzbekistan,ECA,2020,26.0,146.0
+CMR,Cameroon,SSA,2020,25.0,149.0
+GTM,Guatemala,AME,2020,25.0,149.0
+IRN,Iran,MENA,2020,25.0,149.0
+LBN,Lebanon,MENA,2020,25.0,149.0
+MDG,Madagascar,SSA,2020,25.0,149.0
+MOZ,Mozambique,SSA,2020,25.0,149.0
+NGA,Nigeria,SSA,2020,25.0,149.0
+TJK,Tajikistan,ECA,2020,25.0,149.0
+HND,Honduras,AME,2020,24.0,157.0
+ZWE,Zimbabwe,SSA,2020,24.0,157.0
+NIC,Nicaragua,AME,2020,22.0,159.0
+KHM,Cambodia,AP,2020,21.0,160.0
+TCD,Chad,SSA,2020,21.0,160.0
+COM,Comoros,SSA,2020,21.0,160.0
+ERI,Eritrea,SSA,2020,21.0,160.0
+IRQ,Iraq,MENA,2020,21.0,160.0
+AFG,Afghanistan,AP,2020,19.0,165.0
+BDI,Burundi,SSA,2020,19.0,165.0
+COG,Congo,SSA,2020,19.0,165.0
+GNB,Guinea Bissau,SSA,2020,19.0,165.0
+TKM,Turkmenistan,ECA,2020,19.0,165.0
+COD,Democratic Republic of the Congo,SSA,2020,18.0,170.0
+HTI,Haiti,AME,2020,18.0,170.0
+PRK,"Korea, North",AP,2020,18.0,170.0
+LBY,Libya,MENA,2020,17.0,173.0
+GNQ,Equatorial Guinea,SSA,2020,16.0,174.0
+SDN,Sudan,SSA,2020,16.0,174.0
+VEN,Venezuela,AME,2020,15.0,176.0
+YEM,Yemen,MENA,2020,15.0,176.0
+SYR,Syria,MENA,2020,14.0,178.0
+SOM,Somalia,SSA,2020,12.0,179.0
+SSD,South Sudan,SSA,2020,12.0,179.0
+DNK,Denmark,WE/EU,2021,88.0,1.0
+FIN,Finland,WE/EU,2021,88.0,1.0
+NZL,New Zealand,AP,2021,88.0,1.0
+NOR,Norway,WE/EU,2021,85.0,4.0
+SWE,Sweden,WE/EU,2021,85.0,4.0
+SGP,Singapore,AP,2021,85.0,4.0
+CHE,Switzerland,WE/EU,2021,84.0,7.0
+NLD,Netherlands,WE/EU,2021,82.0,8.0
+LUX,Luxembourg,WE/EU,2021,81.0,9.0
+DEU,Germany,WE/EU,2021,80.0,10.0
+GBR,United Kingdom,WE/EU,2021,78.0,11.0
+HKG,Hong Kong,AP,2021,76.0,12.0
+CAN,Canada,AME,2021,74.0,13.0
+ISL,Iceland,WE/EU,2021,74.0,13.0
+IRL,Ireland,WE/EU,2021,74.0,13.0
+EST,Estonia,WE/EU,2021,74.0,13.0
+AUT,Austria,WE/EU,2021,74.0,13.0
+AUS,Australia,AP,2021,73.0,18.0
+BEL,Belgium,WE/EU,2021,73.0,18.0
+JPN,Japan,AP,2021,73.0,18.0
+URY,Uruguay,AME,2021,73.0,18.0
+FRA,France,WE/EU,2021,71.0,22.0
+SYC,Seychelles,SSA,2021,70.0,23.0
+ARE,United Arab Emirates,MENA,2021,69.0,24.0
+BTN,Bhutan,AP,2021,68.0,25.0
+TWN,Taiwan,AP,2021,68.0,25.0
+CHL,Chile,AME,2021,67.0,27.0
+USA,United States of America,AME,2021,67.0,27.0
+BRB,Barbados,AME,2021,65.0,29.0
+BHS,Bahamas,AME,2021,64.0,30.0
+QAT,Qatar,MENA,2021,63.0,31.0
+KOR,"Korea, South",AP,2021,62.0,32.0
+PRT,Portugal,WE/EU,2021,62.0,32.0
+LTU,Lithuania,WE/EU,2021,61.0,34.0
+ESP,Spain,WE/EU,2021,61.0,34.0
+ISR,Israel,MENA,2021,59.0,36.0
+LVA,Latvia,WE/EU,2021,59.0,36.0
+VCT,Saint Vincent and the Grenadines,AME,2021,59.0,36.0
+CPV,Cabo Verde,SSA,2021,58.0,39.0
+CRI,Costa Rica,AME,2021,58.0,39.0
+SVN,Slovenia,WE/EU,2021,57.0,41.0
+ITA,Italy,WE/EU,2021,56.0,42.0
+POL,Poland,WE/EU,2021,56.0,42.0
+LCA,Saint Lucia,AME,2021,56.0,42.0
+BWA,Botswana,SSA,2021,55.0,45.0
+DMA,Dominica,AME,2021,55.0,45.0
+FJI,Fiji,AP,2021,55.0,45.0
+GEO,Georgia,ECA,2021,55.0,45.0
+MUS,Mauritius,SSA,2021,54.0,49.0
+CZE,Czechia,WE/EU,2021,54.0,49.0
+MLT,Malta,WE/EU,2021,54.0,49.0
+GRD,Grenada,AME,2021,53.0,52.0
+CYP,Cyprus,WE/EU,2021,53.0,52.0
+RWA,Rwanda,SSA,2021,53.0,52.0
+SAU,Saudi Arabia,MENA,2021,53.0,52.0
+OMN,Oman,MENA,2021,52.0,56.0
+SVK,Slovakia,WE/EU,2021,52.0,56.0
+ARM,Armenia,ECA,2021,49.0,58.0
+JOR,Jordan,MENA,2021,49.0,58.0
+NAM,Namibia,SSA,2021,49.0,58.0
+GRC,Greece,WE/EU,2021,49.0,58.0
+MYS,Malaysia,AP,2021,48.0,62.0
+HRV,Croatia,WE/EU,2021,47.0,63.0
+CUB,Cuba,AME,2021,46.0,64.0
+MNE,Montenegro,ECA,2021,46.0,64.0
+CHN,China,AP,2021,45.0,66.0
+STP,Sao Tome and Principe,SSA,2021,45.0,66.0
+ROU,Romania,WE/EU,2021,45.0,66.0
+VUT,Vanuatu,AP,2021,45.0,66.0
+JAM,Jamaica,AME,2021,44.0,70.0
+ZAF,South Africa,SSA,2021,44.0,70.0
+TUN,Tunisia,MENA,2021,44.0,70.0
+GHA,Ghana,SSA,2021,43.0,73.0
+KWT,Kuwait,MENA,2021,43.0,73.0
+SEN,Senegal,SSA,2021,43.0,73.0
+SLB,Solomon Islands,AP,2021,43.0,73.0
+HUN,Hungary,WE/EU,2021,43.0,73.0
+BHR,Bahrain,MENA,2021,42.0,78.0
+BEN,Benin,SSA,2021,42.0,78.0
+BFA,Burkina Faso,SSA,2021,42.0,78.0
+BGR,Bulgaria,WE/EU,2021,42.0,78.0
+BLR,Belarus,ECA,2021,41.0,82.0
+TLS,Timor-Leste,AP,2021,41.0,82.0
+TTO,Trinidad and Tobago,AME,2021,41.0,82.0
+IND,India,AP,2021,40.0,85.0
+MDV,Maldives,AP,2021,40.0,85.0
+COL,Colombia,AME,2021,39.0,87.0
+ETH,Ethiopia,SSA,2021,39.0,87.0
+GUY,Guyana,AME,2021,39.0,87.0
+KSV,Kosovo,ECA,2021,39.0,87.0
+MAR,Morocco,MENA,2021,39.0,87.0
+MKD,North Macedonia,ECA,2021,39.0,87.0
+SUR,Suriname,AME,2021,39.0,87.0
+TZA,Tanzania,SSA,2021,39.0,87.0
+VNM,Vietnam,AP,2021,39.0,87.0
+ARG,Argentina,AME,2021,38.0,96.0
+BRA,Brazil,AME,2021,38.0,96.0
+IDN,Indonesia,AP,2021,38.0,96.0
+LSO,Lesotho,SSA,2021,38.0,96.0
+SRB,Serbia,ECA,2021,38.0,96.0
+TUR,Turkey,ECA,2021,38.0,96.0
+GMB,Gambia,SSA,2021,37.0,102.0
+KAZ,Kazakhstan,ECA,2021,37.0,102.0
+LKA,Sri Lanka,AP,2021,37.0,102.0
+CIV,Cote d'Ivoire,SSA,2021,36.0,105.0
+ECU,Ecuador,AME,2021,36.0,105.0
+MDA,Moldova,ECA,2021,36.0,105.0
+PAN,Panama,AME,2021,36.0,105.0
+PER,Peru,AME,2021,36.0,105.0
+ALB,Albania,ECA,2021,35.0,110.0
+BIH,Bosnia and Herzegovina,ECA,2021,35.0,110.0
+MWI,Malawi,SSA,2021,35.0,110.0
+MNG,Mongolia,AP,2021,35.0,110.0
+THA,Thailand,AP,2021,35.0,110.0
+SLV,El Salvador,AME,2021,34.0,115.0
+SLE,Sierra Leone,SSA,2021,34.0,115.0
+DZA,Algeria,MENA,2021,33.0,117.0
+EGY,Egypt,MENA,2021,33.0,117.0
+NPL,Nepal,AP,2021,33.0,117.0
+PHL,Philippines,AP,2021,33.0,117.0
+ZMB,Zambia,SSA,2021,33.0,117.0
+SWZ,Eswatini,SSA,2021,32.0,122.0
+UKR,Ukraine,ECA,2021,32.0,122.0
+GAB,Gabon,SSA,2021,31.0,124.0
+MEX,Mexico,AME,2021,31.0,124.0
+NER,Niger,SSA,2021,31.0,124.0
+PNG,Papua New Guinea,AP,2021,31.0,124.0
+AZE,Azerbaijan,ECA,2021,30.0,128.0
+BOL,Bolivia,AME,2021,30.0,128.0
+DJI,Djibouti,SSA,2021,30.0,128.0
+DOM,Dominican Republic,AME,2021,30.0,128.0
+KEN,Kenya,SSA,2021,30.0,128.0
+LAO,Laos,AP,2021,30.0,128.0
+PRY,Paraguay,AME,2021,30.0,128.0
+TGO,Togo,SSA,2021,30.0,128.0
+AGO,Angola,SSA,2021,29.0,136.0
+LBR,Liberia,SSA,2021,29.0,136.0
+MLI,Mali,SSA,2021,29.0,136.0
+RUS,Russia,ECA,2021,29.0,136.0
+MRT,Mauritania,SSA,2021,28.0,140.0
+MMR,Myanmar,AP,2021,28.0,140.0
+PAK,Pakistan,AP,2021,28.0,140.0
+UZB,Uzbekistan,ECA,2021,28.0,140.0
+CMR,Cameroon,SSA,2021,27.0,144.0
+KGZ,Kyrgyzstan,ECA,2021,27.0,144.0
+UGA,Uganda,SSA,2021,27.0,144.0
+BGD,Bangladesh,AP,2021,26.0,147.0
+MDG,Madagascar,SSA,2021,26.0,147.0
+MOZ,Mozambique,SSA,2021,26.0,147.0
+GTM,Guatemala,AME,2021,25.0,150.0
+GIN,Guinea,SSA,2021,25.0,150.0
+IRN,Iran,MENA,2021,25.0,150.0
+TJK,Tajikistan,ECA,2021,25.0,150.0
+CAF,Central African Republic,SSA,2021,24.0,154.0
+LBN,Lebanon,MENA,2021,24.0,154.0
+NGA,Nigeria,SSA,2021,24.0,154.0
+KHM,Cambodia,AP,2021,23.0,157.0
+HND,Honduras,AME,2021,23.0,157.0
+IRQ,Iraq,MENA,2021,23.0,157.0
+ZWE,Zimbabwe,SSA,2021,23.0,157.0
+ERI,Eritrea,SSA,2021,22.0,161.0
+COG,Congo,SSA,2021,21.0,162.0
+GNB,Guinea Bissau,SSA,2021,21.0,162.0
+TCD,Chad,SSA,2021,20.0,164.0
+COM,Comoros,SSA,2021,20.0,164.0
+HTI,Haiti,AME,2021,20.0,164.0
+NIC,Nicaragua,AME,2021,20.0,164.0
+SDN,Sudan,SSA,2021,20.0,164.0
+BDI,Burundi,SSA,2021,19.0,169.0
+COD,Democratic Republic of the Congo,SSA,2021,19.0,169.0
+TKM,Turkmenistan,ECA,2021,19.0,169.0
+GNQ,Equatorial Guinea,SSA,2021,17.0,172.0
+LBY,Libya,MENA,2021,17.0,172.0
+AFG,Afghanistan,AP,2021,16.0,174.0
+PRK,"Korea, North",AP,2021,16.0,174.0
+YEM,Yemen,MENA,2021,16.0,174.0
+VEN,Venezuela,AME,2021,14.0,177.0
+SOM,Somalia,SSA,2021,13.0,178.0
+SYR,Syria,MENA,2021,13.0,178.0
+SSD,South Sudan,SSA,2021,11.0,180.0
+DNK,Denmark,WE/EU,2022,90.0,1.0
+FIN,Finland,WE/EU,2022,87.0,2.0
+NZL,New Zealand,AP,2022,87.0,2.0
+NOR,Norway,WE/EU,2022,84.0,4.0
+SWE,Sweden,WE/EU,2022,83.0,5.0
+SGP,Singapore,AP,2022,83.0,5.0
+CHE,Switzerland,WE/EU,2022,82.0,7.0
+NLD,Netherlands,WE/EU,2022,80.0,8.0
+DEU,Germany,WE/EU,2022,79.0,9.0
+LUX,Luxembourg,WE/EU,2022,77.0,10.0
+IRL,Ireland,WE/EU,2022,77.0,10.0
+HKG,Hong Kong,AP,2022,76.0,12.0
+AUS,Australia,AP,2022,75.0,13.0
+CAN,Canada,AME,2022,74.0,14.0
+ISL,Iceland,WE/EU,2022,74.0,14.0
+EST,Estonia,WE/EU,2022,74.0,14.0
+URY,Uruguay,AME,2022,74.0,14.0
+GBR,United Kingdom,WE/EU,2022,73.0,18.0
+BEL,Belgium,WE/EU,2022,73.0,18.0
+JPN,Japan,AP,2022,73.0,18.0
+FRA,France,WE/EU,2022,72.0,21.0
+AUT,Austria,WE/EU,2022,71.0,22.0
+SYC,Seychelles,SSA,2022,70.0,23.0
+USA,United States of America,AME,2022,69.0,24.0
+BTN,Bhutan,AP,2022,68.0,25.0
+TWN,Taiwan,AP,2022,68.0,25.0
+CHL,Chile,AME,2022,67.0,27.0
+ARE,United Arab Emirates,MENA,2022,67.0,27.0
+BRB,Barbados,AME,2022,65.0,29.0
+BHS,Bahamas,AME,2022,64.0,30.0
+ISR,Israel,MENA,2022,63.0,31.0
+KOR,"Korea, South",AP,2022,63.0,31.0
+LTU,Lithuania,WE/EU,2022,62.0,33.0
+PRT,Portugal,WE/EU,2022,62.0,33.0
+BWA,Botswana,SSA,2022,60.0,35.0
+CPV,Cabo Verde,SSA,2022,60.0,35.0
+ESP,Spain,WE/EU,2022,60.0,35.0
+VCT,Saint Vincent and the Grenadines,AME,2022,60.0,35.0
+LVA,Latvia,WE/EU,2022,59.0,39.0
+QAT,Qatar,MENA,2022,58.0,40.0
+GEO,Georgia,ECA,2022,56.0,41.0
+SVN,Slovenia,WE/EU,2022,56.0,41.0
+CZE,Czechia,WE/EU,2022,56.0,41.0
+ITA,Italy,WE/EU,2022,56.0,41.0
+DMA,Dominica,AME,2022,55.0,45.0
+POL,Poland,WE/EU,2022,55.0,45.0
+LCA,Saint Lucia,AME,2022,55.0,45.0
+CRI,Costa Rica,AME,2022,54.0,48.0
+FJI,Fiji,AP,2022,53.0,49.0
+SVK,Slovakia,WE/EU,2022,53.0,49.0
+GRD,Grenada,AME,2022,52.0,51.0
+CYP,Cyprus,WE/EU,2022,52.0,51.0
+GRC,Greece,WE/EU,2022,52.0,51.0
+RWA,Rwanda,SSA,2022,51.0,54.0
+SAU,Saudi Arabia,MENA,2022,51.0,54.0
+MLT,Malta,WE/EU,2022,51.0,54.0
+MUS,Mauritius,SSA,2022,50.0,57.0
+HRV,Croatia,WE/EU,2022,50.0,57.0
+NAM,Namibia,SSA,2022,49.0,59.0
+VUT,Vanuatu,AP,2022,48.0,60.0
+JOR,Jordan,MENA,2022,47.0,61.0
+MYS,Malaysia,AP,2022,47.0,61.0
+ARM,Armenia,ECA,2022,46.0,63.0
+ROU,Romania,WE/EU,2022,46.0,63.0
+CHN,China,AP,2022,45.0,65.0
+CUB,Cuba,AME,2022,45.0,65.0
+MNE,Montenegro,ECA,2022,45.0,65.0
+STP,Sao Tome and Principe,SSA,2022,45.0,65.0
+BHR,Bahrain,MENA,2022,44.0,69.0
+JAM,Jamaica,AME,2022,44.0,69.0
+OMN,Oman,MENA,2022,44.0,69.0
+BEN,Benin,SSA,2022,43.0,72.0
+GHA,Ghana,SSA,2022,43.0,72.0
+SEN,Senegal,SSA,2022,43.0,72.0
+ZAF,South Africa,SSA,2022,43.0,72.0
+BGR,Bulgaria,WE/EU,2022,43.0,72.0
+BFA,Burkina Faso,SSA,2022,42.0,77.0
+KWT,Kuwait,MENA,2022,42.0,77.0
+SLB,Solomon Islands,AP,2022,42.0,77.0
+TLS,Timor-Leste,AP,2022,42.0,77.0
+TTO,Trinidad and Tobago,AME,2022,42.0,77.0
+HUN,Hungary,WE/EU,2022,42.0,77.0
+VNM,Vietnam,AP,2022,42.0,77.0
+KSV,Kosovo,ECA,2022,41.0,84.0
+GUY,Guyana,AME,2022,40.0,85.0
+IND,India,AP,2022,40.0,85.0
+MDV,Maldives,AP,2022,40.0,85.0
+MKD,North Macedonia,ECA,2022,40.0,85.0
+SUR,Suriname,AME,2022,40.0,85.0
+TUN,Tunisia,MENA,2022,40.0,85.0
+BLR,Belarus,ECA,2022,39.0,91.0
+COL,Colombia,AME,2022,39.0,91.0
+MDA,Moldova,ECA,2022,39.0,91.0
+ARG,Argentina,AME,2022,38.0,94.0
+BRA,Brazil,AME,2022,38.0,94.0
+ETH,Ethiopia,SSA,2022,38.0,94.0
+MAR,Morocco,MENA,2022,38.0,94.0
+TZA,Tanzania,SSA,2022,38.0,94.0
+CIV,Cote d'Ivoire,SSA,2022,37.0,99.0
+LSO,Lesotho,SSA,2022,37.0,99.0
+ALB,Albania,ECA,2022,36.0,101.0
+ECU,Ecuador,AME,2022,36.0,101.0
+KAZ,Kazakhstan,ECA,2022,36.0,101.0
+PAN,Panama,AME,2022,36.0,101.0
+PER,Peru,AME,2022,36.0,101.0
+SRB,Serbia,ECA,2022,36.0,101.0
+LKA,Sri Lanka,AP,2022,36.0,101.0
+THA,Thailand,AP,2022,36.0,101.0
+TUR,Turkey,ECA,2022,36.0,101.0
+BIH,Bosnia and Herzegovina,ECA,2022,34.0,110.0
+GMB,Gambia,SSA,2022,34.0,110.0
+IDN,Indonesia,AP,2022,34.0,110.0
+MWI,Malawi,SSA,2022,34.0,110.0
+NPL,Nepal,AP,2022,34.0,110.0
+SLE,Sierra Leone,SSA,2022,34.0,110.0
+DZA,Algeria,MENA,2022,33.0,116.0
+AGO,Angola,SSA,2022,33.0,116.0
+SLV,El Salvador,AME,2022,33.0,116.0
+MNG,Mongolia,AP,2022,33.0,116.0
+PHL,Philippines,AP,2022,33.0,116.0
+UKR,Ukraine,ECA,2022,33.0,116.0
+ZMB,Zambia,SSA,2022,33.0,116.0
+DOM,Dominican Republic,AME,2022,32.0,123.0
+KEN,Kenya,SSA,2022,32.0,123.0
+NER,Niger,SSA,2022,32.0,123.0
+BOL,Bolivia,AME,2022,31.0,126.0
+LAO,Laos,AP,2022,31.0,126.0
+MEX,Mexico,AME,2022,31.0,126.0
+UZB,Uzbekistan,ECA,2022,31.0,126.0
+DJI,Djibouti,SSA,2022,30.0,130.0
+EGY,Egypt,MENA,2022,30.0,130.0
+SWZ,Eswatini,SSA,2022,30.0,130.0
+MRT,Mauritania,SSA,2022,30.0,130.0
+PNG,Papua New Guinea,AP,2022,30.0,130.0
+TGO,Togo,SSA,2022,30.0,130.0
+GAB,Gabon,SSA,2022,29.0,136.0
+MLI,Mali,SSA,2022,28.0,137.0
+PRY,Paraguay,AME,2022,28.0,137.0
+RUS,Russia,ECA,2022,28.0,137.0
+KGZ,Kyrgyzstan,ECA,2022,27.0,140.0
+PAK,Pakistan,AP,2022,27.0,140.0
+CMR,Cameroon,SSA,2022,26.0,142.0
+LBR,Liberia,SSA,2022,26.0,142.0
+MDG,Madagascar,SSA,2022,26.0,142.0
+MOZ,Mozambique,SSA,2022,26.0,142.0
+UGA,Uganda,SSA,2022,26.0,142.0
+BGD,Bangladesh,AP,2022,25.0,147.0
+GIN,Guinea,SSA,2022,25.0,147.0
+IRN,Iran,MENA,2022,25.0,147.0
+AFG,Afghanistan,AP,2022,24.0,150.0
+KHM,Cambodia,AP,2022,24.0,150.0
+CAF,Central African Republic,SSA,2022,24.0,150.0
+GTM,Guatemala,AME,2022,24.0,150.0
+LBN,Lebanon,MENA,2022,24.0,150.0
+NGA,Nigeria,SSA,2022,24.0,150.0
+TJK,Tajikistan,ECA,2022,24.0,150.0
+AZE,Azerbaijan,ECA,2022,23.0,157.0
+HND,Honduras,AME,2022,23.0,157.0
+IRQ,Iraq,MENA,2022,23.0,157.0
+MMR,Myanmar,AP,2022,23.0,157.0
+ZWE,Zimbabwe,SSA,2022,23.0,157.0
+ERI,Eritrea,SSA,2022,22.0,162.0
+SDN,Sudan,SSA,2022,22.0,162.0
+COG,Congo,SSA,2022,21.0,164.0
+GNB,Guinea Bissau,SSA,2022,21.0,164.0
+COD,Democratic Republic of the Congo,SSA,2022,20.0,166.0
+TCD,Chad,SSA,2022,19.0,167.0
+COM,Comoros,SSA,2022,19.0,167.0
+NIC,Nicaragua,AME,2022,19.0,167.0
+TKM,Turkmenistan,ECA,2022,19.0,167.0
+BDI,Burundi,SSA,2022,17.0,171.0
+GNQ,Equatorial Guinea,SSA,2022,17.0,171.0
+HTI,Haiti,AME,2022,17.0,171.0
+PRK,"Korea, North",AP,2022,17.0,171.0
+LBY,Libya,MENA,2022,17.0,171.0
+YEM,Yemen,MENA,2022,16.0,176.0
+VEN,Venezuela,AME,2022,14.0,177.0
+SSD,South Sudan,SSA,2022,13.0,178.0
+SYR,Syria,MENA,2022,13.0,178.0
+SOM,Somalia,SSA,2022,12.0,180.0
+DNK,Denmark,WE/EU,2023,90.0,1.0
+FIN,Finland,WE/EU,2023,87.0,2.0
+NZL,New Zealand,AP,2023,85.0,3.0
+NOR,Norway,WE/EU,2023,84.0,4.0
+SGP,Singapore,AP,2023,83.0,5.0
+CHE,Switzerland,WE/EU,2023,82.0,6.0
+SWE,Sweden,WE/EU,2023,82.0,6.0
+NLD,Netherlands,WE/EU,2023,79.0,8.0
+LUX,Luxembourg,WE/EU,2023,78.0,9.0
+DEU,Germany,WE/EU,2023,78.0,9.0
+IRL,Ireland,WE/EU,2023,77.0,11.0
+CAN,Canada,AME,2023,76.0,12.0
+EST,Estonia,WE/EU,2023,76.0,12.0
+AUS,Australia,AP,2023,75.0,14.0
+HKG,Hong Kong,AP,2023,75.0,14.0
+BEL,Belgium,WE/EU,2023,73.0,16.0
+JPN,Japan,AP,2023,73.0,16.0
+URY,Uruguay,AME,2023,73.0,16.0
+ISL,Iceland,WE/EU,2023,72.0,19.0
+GBR,United Kingdom,WE/EU,2023,71.0,20.0
+AUT,Austria,WE/EU,2023,71.0,20.0
+FRA,France,WE/EU,2023,71.0,20.0
+SYC,Seychelles,SSA,2023,71.0,20.0
+BRB,Barbados,AME,2023,69.0,24.0
+USA,United States of America,AME,2023,69.0,24.0
+BTN,Bhutan,AP,2023,68.0,26.0
+ARE,United Arab Emirates,MENA,2023,68.0,26.0
+TWN,Taiwan,AP,2023,67.0,28.0
+CHL,Chile,AME,2023,66.0,29.0
+BHS,Bahamas,AME,2023,64.0,30.0
+CPV,Cabo Verde,SSA,2023,64.0,30.0
+KOR,"Korea, South",AP,2023,63.0,32.0
+ISR,Israel,MENA,2023,62.0,33.0
+LTU,Lithuania,WE/EU,2023,61.0,34.0
+PRT,Portugal,WE/EU,2023,61.0,34.0
+LVA,Latvia,WE/EU,2023,60.0,36.0
+ESP,Spain,WE/EU,2023,60.0,36.0
+VCT,Saint Vincent and the Grenadines,AME,2023,60.0,36.0
+BWA,Botswana,SSA,2023,59.0,39.0
+QAT,Qatar,MENA,2023,58.0,40.0
+CZE,Czechia,WE/EU,2023,57.0,41.0
+DMA,Dominica,AME,2023,56.0,42.0
+SVN,Slovenia,WE/EU,2023,56.0,42.0
+ITA,Italy,WE/EU,2023,56.0,42.0
+CRI,Costa Rica,AME,2023,55.0,45.0
+LCA,Saint Lucia,AME,2023,55.0,45.0
+POL,Poland,WE/EU,2023,54.0,47.0
+SVK,Slovakia,WE/EU,2023,54.0,47.0
+GEO,Georgia,ECA,2023,53.0,49.0
+GRD,Grenada,AME,2023,53.0,49.0
+CYP,Cyprus,WE/EU,2023,53.0,49.0
+RWA,Rwanda,SSA,2023,53.0,49.0
+FJI,Fiji,AP,2023,52.0,53.0
+SAU,Saudi Arabia,MENA,2023,52.0,53.0
+MUS,Mauritius,SSA,2023,51.0,55.0
+MLT,Malta,WE/EU,2023,51.0,55.0
+MYS,Malaysia,AP,2023,50.0,57.0
+HRV,Croatia,WE/EU,2023,50.0,57.0
+NAM,Namibia,SSA,2023,49.0,59.0
+GRC,Greece,WE/EU,2023,49.0,59.0
+VUT,Vanuatu,AP,2023,48.0,61.0
+ARM,Armenia,ECA,2023,47.0,62.0
+JOR,Jordan,MENA,2023,46.0,63.0
+KWT,Kuwait,MENA,2023,46.0,63.0
+MNE,Montenegro,ECA,2023,46.0,63.0
+ROU,Romania,WE/EU,2023,46.0,63.0
+STP,Sao Tome and Principe,SSA,2023,45.0,67.0
+BGR,Bulgaria,WE/EU,2023,45.0,67.0
+JAM,Jamaica,AME,2023,44.0,69.0
+BEN,Benin,SSA,2023,43.0,70.0
+GHA,Ghana,SSA,2023,43.0,70.0
+OMN,Oman,MENA,2023,43.0,70.0
+SEN,Senegal,SSA,2023,43.0,70.0
+SLB,Solomon Islands,AP,2023,43.0,70.0
+TLS,Timor-Leste,AP,2023,43.0,70.0
+BHR,Bahrain,MENA,2023,42.0,76.0
+CHN,China,AP,2023,42.0,76.0
+CUB,Cuba,AME,2023,42.0,76.0
+MDA,Moldova,ECA,2023,42.0,76.0
+MKD,North Macedonia,ECA,2023,42.0,76.0
+TTO,Trinidad and Tobago,AME,2023,42.0,76.0
+HUN,Hungary,WE/EU,2023,42.0,76.0
+BFA,Burkina Faso,SSA,2023,41.0,83.0
+KSV,Kosovo,ECA,2023,41.0,83.0
+ZAF,South Africa,SSA,2023,41.0,83.0
+VNM,Vietnam,AP,2023,41.0,83.0
+COL,Colombia,AME,2023,40.0,87.0
+CIV,Cote d'Ivoire,SSA,2023,40.0,87.0
+GUY,Guyana,AME,2023,40.0,87.0
+SUR,Suriname,AME,2023,40.0,87.0
+TZA,Tanzania,SSA,2023,40.0,87.0
+TUN,Tunisia,MENA,2023,40.0,87.0
+IND,India,AP,2023,39.0,93.0
+KAZ,Kazakhstan,ECA,2023,39.0,93.0
+LSO,Lesotho,SSA,2023,39.0,93.0
+MDV,Maldives,AP,2023,39.0,93.0
+MAR,Morocco,MENA,2023,38.0,97.0
+ALB,Albania,ECA,2023,37.0,98.0
+ARG,Argentina,AME,2023,37.0,98.0
+BLR,Belarus,ECA,2023,37.0,98.0
+ETH,Ethiopia,SSA,2023,37.0,98.0
+GMB,Gambia,SSA,2023,37.0,98.0
+ZMB,Zambia,SSA,2023,37.0,98.0
+DZA,Algeria,MENA,2023,36.0,104.0
+BRA,Brazil,AME,2023,36.0,104.0
+SRB,Serbia,ECA,2023,36.0,104.0
+UKR,Ukraine,ECA,2023,36.0,104.0
+BIH,Bosnia and Herzegovina,ECA,2023,35.0,108.0
+DOM,Dominican Republic,AME,2023,35.0,108.0
+EGY,Egypt,MENA,2023,35.0,108.0
+NPL,Nepal,AP,2023,35.0,108.0
+PAN,Panama,AME,2023,35.0,108.0
+SLE,Sierra Leone,SSA,2023,35.0,108.0
+THA,Thailand,AP,2023,35.0,108.0
+ECU,Ecuador,AME,2023,34.0,115.0
+IDN,Indonesia,AP,2023,34.0,115.0
+MWI,Malawi,SSA,2023,34.0,115.0
+PHL,Philippines,AP,2023,34.0,115.0
+LKA,Sri Lanka,AP,2023,34.0,115.0
+TUR,Turkey,ECA,2023,34.0,115.0
+AGO,Angola,SSA,2023,33.0,121.0
+MNG,Mongolia,AP,2023,33.0,121.0
+PER,Peru,AME,2023,33.0,121.0
+UZB,Uzbekistan,ECA,2023,33.0,121.0
+NER,Niger,SSA,2023,32.0,125.0
+SLV,El Salvador,AME,2023,31.0,126.0
+KEN,Kenya,SSA,2023,31.0,126.0
+MEX,Mexico,AME,2023,31.0,126.0
+TGO,Togo,SSA,2023,31.0,126.0
+DJI,Djibouti,SSA,2023,30.0,130.0
+SWZ,Eswatini,SSA,2023,30.0,130.0
+MRT,Mauritania,SSA,2023,30.0,130.0
+BOL,Bolivia,AME,2023,29.0,133.0
+PAK,Pakistan,AP,2023,29.0,133.0
+PNG,Papua New Guinea,AP,2023,29.0,133.0
+GAB,Gabon,SSA,2023,28.0,136.0
+LAO,Laos,AP,2023,28.0,136.0
+MLI,Mali,SSA,2023,28.0,136.0
+PRY,Paraguay,AME,2023,28.0,136.0
+CMR,Cameroon,SSA,2023,27.0,140.0
+GIN,Guinea,SSA,2023,26.0,141.0
+KGZ,Kyrgyzstan,ECA,2023,26.0,141.0
+RUS,Russia,ECA,2023,26.0,141.0
+UGA,Uganda,SSA,2023,26.0,141.0
+LBR,Liberia,SSA,2023,25.0,145.0
+MDG,Madagascar,SSA,2023,25.0,145.0
+MOZ,Mozambique,SSA,2023,25.0,145.0
+NGA,Nigeria,SSA,2023,25.0,145.0
+BGD,Bangladesh,AP,2023,24.0,149.0
+CAF,Central African Republic,SSA,2023,24.0,149.0
+IRN,Iran,MENA,2023,24.0,149.0
+LBN,Lebanon,MENA,2023,24.0,149.0
+ZWE,Zimbabwe,SSA,2023,24.0,149.0
+AZE,Azerbaijan,ECA,2023,23.0,154.0
+GTM,Guatemala,AME,2023,23.0,154.0
+HND,Honduras,AME,2023,23.0,154.0
+IRQ,Iraq,MENA,2023,23.0,154.0
+KHM,Cambodia,AP,2023,22.0,158.0
+COG,Congo,SSA,2023,22.0,158.0
+GNB,Guinea Bissau,SSA,2023,22.0,158.0
+ERI,Eritrea,SSA,2023,21.0,161.0
+AFG,Afghanistan,AP,2023,20.0,162.0
+BDI,Burundi,SSA,2023,20.0,162.0
+TCD,Chad,SSA,2023,20.0,162.0
+COM,Comoros,SSA,2023,20.0,162.0
+COD,Democratic Republic of the Congo,SSA,2023,20.0,162.0
+MMR,Myanmar,AP,2023,20.0,162.0
+SDN,Sudan,SSA,2023,20.0,162.0
+TJK,Tajikistan,ECA,2023,20.0,162.0
+LBY,Libya,MENA,2023,18.0,170.0
+TKM,Turkmenistan,ECA,2023,18.0,170.0
+GNQ,Equatorial Guinea,SSA,2023,17.0,172.0
+HTI,Haiti,AME,2023,17.0,172.0
+PRK,"Korea, North",AP,2023,17.0,172.0
+NIC,Nicaragua,AME,2023,17.0,172.0
+YEM,Yemen,MENA,2023,16.0,176.0
+SSD,South Sudan,SSA,2023,13.0,177.0
+SYR,Syria,MENA,2023,13.0,177.0
+VEN,Venezuela,AME,2023,13.0,177.0
+SOM,Somalia,SSA,2023,11.0,180.0
+DNK,Denmark,WE/EU,2024,90.0,1.0
+FIN,Finland,WE/EU,2024,88.0,2.0
+SGP,Singapore,AP,2024,84.0,3.0
+NZL,New Zealand,AP,2024,83.0,4.0
+LUX,Luxembourg,WE/EU,2024,81.0,5.0
+NOR,Norway,WE/EU,2024,81.0,5.0
+CHE,Switzerland,WE/EU,2024,81.0,5.0
+SWE,Sweden,WE/EU,2024,80.0,8.0
+NLD,Netherlands,WE/EU,2024,78.0,9.0
+AUS,Australia,AP,2024,77.0,10.0
+ISL,Iceland,WE/EU,2024,77.0,10.0
+IRL,Ireland,WE/EU,2024,77.0,10.0
+EST,Estonia,WE/EU,2024,76.0,13.0
+URY,Uruguay,AME,2024,76.0,13.0
+CAN,Canada,AME,2024,75.0,15.0
+DEU,Germany,WE/EU,2024,75.0,15.0
+HKG,Hong Kong,AP,2024,74.0,17.0
+BTN,Bhutan,AP,2024,72.0,18.0
+SYC,Seychelles,SSA,2024,72.0,18.0
+GBR,United Kingdom,WE/EU,2024,71.0,20.0
+JPN,Japan,AP,2024,71.0,20.0
+BEL,Belgium,WE/EU,2024,69.0,22.0
+BRB,Barbados,AME,2024,68.0,23.0
+ARE,United Arab Emirates,MENA,2024,68.0,23.0
+AUT,Austria,WE/EU,2024,67.0,25.0
+FRA,France,WE/EU,2024,67.0,25.0
+TWN,Taiwan,AP,2024,67.0,25.0
+BHS,Bahamas,AME,2024,65.0,28.0
+USA,United States of America,AME,2024,65.0,28.0
+ISR,Israel,MENA,2024,64.0,30.0
+KOR,"Korea, South",AP,2024,64.0,30.0
+CHL,Chile,AME,2024,63.0,32.0
+LTU,Lithuania,WE/EU,2024,63.0,32.0
+VCT,Saint Vincent and the Grenadines,AME,2024,63.0,32.0
+CPV,Cabo Verde,SSA,2024,62.0,35.0
+DMA,Dominica,AME,2024,60.0,36.0
+SVN,Slovenia,WE/EU,2024,60.0,36.0
+LVA,Latvia,WE/EU,2024,59.0,38.0
+QAT,Qatar,MENA,2024,59.0,38.0
+LCA,Saint Lucia,AME,2024,59.0,38.0
+SAU,Saudi Arabia,MENA,2024,59.0,38.0
+CRI,Costa Rica,AME,2024,58.0,42.0
+BWA,Botswana,SSA,2024,57.0,43.0
+PRT,Portugal,WE/EU,2024,57.0,43.0
+RWA,Rwanda,SSA,2024,57.0,43.0
+GRD,Grenada,AME,2024,56.0,46.0
+CYP,Cyprus,WE/EU,2024,56.0,46.0
+CZE,Czechia,WE/EU,2024,56.0,46.0
+ESP,Spain,WE/EU,2024,56.0,46.0
+FJI,Fiji,AP,2024,55.0,50.0
+OMN,Oman,MENA,2024,55.0,50.0
+ITA,Italy,WE/EU,2024,54.0,52.0
+BHR,Bahrain,MENA,2024,53.0,53.0
+GEO,Georgia,ECA,2024,53.0,53.0
+POL,Poland,WE/EU,2024,53.0,53.0
+MUS,Mauritius,SSA,2024,51.0,56.0
+MYS,Malaysia,AP,2024,50.0,57.0
+VUT,Vanuatu,AP,2024,50.0,57.0
+JOR,Jordan,MENA,2024,49.0,59.0
+NAM,Namibia,SSA,2024,49.0,59.0
+GRC,Greece,WE/EU,2024,49.0,59.0
+SVK,Slovakia,WE/EU,2024,49.0,59.0
+ARM,Armenia,ECA,2024,47.0,63.0
+HRV,Croatia,WE/EU,2024,47.0,63.0
+KWT,Kuwait,MENA,2024,46.0,65.0
+MNE,Montenegro,ECA,2024,46.0,65.0
+MLT,Malta,WE/EU,2024,46.0,65.0
+ROU,Romania,WE/EU,2024,46.0,65.0
+BEN,Benin,SSA,2024,45.0,69.0
+CIV,Cote d'Ivoire,SSA,2024,45.0,69.0
+STP,Sao Tome and Principe,SSA,2024,45.0,69.0
+SEN,Senegal,SSA,2024,45.0,69.0
+JAM,Jamaica,AME,2024,44.0,73.0
+KSV,Kosovo,ECA,2024,44.0,73.0
+TLS,Timor-Leste,AP,2024,44.0,73.0
+CHN,China,AP,2024,43.0,76.0
+MDA,Moldova,ECA,2024,43.0,76.0
+SLB,Solomon Islands,AP,2024,43.0,76.0
+BGR,Bulgaria,WE/EU,2024,43.0,76.0
+ALB,Albania,ECA,2024,42.0,80.0
+GHA,Ghana,SSA,2024,42.0,80.0
+BFA,Burkina Faso,SSA,2024,41.0,82.0
+CUB,Cuba,AME,2024,41.0,82.0
+ZAF,South Africa,SSA,2024,41.0,82.0
+TZA,Tanzania,SSA,2024,41.0,82.0
+TTO,Trinidad and Tobago,AME,2024,41.0,82.0
+HUN,Hungary,WE/EU,2024,41.0,82.0
+KAZ,Kazakhstan,ECA,2024,40.0,88.0
+MKD,North Macedonia,ECA,2024,40.0,88.0
+SUR,Suriname,AME,2024,40.0,88.0
+VNM,Vietnam,AP,2024,40.0,88.0
+COL,Colombia,AME,2024,39.0,92.0
+GUY,Guyana,AME,2024,39.0,92.0
+TUN,Tunisia,MENA,2024,39.0,92.0
+ZMB,Zambia,SSA,2024,39.0,92.0
+GMB,Gambia,SSA,2024,38.0,96.0
+IND,India,AP,2024,38.0,96.0
+MDV,Maldives,AP,2024,38.0,96.0
+ARG,Argentina,AME,2024,37.0,99.0
+ETH,Ethiopia,SSA,2024,37.0,99.0
+IDN,Indonesia,AP,2024,37.0,99.0
+LSO,Lesotho,SSA,2024,37.0,99.0
+MAR,Morocco,MENA,2024,37.0,99.0
+DOM,Dominican Republic,AME,2024,36.0,104.0
+SRB,Serbia,ECA,2024,35.0,105.0
+UKR,Ukraine,ECA,2024,35.0,105.0
+DZA,Algeria,MENA,2024,34.0,107.0
+BRA,Brazil,AME,2024,34.0,107.0
+MWI,Malawi,SSA,2024,34.0,107.0
+NPL,Nepal,AP,2024,34.0,107.0
+NER,Niger,SSA,2024,34.0,107.0
+THA,Thailand,AP,2024,34.0,107.0
+TUR,Turkey,ECA,2024,34.0,107.0
+BLR,Belarus,ECA,2024,33.0,114.0
+BIH,Bosnia and Herzegovina,ECA,2024,33.0,114.0
+LAO,Laos,AP,2024,33.0,114.0
+MNG,Mongolia,AP,2024,33.0,114.0
+PAN,Panama,AME,2024,33.0,114.0
+PHL,Philippines,AP,2024,33.0,114.0
+SLE,Sierra Leone,SSA,2024,33.0,114.0
+AGO,Angola,SSA,2024,32.0,121.0
+ECU,Ecuador,AME,2024,32.0,121.0
+KEN,Kenya,SSA,2024,32.0,121.0
+LKA,Sri Lanka,AP,2024,32.0,121.0
+TGO,Togo,SSA,2024,32.0,121.0
+UZB,Uzbekistan,ECA,2024,32.0,121.0
+DJI,Djibouti,SSA,2024,31.0,127.0
+PNG,Papua New Guinea,AP,2024,31.0,127.0
+PER,Peru,AME,2024,31.0,127.0
+EGY,Egypt,MENA,2024,30.0,130.0
+SLV,El Salvador,AME,2024,30.0,130.0
+MRT,Mauritania,SSA,2024,30.0,130.0
+BOL,Bolivia,AME,2024,28.0,133.0
+GIN,Guinea,SSA,2024,28.0,133.0
+SWZ,Eswatini,SSA,2024,27.0,135.0
+GAB,Gabon,SSA,2024,27.0,135.0
+LBR,Liberia,SSA,2024,27.0,135.0
+MLI,Mali,SSA,2024,27.0,135.0
+PAK,Pakistan,AP,2024,27.0,135.0
+CMR,Cameroon,SSA,2024,26.0,140.0
+IRQ,Iraq,MENA,2024,26.0,140.0
+MDG,Madagascar,SSA,2024,26.0,140.0
+MEX,Mexico,AME,2024,26.0,140.0
+NGA,Nigeria,SSA,2024,26.0,140.0
+UGA,Uganda,SSA,2024,26.0,140.0
+GTM,Guatemala,AME,2024,25.0,146.0
+KGZ,Kyrgyzstan,ECA,2024,25.0,146.0
+MOZ,Mozambique,SSA,2024,25.0,146.0
+CAF,Central African Republic,SSA,2024,24.0,149.0
+PRY,Paraguay,AME,2024,24.0,149.0
+BGD,Bangladesh,AP,2024,23.0,151.0
+COG,Congo,SSA,2024,23.0,151.0
+IRN,Iran,MENA,2024,23.0,151.0
+AZE,Azerbaijan,ECA,2024,22.0,154.0
+HND,Honduras,AME,2024,22.0,154.0
+LBN,Lebanon,MENA,2024,22.0,154.0
+RUS,Russia,ECA,2024,22.0,154.0
+KHM,Cambodia,AP,2024,21.0,158.0
+TCD,Chad,SSA,2024,21.0,158.0
+COM,Comoros,SSA,2024,21.0,158.0
+GNB,Guinea Bissau,SSA,2024,21.0,158.0
+ZWE,Zimbabwe,SSA,2024,21.0,158.0
+COD,Democratic Republic of the Congo,SSA,2024,20.0,163.0
+TJK,Tajikistan,ECA,2024,19.0,164.0
+AFG,Afghanistan,AP,2024,17.0,165.0
+BDI,Burundi,SSA,2024,17.0,165.0
+TKM,Turkmenistan,ECA,2024,17.0,165.0
+HTI,Haiti,AME,2024,16.0,168.0
+MMR,Myanmar,AP,2024,16.0,168.0
+PRK,"Korea, North",AP,2024,15.0,170.0
+SDN,Sudan,SSA,2024,15.0,170.0
+NIC,Nicaragua,AME,2024,14.0,172.0
+GNQ,Equatorial Guinea,SSA,2024,13.0,173.0
+ERI,Eritrea,SSA,2024,13.0,173.0
+LBY,Libya,MENA,2024,13.0,173.0
+YEM,Yemen,MENA,2024,13.0,173.0
+SYR,Syria,MENA,2024,12.0,177.0
+VEN,Venezuela,AME,2024,10.0,178.0
+SOM,Somalia,SSA,2024,9.0,179.0
+SSD,South Sudan,SSA,2024,8.0,180.0
+DNK,Denmark,WE/EU,2025,89.0,1
+FIN,Finland,WE/EU,2025,88.0,2
+SGP,Singapore,AP,2025,84.0,3
+NOR,Norway,WE/EU,2025,81.0,4
+NZL,New Zealand,AP,2025,81.0,4
+CHE,Switzerland,WE/EU,2025,80.0,6
+SWE,Sweden,WE/EU,2025,80.0,6
+LUX,Luxembourg,WE/EU,2025,78.0,8
+NLD,Netherlands,WE/EU,2025,78.0,8
+ISL,Iceland,WE/EU,2025,77.0,10
+DEU,Germany,WE/EU,2025,77.0,10
+AUS,Australia,AP,2025,76.0,12
+IRL,Ireland,WE/EU,2025,76.0,12
+EST,Estonia,WE/EU,2025,76.0,12
+HKG,Hong Kong,AP,2025,76.0,12
+CAN,Canada,AME,2025,75.0,16
+URY,Uruguay,AME,2025,73.0,17
+BTN,Bhutan,AP,2025,71.0,18
+JPN,Japan,AP,2025,71.0,18
+GBR,United Kingdom,WE/EU,2025,70.0,20
+BEL,Belgium,WE/EU,2025,69.0,21
+AUT,Austria,WE/EU,2025,69.0,21
+ARE,United Arab Emirates,MENA,2025,69.0,21
+BRB,Barbados,AME,2025,68.0,24
+SYC,Seychelles,SSA,2025,68.0,24
+TWN,Taiwan,AP,2025,68.0,24
+FRA,France,WE/EU,2025,66.0,27
+LTU,Lithuania,WE/EU,2025,65.0,28
+BHS,Bahamas,AME,2025,64.0,29
+USA,United States of America,AME,2025,64.0,29
+BRN,Brunei Darussalam,AP,2025,63.0,31
+CHL,Chile,AME,2025,63.0,31
+KOR,"Korea, South",AP,2025,63.0,31
+VCT,Saint Vincent and the Grenadines,AME,2025,63.0,31
+CPV,Cabo Verde,SSA,2025,62.0,35
+ISR,Israel,MENA,2025,62.0,35
+DMA,Dominica,AME,2025,60.0,37
+LVA,Latvia,WE/EU,2025,60.0,37
+CZE,Czechia,WE/EU,2025,59.0,39
+LCA,Saint Lucia,AME,2025,59.0,39
+BWA,Botswana,SSA,2025,58.0,41
+SVN,Slovenia,WE/EU,2025,58.0,41
+QAT,Qatar,MENA,2025,58.0,41
+RWA,Rwanda,SSA,2025,58.0,41
+SAU,Saudi Arabia,MENA,2025,57.0,45
+CRI,Costa Rica,AME,2025,56.0,46
+GRD,Grenada,AME,2025,56.0,46
+PRT,Portugal,WE/EU,2025,56.0,46
+FJI,Fiji,AP,2025,55.0,49
+CYP,Cyprus,WE/EU,2025,55.0,49
+ESP,Spain,WE/EU,2025,55.0,49
+ITA,Italy,WE/EU,2025,53.0,52
+POL,Poland,WE/EU,2025,53.0,52
+MYS,Malaysia,AP,2025,52.0,54
+OMN,Oman,MENA,2025,52.0,54
+BHR,Bahrain,MENA,2025,50.0,56
+GEO,Georgia,ECA,2025,50.0,56
+JOR,Jordan,MENA,2025,50.0,56
+GRC,Greece,WE/EU,2025,50.0,56
+MLT,Malta,WE/EU,2025,49.0,60
+MUS,Mauritius,SSA,2025,48.0,61
+SVK,Slovakia,WE/EU,2025,48.0,61
+HRV,Croatia,WE/EU,2025,47.0,63
+VUT,Vanuatu,AP,2025,47.0,63
+ARM,Armenia,ECA,2025,46.0,65
+KWT,Kuwait,MENA,2025,46.0,65
+MNE,Montenegro,ECA,2025,46.0,65
+NAM,Namibia,SSA,2025,46.0,65
+SEN,Senegal,SSA,2025,46.0,65
+BEN,Benin,SSA,2025,45.0,70
+STP,Sao Tome and Principe,SSA,2025,45.0,70
+ROU,Romania,WE/EU,2025,45.0,70
+JAM,Jamaica,AME,2025,44.0,73
+SLB,Solomon Islands,AP,2025,44.0,73
+TLS,Timor-Leste,AP,2025,44.0,73
+CHN,China,AP,2025,43.0,76
+CIV,Cote d'Ivoire,SSA,2025,43.0,76
+GHA,Ghana,SSA,2025,43.0,76
+KSV,Kosovo,ECA,2025,43.0,76
+MDA,Moldova,ECA,2025,42.0,80
+ZAF,South Africa,SSA,2025,41.0,81
+TTO,Trinidad and Tobago,AME,2025,41.0,81
+VNM,Vietnam,AP,2025,41.0,81
+BFA,Burkina Faso,SSA,2025,40.0,84
+CUB,Cuba,AME,2025,40.0,84
+GUY,Guyana,AME,2025,40.0,84
+MKD,North Macedonia,ECA,2025,40.0,84
+BGR,Bulgaria,WE/EU,2025,40.0,84
+TZA,Tanzania,SSA,2025,40.0,84
+HUN,Hungary,WE/EU,2025,40.0,84
+ALB,Albania,ECA,2025,39.0,91
+IND,India,AP,2025,39.0,91
+MDV,Maldives,AP,2025,39.0,91
+MAR,Morocco,MENA,2025,39.0,91
+TUN,Tunisia,MENA,2025,39.0,91
+ETH,Ethiopia,SSA,2025,38.0,96
+KAZ,Kazakhstan,ECA,2025,38.0,96
+SUR,Suriname,AME,2025,38.0,96
+COL,Colombia,AME,2025,37.0,99
+DOM,Dominican Republic,AME,2025,37.0,99
+GMB,Gambia,SSA,2025,37.0,99
+LSO,Lesotho,SSA,2025,37.0,99
+ZMB,Zambia,SSA,2025,37.0,99
+ARG,Argentina,AME,2025,36.0,104
+BLZ,Belize,AME,2025,36.0,104
+UKR,Ukraine,ECA,2025,36.0,104
+BRA,Brazil,AME,2025,35.0,107
+LKA,Sri Lanka,AP,2025,35.0,107
+DZA,Algeria,MENA,2025,34.0,109
+BIH,Bosnia and Herzegovina,ECA,2025,34.0,109
+IDN,Indonesia,AP,2025,34.0,109
+LAO,Laos,AP,2025,34.0,109
+MWI,Malawi,SSA,2025,34.0,109
+NPL,Nepal,AP,2025,34.0,109
+SLE,Sierra Leone,SSA,2025,34.0,109
+ECU,Ecuador,AME,2025,33.0,116
+PAN,Panama,AME,2025,33.0,116
+SRB,Serbia,ECA,2025,33.0,116
+THA,Thailand,AP,2025,33.0,116
+AGO,Angola,SSA,2025,32.0,120
+SLV,El Salvador,AME,2025,32.0,120
+PHL,Philippines,AP,2025,32.0,120
+TGO,Togo,SSA,2025,32.0,120
+BLR,Belarus,ECA,2025,31.0,124
+DJI,Djibouti,SSA,2025,31.0,124
+MNG,Mongolia,AP,2025,31.0,124
+NER,Niger,SSA,2025,31.0,124
+TUR,Turkey,ECA,2025,31.0,124
+UZB,Uzbekistan,ECA,2025,31.0,124
+AZE,Azerbaijan,ECA,2025,30.0,130
+EGY,Egypt,MENA,2025,30.0,130
+KEN,Kenya,SSA,2025,30.0,130
+MRT,Mauritania,SSA,2025,30.0,130
+PER,Peru,AME,2025,30.0,130
+GAB,Gabon,SSA,2025,29.0,135
+BOL,Bolivia,AME,2025,28.0,136
+IRQ,Iraq,MENA,2025,28.0,136
+LBR,Liberia,SSA,2025,28.0,136
+MLI,Mali,SSA,2025,28.0,136
+PAK,Pakistan,AP,2025,28.0,136
+MEX,Mexico,AME,2025,27.0,141
+CMR,Cameroon,SSA,2025,26.0,142
+GTM,Guatemala,AME,2025,26.0,142
+GIN,Guinea,SSA,2025,26.0,142
+KGZ,Kyrgyzstan,ECA,2025,26.0,142
+NGA,Nigeria,SSA,2025,26.0,142
+PNG,Papua New Guinea,AP,2025,26.0,142
+MDG,Madagascar,SSA,2025,25.0,148
+UGA,Uganda,SSA,2025,25.0,148
+BGD,Bangladesh,AP,2025,24.0,150
+CAF,Central African Republic,SSA,2025,24.0,150
+PRY,Paraguay,AME,2025,24.0,150
+COG,Congo,SSA,2025,23.0,153
+SWZ,Eswatini,SSA,2025,23.0,153
+IRN,Iran,MENA,2025,23.0,153
+LBN,Lebanon,MENA,2025,23.0,153
+TCD,Chad,SSA,2025,22.0,157
+HND,Honduras,AME,2025,22.0,157
+RUS,Russia,ECA,2025,22.0,157
+ZWE,Zimbabwe,SSA,2025,22.0,157
+GNB,Guinea Bissau,SSA,2025,21.0,161
+MOZ,Mozambique,SSA,2025,21.0,161
+KHM,Cambodia,AP,2025,20.0,163
+COM,Comoros,SSA,2025,20.0,163
+COD,Democratic Republic of the Congo,SSA,2025,20.0,163
+TJK,Tajikistan,ECA,2025,19.0,166
+BDI,Burundi,SSA,2025,17.0,167
+TKM,Turkmenistan,ECA,2025,17.0,167
+AFG,Afghanistan,AP,2025,16.0,169
+HTI,Haiti,AME,2025,16.0,169
+MMR,Myanmar,AP,2025,16.0,169
+GNQ,Equatorial Guinea,SSA,2025,15.0,172
+PRK,"Korea, North",AP,2025,15.0,172
+SYR,Syria,MENA,2025,15.0,172
+NIC,Nicaragua,AME,2025,14.0,175
+SDN,Sudan,SSA,2025,14.0,175
+ERI,Eritrea,SSA,2025,13.0,177
+LBY,Libya,MENA,2025,13.0,177
+YEM,Yemen,MENA,2025,13.0,177
+VEN,Venezuela,AME,2025,10.0,180
+SOM,Somalia,SSA,2025,9.0,181
+SSD,South Sudan,SSA,2025,9.0,181
