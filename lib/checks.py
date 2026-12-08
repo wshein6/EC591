@@ -62,6 +62,20 @@ def s2():
     v, y = last(apis.wdi("SI.POV.GINI"))
     out.append(_row("2.2", "Gini", "mid-0.30s (35–36)", f"{v:.1f} ({y})" if v else "n/a",
                     None if v is None else 33 <= v <= 38))
+    b = files.csv("bready_2025.csv")
+    if b is not None:
+        oe = b[b.pillar.str.contains("Operational") & b.topic.isna()].rename(columns={"score": "value"}).assign(year=2025)
+        rk = rank.ranks(oe, None, FOCUS)
+        out.append(_row("2.3", "B-READY operational efficiency", "70.44; 16 of 101",
+                        f"{rk['value']:.2f}; computed {rk['global_rank']} of {rk['global_n']}" if rk else "n/a",
+                        None if not rk else round(rk["value"], 2) == 70.44 and rk["global_rank"] == 16))
+        t = b[(b.iso3 == FOCUS) & (b.pillar == "Overall")].set_index("topic").score
+        if {"Business Insolvency", "Market Competition"} <= set(t.index):
+            out.append(_row("2.3", "B-READY insolvency / market competition", "35.7 / 47.6",
+                            f"{t['Business Insolvency']:.1f} / {t['Market Competition']:.1f}",
+                            round(t["Business Insolvency"], 1) == 35.7 and round(t["Market Competition"], 1) == 47.6))
+    else:
+        out.append(_row("2.3", "B-READY operational efficiency", "70.44; 16 of 101", "B-READY file not loaded", None))
     c = files.csv("cpi.csv")
     if c is not None:
         rk = rank.ranks(c[c.year == c.year.max()].rename(columns={"score": "value"}), None, FOCUS)
