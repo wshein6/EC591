@@ -19,6 +19,17 @@ LPI = {"Overall": "LP.LPI.OVRL.XQ", "Customs": "LP.LPI.CUST.XQ", "Infrastructure
        "Tracking & tracing": "LP.LPI.TRAC.XQ", "Timeliness": "LP.LPI.TIME.XQ"}
 
 
+DB_NOTE = ("Doing Business (legacy) was discontinued in 2021 and its series has been withdrawn from World Bank data, "
+           "so this section uses B-READY 2025.")
+LPI_EDITION = {2022: 2023}   # WDI stores the LPI 2023 edition under the year 2022
+
+
+def lpi_wdi(code: str) -> pd.DataFrame:
+    """LPI series from WDI with years relabelled to the edition (2022 -> 2023)."""
+    d = apis.wdi(code, start=2007)
+    return d.assign(year=d.year.replace(LPI_EDITION)) if len(d) else d
+
+
 def _ecos():
     return apis.economies() or None
 
@@ -167,8 +178,9 @@ def business(peers: list[str]) -> list[Block]:
         blocks.append(Block(title="2.3 B-READY 2025: Vietnam's pillar scores and ranks", fig=fig, table=pd.DataFrame(rows),
                             data=d, source="Source: World Bank Business Ready 2025 (101 economies), pillar and topic "
                                            "scores workbook; ranks computed by the team.",
-                            footnote=(f"Not covered by B-READY 2025: {', '.join(name(p) for p in peers if p not in set(pil.iso3))}."
-                                      if any(p not in set(pil.iso3) for p in peers) else ""),
+                            footnote=((f"Not covered by B-READY 2025: {', '.join(name(p) for p in peers if p not in set(pil.iso3))}. "
+                                       if any(p not in set(pil.iso3) for p in peers) else "")
+                                      + DB_NOTE),
                             takeaway=tk))
         if len(topics):
             tr = []
@@ -189,17 +201,6 @@ def business(peers: list[str]) -> list[Block]:
                 footnote="Red bars score below 50.",
                 takeaway=f"{lo.topic.iloc[0]} scores {lo.score.iloc[0]:.1f} (rank {lo['rank'].iloc[0]}) and "
                          f"{lo.topic.iloc[1]} {lo.score.iloc[1]:.1f} (rank {lo['rank'].iloc[1]})."))
-    db = apis.wdi("IC.BUS.EASE.XQ", start=2010)
-    dv = db[db.iso3.isin([FOCUS, *peers])]
-    if len(dv):
-        fig = line(dv, ytitle="Ease of Doing Business rank (1 = best)", markers=True)
-        fig.update_yaxes(autorange="reversed")
-        v, y = last(db)
-        blocks.append(Block(title=f"Legacy Doing Business: Vietnam ranked {v:.0f} ({y})" if v else "Legacy Doing Business",
-                            fig=fig, data=dv, source=apis.stamp("IC.BUS.EASE.XQ"),
-                            footnote="Doing Business was discontinued in 2021; shown as history only, not comparable "
-                                     "with B-READY. WDI keeps only the last edition's rank; DB2014–2020 ranks are in "
-                                     "archive.doingbusiness.org."))
     return blocks
 
 
@@ -291,7 +292,7 @@ def logistics(peers: list[str]) -> list[Block]:
     blocks = []
     comp = {}
     for lab, code in LPI.items():
-        comp[lab] = apis.wdi(code, start=2007)
+        comp[lab] = lpi_wdi(code)
     ov = comp["Overall"]
     if ov.empty:
         return [missing("2.6 LPI", "No LPI data from the World Bank API.")]
@@ -321,13 +322,14 @@ def logistics(peers: list[str]) -> list[Block]:
     h = ov[ov.iso3.isin([FOCUS, *peers])]
     blocks.append(Block(title="LPI overall score by edition, 2007–2023", fig=line(h, ytitle="LPI score (1–5)", markers=True),
                         data=h, source=apis.stamp("LP.LPI.OVRL.XQ"),
-                        footnote="LPI editions: 2007, 2010, 2012, 2014, 2016, 2018, 2023."))
+                        footnote="LPI editions: 2007, 2010, 2012, 2014, 2016, 2018, 2023. WDI stores the 2023 edition "
+                                 "under the year 2022; it is labelled 2023 here."))
     blocks += lpi2(peers)
     return blocks
 
 
 def _lc(s: str) -> str:
-    return s[0].lower() + s[1:]
+    return s if len(s) > 1 and (s[1].isupper() or s[1].isdigit()) else s[0].lower() + s[1:]
 
 
 def lpi2(peers: list[str]) -> list[Block]:
@@ -380,15 +382,18 @@ def scorecard() -> list[Block]:
     imp = files.manual("scorecard_implications.csv").set_index("index")["implication"]
     pub = files.manual("published_ranks.csv").set_index("index")
     rows = []
+    no_data = {}
 
     def add(label, rk, pubkey=None):
         p = pub.loc[pubkey] if pubkey in pub.index else None
+        if rk and rk.get("asean_missing"):
+            no_data[label.split(":")[0]] = rk["asean_missing"]
         rows.append({
             "Index": label + (f" ({rk['year']})" if rk else ""),
             "Value": round(rk["value"], 3) if rk else None,
             "Global rank (computed)": f"{rk['global_rank']} / {rk['global_n']}" if rk else "n/a",
             "Published rank": f"{int(p.published_rank)} / {int(p.published_n)}" if p is not None else "",
-            "ASEAN rank": rank.asean(rk),
+            "ASEAN rank": rank.asean(rk).split(" (")[0],
             "Implication for trade and investment": imp.get(label, ""),
         })
 
@@ -408,15 +413,17 @@ def scorecard() -> list[Block]:
     c = cpi_data()
     add("CPI", rank.ranks(c[c.year == c.year.max()].rename(columns={"score": "value"}), None, FOCUS)
         if c is not None else None, "CPI")
-    ov = apis.wdi("LP.LPI.OVRL.XQ", start=2007)
+    ov = lpi_wdi("LP.LPI.OVRL.XQ")
     add("LPI", rank.ranks(ov, _ecos(), FOCUS, same_year=True) if len(ov) else None, "LPI")
     t = pd.DataFrame(rows)
     return [Block(
         title="2.7 Scorecard: Vietnam's rankings and what they mean for trade and FDI", table=t,
-        source="Ranks computed by the team from each source's latest data (global = economies with data; ASEAN = of the "
-               "11 members with data). Published ranks: UNDP HDR 2026, B-READY 2025, TI CPI 2025, LPI 2023.",
-        footnote="Where computed and published ranks differ, the Data checks page lists the difference "
-                 "(usually ties or economies missing from one release).",
+        source="Ranks computed by the team from each source's latest data (global = economies with data; ASEAN = out of all "
+               "11 members, with members lacking data named). Published ranks: UNDP HDR 2026, B-READY 2025, TI CPI 2025, LPI 2023.",
+        footnote=(("ASEAN ranks are out of 11 and exclude members with no data: "
+                   + "; ".join(f"{k} – {', '.join(v)}" for k, v in no_data.items()) + ". ") if no_data else "")
+                 + "Where computed and published ranks differ, the Data checks page lists the difference "
+                   "(usually ties or economies missing from one release).",
         takeaway="Vietnam's institutions rank lower than its human capital and logistics: stability and fast "
                  "administration attract export FDI, while legal protection and corruption remain the weak points."
         if len(t) else "")]

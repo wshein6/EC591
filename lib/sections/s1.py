@@ -190,6 +190,38 @@ def _hdr_long(h: pd.DataFrame, var: str) -> pd.DataFrame:
     return d.drop(columns="k").dropna(subset=["value"])
 
 
+SHORT = {"Life expectancy at birth, years": ("life expectancy", " years"),
+         "Adult literacy rate, %": ("adult literacy", "%"),
+         "Secondary gross enrolment, %": ("secondary enrolment", "%"),
+         "Tertiary gross enrolment, %": ("tertiary enrolment", "%"),
+         "Expected years of schooling": ("expected years of schooling", " years"),
+         "Mean years of schooling": ("mean years of schooling", " years")}
+
+
+def _join(xs: list[str]) -> str:
+    return xs[0] if len(xs) == 1 else ", ".join(xs[:-1]) + " and " + xs[-1]
+
+
+def _vs_region_takeaway(comps) -> str:
+    """Name both sides: where Vietnam is above and below the EAP average, with the numbers for the gaps below."""
+    above, below = [], []
+    for lab, v, _, r, _, _ in comps:
+        if r is None:
+            continue
+        nm, unit = SHORT.get(lab, (lab.split(",")[0].lower(), ""))
+        if v >= r:
+            above.append(nm)
+        else:
+            below.append(f"{nm} ({v:.0f}% vs {r:.0f}%)" if unit == "%" else f"{nm} ({v:.1f} vs {r:.1f}{unit})")
+    if not above and not below:
+        return ""
+    if above and below:
+        return f"Vietnam is above the regional average on {_join(above)}, but below it on {_join(below)}."
+    if above:
+        return f"Vietnam is at or above the regional average on {_join(above)}."
+    return f"Vietnam is below the regional average on {_join(below)}."
+
+
 def human_dev(peers: list[str]) -> list[Block]:
     h = _hdr()
     blocks = []
@@ -252,11 +284,9 @@ def human_dev(peers: list[str]) -> list[Block]:
         fig.update_layout(height=380)
         fig.update_annotations(font_size=11)
         t = pd.DataFrame(comps, columns=["Indicator", "Vietnam", "VN year", "East Asia & Pacific", "EAP year", "Source"])
-        better = [c[0].split(",")[0] for c in comps if c[3] is not None and c[1] > c[3]]
         blocks.append(Block(title="Vietnam vs the East Asia & Pacific average", fig=fig, data=t,
                             source="Source: World Bank WDI (SP.DYN.LE00.IN, SE.ADT.LITR.ZS, SE.SEC.ENRR, SE.TER.ENRR) "
                                    "and UNDP HDR 2026; EAP = World Bank EAS aggregate / UNDP East Asia and the Pacific.",
                             footnote="Each bar shows its latest year; literacy is available only for a few years.",
-                            takeaway=("Vietnam is above the regional average on " + ", ".join(better) + "."
-                                      if better else "")))
+                            takeaway=_vs_region_takeaway(comps)))
     return blocks

@@ -1,4 +1,4 @@
-"""Section 9 · Case study: the US–Shrimp anti-dumping disputes (Will's section)."""
+"""Section 8 · Case study: the US–Shrimp anti-dumping disputes (Will's section)."""
 from __future__ import annotations
 
 import plotly.graph_objects as go
@@ -17,7 +17,7 @@ def overview() -> list[Block]:
 
 
 def context() -> list[Block]:
-    return [Block(title="9.1 Dispute context", text="""
+    return [Block(title="8.1 Dispute context", text="""
 - **DS404:** Vietnam challenged the US Department of Commerce's anti-dumping determinations on frozen warmwater shrimp. It targeted zeroing, limits on how many exporters were examined individually, the "all others" rate, and the Vietnam-wide entity rate (WTO, n.d.-b).
 - **DS429:** Vietnam challenged later administrative reviews and the first five-year sunset review of the duties. It also challenged the US practice of applying an NME-wide entity rate, US refusals to revoke the duties for certain companies, and Section 129(c)(1) of the Uruguay Round Agreements Act (WTO, n.d.-c).
 - **Third parties:** the EU, Japan, Korea, Mexico and Thailand reserved third-party rights in DS404, and China and India joined later (WTO, n.d.-b).
@@ -26,13 +26,13 @@ def context() -> list[Block]:
 
 def timeline() -> list[Block]:
     t = files.manual("shrimp_timeline.csv")
-    return [Block(title="9.2 Timeline, 2010–2016", table=t.rename(columns={"date": "Date", "event": "Event",
+    return [Block(title="8.2 Timeline, 2010–2016", table=t.rename(columns={"date": "Date", "event": "Event",
                                                                           "source": "Citation"}),
                   source="Source: WTO dispute settlement case pages DS404 and DS429.")]
 
 
 def findings() -> list[Block]:
-    return [Block(title="9.3 Findings", text="""
+    return [Block(title="8.3 Findings", text="""
 - **Zeroing:** in DS404 the panel found US zeroing in two administrative reviews inconsistent with the Anti-Dumping Agreement, and simple zeroing in administrative reviews inconsistent as a methodology (WTO, n.d.-b). In DS429 zeroing in three reviews was again found inconsistent, but Vietnam's claim against zeroing "as such" failed after a 2012 change in the US method (WTO, n.d.-c).
 - **Vietnam-wide (NME) entity rate:** the DS404 panel found the rate applied to the Vietnam-wide entity inconsistent with Articles 6.8 and 9.4 (WTO, n.d.-b). In DS429 the NME-wide entity rate practice itself was found inconsistent "as such" with Articles 6.10 and 9.2 (WTO, n.d.-c).
 - **Sunset review:** the US breached Article 11.3 by relying on WTO-inconsistent margins when deciding to keep the duties (WTO, n.d.-c).
@@ -59,7 +59,7 @@ def effects() -> list[Block]:
     fig2.update_layout(yaxis_title="Vietnam's share of US imports, %", xaxis_title="")
     g = (e.value_usd_m.iloc[-1] / e.value_usd_m.iloc[0] - 1) * 100
     return [
-        Block(title=f"9.4 Exports kept growing under the duties: +{g:.0f}% from {e.year.iloc[0]} to {e.year.iloc[-1]}",
+        Block(title=f"8.4 Exports kept growing under the duties: +{g:.0f}% from {e.year.iloc[0]} to {e.year.iloc[-1]}",
               fig=fig, data=e, source="Source: World Bank WITS (UN Comtrade), Vietnam trade summaries 2003, 2005, 2007 and "
                                       "frozen shrimp exports by country 2019.",
               footnote="Only the years reported in WITS country summaries are plotted; points are joined for "

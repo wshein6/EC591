@@ -1,4 +1,4 @@
-"""Section 5 · Position in global value chains (Anjali's spec). Data: OECD TiVA 2025 edition."""
+"""Section 5 · Position in global value chains (Anjali's spec). Data: OECD TiVA 2026 edition."""
 from __future__ import annotations
 
 import numpy as np
@@ -10,9 +10,9 @@ from ..common import END_USE
 from ..config import ASEAN, FOCUS, color, name
 from ..ui import Block, hbar, line, missing
 
-SRC = ("Source: OECD Trade in Value Added (TiVA) 2025 edition, OECD Data Explorer (EXGR_FVA, EXGR_FVASH, "
+SRC = ("Source: OECD Trade in Value Added (TiVA) 2026 edition, OECD Data Explorer (EXGR_FVA, EXGR_FVASH, "
        "FEXGR_DVA share); gross exports and domestic VA derived as FVA / FVASH and EXGR − FVA; tiva.csv.")
-NEED = ("Needs the OECD TiVA 2025 extract (data/processed/tiva.csv). Run `python pipeline/fetch_tiva.py` where the "
+NEED = ("Needs the OECD TiVA 2026 extract (data/processed/tiva.csv). Run `python pipeline/fetch_tiva.py` where the "
         "internet is available, or download from data-explorer.oecd.org (not stats.oecd.org, offline since July 2024) "
         "and save with columns `iso3, year, measure, industry, value`.")
 TOTAL = {"_T", "DTOTAL", "TOTAL"}
@@ -77,8 +77,7 @@ def foreign_content(peers: list[str]) -> list[Block]:
               fig=fig, data=pd.concat([v_d.assign(kind="DVA"), v_f.assign(kind="FVA")]), source=SRC,
               takeaway=(f"Foreign content rose from {vf.get(2015, np.nan):.1f}% in 2015 to {vf.get(ly, np.nan):.1f}% in "
                         f"{ly}: almost half of each export dollar is imported content." if 2015 in vf else ""),
-              footnote="Use TiVA for every chart: other databases give different levels (the lecture's 2020 number "
-                       "implies about 43%)."),
+              footnote=_vax_note(vax)),
         Block(title="Foreign-content share: Vietnam vs peers, China and the world", fig=fig2, data=b, source=SRC,
               metrics=[("Rank among TiVA economies (highest foreign share = 1)",
                         f"{rk['global_rank']} of {rk['global_n']}" if rk else "n/a"),
@@ -190,6 +189,24 @@ def position(peers: list[str]) -> list[Block]:
 
 
 # ------------------------------------------------------------------ 5.4
+def _vax_note(vax) -> str:
+    v = vax[(vax.iso3 == FOCUS) & (vax.year == 2020)]["VAX ratio, %"]
+    tail = f"; the 2026 edition gives {v.iloc[0]:.1f}% for 2020." if len(v) else "."
+    return "Use TiVA for every chart. The lecture slide (57.1% VAX in 2020) used the older 2023 edition" + tail
+
+
+def _sector_takeaway(s, gx, tot_gx) -> str:
+    """Spec doc expected electronics (C26) to have the highest foreign content; say what the data show."""
+    t = "Highest foreign content: " + ", ".join(f"{r.label} {r.value:.1f}%" for r in s.head(3).itertuples()) + "."
+    e = s[s.industry == "C26"]
+    if len(e) and s.industry.iloc[0] != "C26":
+        r = e.iloc[0]
+        t += (f" Electronics (computers, electronic and optical products) is close behind at {r.value:.1f}%, but it is "
+              f"by far the largest export industry ({100 * gx.get('C26', 0) / tot_gx:.0f}% of gross exports), so it "
+              f"carries the largest share of Vietnam's foreign value added in dollar terms.")
+    return t
+
+
 def sectors() -> list[Block]:
     d = _tiva()
     if d is None:
@@ -208,32 +225,5 @@ def sectors() -> list[Block]:
                     source=SRC, footnote="TiVA industries are broad (all electronics in one industry). Industries with "
                                          "less than 1% of Vietnam's gross exports are left out. Foreign-owned firms produce "
                                          "about 73% of exports (OECD Economic Survey of Viet Nam 2025).",
-                    takeaway=", ".join(f"{r.label} {r.value:.0f}%" for r in s.head(3).itertuples()) + ".")]
-    o = files.csv("tiva_fva_origin.csv")
-    if o is None:
-        blocks.append(missing("Where the foreign content comes from",
-                              "Needs data/processed/tiva_fva_origin.csv (TiVA EXGR_FVA by source economy; columns "
-                              "`origin, industry, year, value`). `pipeline/fetch_tiva.py` writes it when the OECD API "
-                              "is reachable."))
-        return blocks
-    oy = int(o.year.max())
-    o = o[o.year == oy]
-    groups = {"CHN": "China", "KOR": "Korea", "JPN": "Japan", "TWN": "Chinese Taipei"}
-    o = o.assign(grp=o.origin.map(groups).fillna(o.origin.map(lambda i: "ASEAN" if i in ASEAN else "Others")))
-    rows = []
-    for lab, sel in [("All industries", o.industry.isin(TOTAL)),
-                     ("Electronics", o.industry.astype(str).str.contains("C26", na=False))]:
-        x = o[sel].groupby("grp").value.sum()
-        x = x / x.sum() * 100
-        rows.extend({"scope": lab, "origin": k, "share": v} for k, v in x.items())
-    t = pd.DataFrame(rows)
-    pal = {"China": "#8C8C8C", "Korea": "#0F8B8D", "Japan": "#E0A100", "Chinese Taipei": "#7B5EA7",
-           "ASEAN": "#1F3A68", "Others": "#D5D8DD"}
-    fig2 = go.Figure([go.Bar(x=g.scope, y=g.share, name=k, marker_color=pal.get(k)) for k, g in t.groupby("origin")])
-    fig2.update_layout(barmode="stack", yaxis_title=f"Share of Vietnam's foreign value added, % ({oy})",
-                       xaxis_title="")
-    top = t[t.scope == "All industries"].nlargest(2, "share")
-    blocks.append(Block(title="Where the foreign content comes from", fig=fig2, data=t, source=SRC,
-                        takeaway="Largest sources: " + ", ".join(f"{r.origin} ({r.share:.0f}%)" for r in top.itertuples())
-                                 + "."))
+                    takeaway=_sector_takeaway(s, gx, tot_gx))]
     return blocks
