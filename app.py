@@ -11,7 +11,7 @@ pages = [
     st.Page("views/p5_gvc.py", title="5 · Global value chains"),
     st.Page("views/p6_fdi.py", title="6 · FDI"),
     st.Page("views/p7_policy.py", title="7 · Trade policy"),
-    st.Page("views/p9_case.py", title="9 · Case study"),
+    st.Page("views/p9_case.py", title="8 · Case study"),
     st.Page("views/data_checks.py", title="Data checks"),
     st.Page("views/sources.py", title="Sources & methods"),
 ]
