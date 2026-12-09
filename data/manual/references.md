@@ -43,7 +43,7 @@ Offline rebuild scripts (optional): `pipeline/01_fetch_wdi.py`, `pipeline/02_fet
 | Transparency International | CPI | transparency.org/en/cpi/2025 |
 | IMF WEO | Forecasts | imf.org/external/datamapper/api/v1/ |
 | Penn World Table 11.0 | Long-run real GDP | rug.nl/ggdc/productivity/pwt (the pwt.sas.upenn.edu link in the guidelines is old) |
-| OECD TiVA 2025 | Value added, GVC participation | data-explorer.oecd.org (not stats.oecd.org) |
+| OECD TiVA 2026 | Value added, GVC participation | data-explorer.oecd.org (not stats.oecd.org) |
 | UNCTAD-Eora | GVC cross-check | worldmrio.com |
 | National Statistics Office of Viet Nam | Latest GDP | nso.gov.vn/en |
 
@@ -54,7 +54,7 @@ Offline rebuild scripts (optional): `pipeline/01_fetch_wdi.py`, `pipeline/02_fet
 - Johnson, R. C., & Noguera, G. (2012). Accounting for intermediates: Production sharing and trade in value added. Journal of International Economics, 86(2), 224–236.
 - National Statistics Office of Viet Nam. (2026, January). Socio-economic situation in the fourth quarter and 2025. https://www.nso.gov.vn/en/data-and-statistics/2026/01/socio-economic-situation-in-the-fourth-quarter-and-2025/
 - OECD. (2025). OECD Economic Surveys: Viet Nam 2025. https://www.oecd.org/en/publications/oecd-economic-surveys-viet-nam-2025_fb37254b-en.html
-- OECD. (2025). Trade in Value Added (TiVA), 2025 edition. OECD Data Explorer. https://data-explorer.oecd.org/
+- OECD. (2026). Trade in Value Added (TiVA), 2026 edition. OECD Data Explorer. https://data-explorer.oecd.org/
 - Transparency International. (2026). Corruption Perceptions Index 2025. https://www.transparency.org/en/cpi/2025
 - UNDP. (2026). Human Development Report 2026 (statistical annex and composite indices time series). https://hdr.undp.org/content/human-development-report-2026 ; data: https://hdr.undp.org/data-center/documentation-and-downloads
 - World Bank. (2023). Connecting to Compete 2023 (Logistics Performance Index). https://lpi.worldbank.org/report
@@ -64,7 +64,7 @@ Offline rebuild scripts (optional): `pipeline/01_fetch_wdi.py`, `pipeline/02_fet
 - World Bank. (n.d.). Poverty and Inequality Platform. https://pip.worldbank.org/
 - World Trade Organization. (2026). Trade policy review: Viet Nam, Secretariat report summary (WT/TPR/S/490). https://www.wto.org/english/news_e/news_docs/S490_sum.pdf
 
-## Sections 6, 7, 9 (Will): references
+## Sections 6, 7, 8 (Will): references
 
 - Dür, A., Baccini, L., & Elsig, M. (2014). The design of international trade agreements: Introducing a new dataset. The Review of International Organizations, 9(3), 353–375. https://doi.org/10.1007/s11558-013-9179-8 (database: https://www.designoftradeagreements.org/)
 - Ing, L. Y., Fernandez de Cordoba, S., & Cadot, O. (Eds.). (2016). Non-tariff measures in ASEAN. Economic Research Institute for ASEAN and East Asia & United Nations Conference on Trade and Development. https://unctad.org/en/PublicationsLibrary/ERIA-UNCTAD_Non-Tariff_Measures_in_ASEAN_en.pdf
