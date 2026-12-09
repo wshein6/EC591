@@ -1,4 +1,4 @@
-"""Build data/processed/tiva.csv from OECD TiVA 2025 Data Explorer downloads (CSV, 'flat' format).
+"""Build data/processed/tiva.csv from OECD TiVA 2026 Data Explorer downloads (CSV, 'flat' format).
 
 Usage: python -m pipeline.convert_tiva data/raw/tiva
 The folder must hold EXGR_FVA.csv (USD), EXGR_FVASH.csv (% of gross exports) and EXGR_DVAFXSH.csv

@@ -1,8 +1,7 @@
-"""Fetch OECD TiVA 2025 indicators from the OECD Data Explorer SDMX API.
+"""Fetch OECD TiVA 2026 indicators from the OECD Data Explorer SDMX API.
 
 Writes:
   data/processed/tiva.csv            iso3, year, measure, industry, industry_label, value
-  data/processed/tiva_fva_origin.csv origin, industry, year, value   (Vietnam's FVA by source economy)
 
 The dataflow and dimension order are discovered at run time, because OECD renames them between editions.
 If this fails, download the same indicators by hand from data-explorer.oecd.org (TiVA, principal indicators)
@@ -80,15 +79,6 @@ def main():
     PROCESSED.mkdir(parents=True, exist_ok=True)
     out.to_csv(PROCESSED / "tiva.csv", index=False)
     print("tiva.csv:", out.shape)
-    if cdim:
-        try:
-            o = get(ag, fid, ver, order, {mdim: ["EXGR_FVA"], rdim: ["VNM"], adim: ["_T", "C26"]})
-            o = pd.DataFrame({"origin": o[cdim], "industry": o[adim], "year": o["TIME_PERIOD"], "value": o["OBS_VALUE"]})
-            o = o[~o.origin.isin(["W", "WLD", "VNM"])]
-            o.to_csv(PROCESSED / "tiva_fva_origin.csv", index=False)
-            print("tiva_fva_origin.csv:", o.shape)
-        except Exception as e:
-            print("origin breakdown not available in this dataflow:", e)
     return 0
 
 
