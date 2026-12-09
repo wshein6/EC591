@@ -15,3 +15,7 @@ c = t.Status.value_counts()
 st.caption(" · ".join(f"{k}: {v}" for k, v in c.items()))
 st.download_button("Download checks (CSV)", t.to_csv(index=False).encode(), "data_checks.csv", "text/csv")
 notices()
+if apis.ERRORS:
+    with st.expander(f"Technical log: {len(apis.ERRORS)} live call(s) failed this session"):
+        for k, v in apis.ERRORS.items():
+            st.caption(f"{k}: {v}")
