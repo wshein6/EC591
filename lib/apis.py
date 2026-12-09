@@ -21,7 +21,8 @@ TTL = 24 * 3600
 TIMEOUT = 30
 
 # Pages read these to show 'using saved copy' notices.
-NOTICES: list[str] = []
+NOTICES: list[str] = []   # plain-language notes shown to viewers (never raw API errors)
+ERRORS: dict[str, str] = {}  # technical detail, shown only on the Data checks page
 # code -> {"updated": ..., "accessed": ..., "live": bool}
 META: dict[str, dict] = {}
 
@@ -121,10 +122,14 @@ def wdi(code: str, start: int = 1960, end: int | None = None, source: str | None
     if df is not None:
         meta["live"] = False
         META[code] = meta
-        NOTICES.append(f"World Bank {code}: live call failed, showing saved copy from {meta.get('accessed', '?')}.")
+        NOTICES.append(f"World Bank {code}: live update unavailable; showing data saved on {meta.get('accessed', '?')}.")
+        if last_err is not None:
+            ERRORS[f"World Bank {code}"] = str(last_err)[:300]
         return df
     META[code] = {"live": False, "missing": True}
-    NOTICES.append(f"World Bank {code}: no data (live call failed: {last_err}).")
+    NOTICES.append(f"World Bank {code}: live update unavailable and no saved copy yet.")
+    if last_err is not None:
+        ERRORS[f"World Bank {code}"] = str(last_err)[:300]
     return pd.DataFrame(columns=["iso3", "country", "year", "value"])
 
 
@@ -187,9 +192,9 @@ def imf(code: str, isos: list[str]) -> pd.DataFrame:
     df, meta = _load("imf", key)
     if df is not None:
         META[f"IMF:{code}"] = {**meta, "live": False}
-        NOTICES.append(f"IMF {code}: live call failed, showing saved copy from {meta.get('accessed', '?')}.")
+        NOTICES.append(f"IMF {code}: live update unavailable; showing data saved on {meta.get('accessed', '?')}.")
         return df
-    NOTICES.append(f"IMF {code}: no data available.")
+    NOTICES.append(f"IMF {code}: live update unavailable and no saved copy yet.")
     return pd.DataFrame(columns=["iso3", "year", "value"])
 
 
@@ -236,7 +241,7 @@ def pip(isos: list[str], povline: float = 2.15, ppp: int = 2017) -> pd.DataFrame
     df, meta = _load("pip", key)
     if df is not None:
         META[key] = {**meta, "live": False}
-        NOTICES.append(f"World Bank PIP: live call failed, showing saved copy from {meta.get('accessed', '?')}.")
+        NOTICES.append(f"World Bank PIP: live update unavailable; showing data saved on {meta.get('accessed', '?')}.")
         return df
-    NOTICES.append("World Bank PIP: no data available.")
+    NOTICES.append("World Bank PIP: live update unavailable and no saved copy yet.")
     return pd.DataFrame(columns=["iso3", "year", "headcount"])

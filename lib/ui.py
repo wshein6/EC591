@@ -126,7 +126,7 @@ def notices():
 
     seen = list(dict.fromkeys(apis.NOTICES))
     if seen:
-        with st.expander(f"Data notice: {len(seen)} live source(s) used a saved copy", expanded=False):
+        with st.expander(f"Data notice: live update unavailable for {len(seen)} source(s)", expanded=False):
             for n in seen:
                 st.caption(n)
     apis.NOTICES.clear()

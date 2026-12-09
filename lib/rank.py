@@ -30,7 +30,7 @@ def ranks(df: pd.DataFrame, economies: set[str] | None, iso: str = "VNM",
     if economies:
         d = d[d.iso3.isin(economies) | d.iso3.isin(ASEAN)]
     else:
-        d = d[~d.iso3.isin(WB_AGGREGATES)]
+        d = d[~d.iso3.isin(WB_AGGREGATES) & (d.iso3.str.len() == 3)]  # also drops 2-letter codes like XD
     if same_year or year is not None:
         y = year or int(d[d.iso3 == iso].year.max())
         d = d[d.year == y]

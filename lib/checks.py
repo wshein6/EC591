@@ -84,7 +84,8 @@ def s2():
                         None if not rk else rk["value"] == 41 and rk["global_rank"] == 81))
     else:
         out.append(_row("2.5", "CPI 2025", "score 41; 81 of 182", "CPI file not loaded", None))
-    ov = apis.wdi("LP.LPI.OVRL.XQ", start=2007)
+    from .sections.s2 import lpi_wdi
+    ov = lpi_wdi("LP.LPI.OVRL.XQ")
     rk = rank.ranks(ov, apis.economies() or None, FOCUS, same_year=True) if len(ov) else None
     out.append(_row("2.6", "LPI 2023", "3.3; 43 of 139",
                     f"{rk['value']:.2f} ({rk['year']}); computed {rk['global_rank']} of {rk['global_n']}" if rk else "n/a",
