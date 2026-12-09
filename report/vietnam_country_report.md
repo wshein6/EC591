@@ -1,9 +1,9 @@
 # Vietnam: Trade and FDI Country Profile
-EC 591 Country Team Project · generated 2026-12-07 from the app's data
+EC 591 Country Team Project · generated 2026-12-09 from the app's data
 
 App link: <add Streamlit Cloud URL>
 
-> **DRAFT:** 45 live series came from saved copies, and 11 parts are waiting for data, so some ranks cover only the economies in the saved copy. Re-run this script where the World Bank/IMF/OECD APIs are reachable before submitting.
+> **DRAFT:** 44 live series came from saved copies, and 1 parts are waiting for data, so some ranks cover only the economies in the saved copy. Re-run this script where the World Bank/IMF/OECD APIs are reachable before submitting.
 
 
 ## 1. Country Profile
@@ -14,21 +14,21 @@ App link: <add Streamlit Cloud URL>
 |---|---|
 | Capital | Hanoi |
 | Largest city | Ho Chi Minh City |
-| Area | n/a |
-| Population | 100,987,686 (2024) |
-| Urban population | n/a |
+| Area | 331,338 km² (2024) |
+| Population | 101,598,527 (2025) |
+| Urban population | 38.8% (2025) |
 | Official language | Vietnamese |
 | Political system | One-party socialist republic led by the Communist Party of Vietnam |
 | Provinces and cities | 34 (since the July 2025 merger, down from 63) |
 | Currency | Vietnamese đồng (VND) |
-| Income group (World Bank) | n/a |
-| GNI per capita, Atlas method | n/a |
+| Income group (World Bank) | Upper middle income |
+| GNI per capita, Atlas method | US$4,970 (2025) |
 
-*Source: World Bank WDI (AG.SRF.TOTL.K2, SP.POP.TOTL, SP.URB.TOTL.IN.ZS, NY.GNP.PCAP.CD) and country classifications, live; text facts: WTO Trade Policy Review of Viet Nam 2026, CIA World Factbook, National Assembly Resolution 202/2025/QH15. saved copy from the team's WDI pull (wdi_long.csv)*
+*Source: World Bank WDI (AG.SRF.TOTL.K2, SP.POP.TOTL, SP.URB.TOTL.IN.ZS, NY.GNP.PCAP.CD) and country classifications, live; text facts: WTO Trade Policy Review of Viet Nam 2026, CIA World Factbook, National Assembly Resolution 202/2025/QH15. updated 2026-11-11; accessed 2026-12-06; saved copy*
 
 *Note: Income group comes live from the World Bank classification (FY2027 classifies Vietnam as upper-middle income from 1 July 2026).*
 
-**Takeaway:** Population 101.0 million (2024). 
+**Takeaway:** Population 101.6 million (2025). GNI per capita US$4,970 (2025); World Bank income group: Upper middle income.
 
 ### Vietnam in Southeast Asia
 
@@ -36,116 +36,259 @@ App link: <add Streamlit Cloud URL>
 
 *Note: National outlines only: boundary files still show the old 63 provinces.*
 
-### 1.2 Historical trajectory
+### 1.2 Real income per person rose 9.3× between 1986 and 2023
 
-> **Data pending:** No GDP per capita series available.
+![1.2 Real income per person rose 9.3× between 1986 and 2023](img/1_country_pr_1_2_real_income_per_person_rose_9_3_between_1986_and_2023.png)
+
+*Source: Penn World Table 11.0 (Feenstra, Inklaar & Timmer), rgdpe / pop, expenditure-side real GDP at chained 2021 PPPs (pwt_gdp_pc.csv).*
+
+*Note: Dotted lines mark the events listed in the team's timeline (WTO Trade Policy Review 2026; World Bank Viet Nam overview).*
+
+**Takeaway:** Real GDP per capita grew about 6.2% a year from 1986 to 2023.
+
+### From farms to factories: agriculture fell from 38% to 12% of GDP
+
+![From farms to factories: agriculture fell from 38% to 12% of GDP](img/1_country_pr_from_farms_to_factories_agriculture_fell_from_38_to_12_of_gd.png)
+
+*Source: World Bank WDI, NV.AGR.TOTL.ZS, NV.IND.TOTL.ZS, NV.IND.MANF.ZS, NV.SRV.TOTL.ZS; updated 2026-11-11; accessed 2026-12-06; saved copy*
+
+*Note: Shares need not sum to 100% because taxes less subsidies on products are excluded.*
+
+**Takeaway:** Manufacturing rose from 19% (2005) to 25% of GDP (2025).
+
+### Average real growth by development phase
+
+| Phase | Years | Average real GDP growth, % | Years with data |
+|---|---|---|---|
+| Đổi Mới to embargo end | 1986–1994 | 6.2 | 9 |
+| ASEAN to WTO | 1995–2006 | 7.2 | 12 |
+| WTO era | 2007–2019 | 6.5 | 13 |
+| COVID and after | 2020–2025 | 5.7 | 6 |
+
+*Source: World Bank WDI, NY.GDP.MKTP.KD.ZG; updated 2026-11-11; accessed 2026-12-06; saved copy*
+
+*Note: Simple average of annual growth rates; WDI growth for Vietnam starts in the mid-1980s, so the first phase may be partly covered.*
+
+**Takeaway:** Growth averaged 6.2% in 1986–1994, 7.2% in 1995–2006, 6.5% in 2007–2019, 5.7% in 2020–2025.
 
 ### 1.3 Human Development Index
 
 > **Data pending:** Needs the UNDP HDR 2026 composite indices time series (data/raw/hdr_composite.csv). Run `python pipeline/fetch_hdr.py`, or download it from hdr.undp.org/data-center/documentation-and-downloads.
 
+### Vietnam vs the East Asia & Pacific average
+
+![Vietnam vs the East Asia & Pacific average](img/1_country_pr_vietnam_vs_the_east_asia_pacific_average.png)
+
+*Source: World Bank WDI (SP.DYN.LE00.IN, SE.ADT.LITR.ZS, SE.SEC.ENRR, SE.TER.ENRR) and UNDP HDR 2026; EAP = World Bank EAS aggregate / UNDP East Asia and the Pacific.*
+
+*Note: Each bar shows its latest year; literacy is available only for a few years.*
+
+**Takeaway:** Vietnam is above the regional average on secondary enrolment, but below it on life expectancy (74.7 vs 76.7 years), adult literacy (96% vs 97%) and tertiary enrolment (38% vs 63%).
+
 
 ## 2. Macroeconomic Indicators, Business Climate, Governance and Institutions
 
-### 2.1 GDP: US$476 bn in 2024
+### 2.1 GDP: US$515 bn in 2025
 
-**GDP:** 476 bn (2024) · **Global rank:** 4 of 7 · **ASEAN rank:** 3 of 5
+**GDP:** 515 bn (2025) · **Global rank:** 71 of 230 · **ASEAN rank:** 4 of 11
 
-![2.1 GDP: US$476 bn in 2024](img/2_macroecono_2_1_gdp_us_476_bn_in_2024.png)
+![2.1 GDP: US$515 bn in 2025](img/2_macroecono_2_1_gdp_us_515_bn_in_2025.png)
 
-*Source: World Bank WDI, NY.GDP.MKTP.CD; saved copy from the team's WDI pull (wdi_long.csv). Ranks computed by the team.*
+*Source: World Bank WDI, NY.GDP.MKTP.CD; updated 2026-11-11; accessed 2026-12-06; saved copy. Ranks computed by the team.*
 
-**Takeaway:** Vietnam ranks 4 of 7 economies on GDP (2024).
+**Takeaway:** Vietnam ranks 71 of 230 economies on GDP (2025).
 
-### 2.1 GDP per capita: US$4,717 in 2024
+### 2.1 GDP per capita: US$5,066 in 2025
 
-**GDP per capita:** 4,717 (2024) · **Global rank:** 5 of 7 · **ASEAN rank:** 4 of 5
+**GDP per capita:** 5,066 (2025) · **Global rank:** 143 of 230 · **ASEAN rank:** 5 of 11
 
-![2.1 GDP per capita: US$4,717 in 2024](img/2_macroecono_2_1_gdp_per_capita_us_4_717_in_2024.png)
+![2.1 GDP per capita: US$5,066 in 2025](img/2_macroecono_2_1_gdp_per_capita_us_5_066_in_2025.png)
 
-*Source: World Bank WDI, NY.GDP.PCAP.CD; saved copy from the team's WDI pull (wdi_long.csv). Ranks computed by the team.*
+*Source: World Bank WDI, NY.GDP.PCAP.CD; updated 2026-11-11; accessed 2026-12-06; saved copy. Ranks computed by the team.*
 
-**Takeaway:** GDP per capita is still below Thailand, Malaysia, Indonesia.
+**Takeaway:** GDP per capita is still below Thailand, Malaysia.
 
-### Real GDP growth
+### Real GDP growth averaged 6.3% a year since 2005
 
-![Real GDP growth](img/2_macroecono_real_gdp_growth.png)
+![Real GDP growth averaged 6.3% a year since 2005](img/2_macroecono_real_gdp_growth_averaged_6_3_a_year_since_2005.png)
 
-*Source: World Bank WDI, NY.GDP.MKTP.KD.ZG; saved copy; IMF World Economic Outlook, DataMapper NGDP_RPCH, Source: IMF, NGDP_RPCH*
+*Source: World Bank WDI, NY.GDP.MKTP.KD.ZG; updated 2026-11-11; accessed 2026-12-06; saved copy; IMF World Economic Outlook, DataMapper NGDP_RPCH, accessed 2026-12-06; saved copy*
 
 *Note: Hatched bars are IMF figures for years without WDI data. Latest official estimate from the National Statistics Office: 2025 GDP about US$514 bn, growth 8.02%, GDP per capita US$5,026.*
 
-### 2.2 Poverty
+**Takeaway:** Average real growth 6.3% a year over 2005–2025; 2025: 8.0%. IMF projects 8.4% for 2026.
 
-> **Data pending:** Poverty data unavailable (PIP API failed and no saved copy).
+### 2.2 Extreme poverty fell from 44% (1992) to 1.0% (2022)
 
-### 2.3 B-READY 2025 pillar scores
+![2.2 Extreme poverty fell from 44% (1992) to 1.0% (2022)](img/2_macroecono_2_2_extreme_poverty_fell_from_44_1992_to_1_0_2022.png)
 
-> **Data pending:** Needs the World Bank B-READY 2025 data download (no API). Please upload it to data/raw/ as `bready_2025.csv` with columns `iso3, economy, pillar, topic, score` (pillar = Regulatory Framework / Public Services / Operational Efficiency; topic blank for pillar averages). Source: worldbank.org/en/businessready.
+*Source: World Bank Poverty and Inequality Platform API (povline=2.15, ppp_version=2017).*
 
-### 2.4 Governance (WGI)
+*Note: Survey years only, no interpolation. In June 2025 the World Bank replaced the $2.15 line with $3.00 a day (2021 PPP); $2.15 is shown because the guidelines ask for it (switch above). Vietnamese surveys before and after 2010 are not fully comparable.*
 
-> **Data pending:** WGI 2025 revision unavailable from the World Bank API.
+**Takeaway:** Share below $2.15/day: 44.4% in 1992 → 1.0% in 2022.
 
-### 2.5 Corruption Perceptions Index
+### Gini index: 36.1 in 2022
 
-> **Data pending:** Needs Transparency International's CPI 2025 full results (Excel). Upload it to data/raw/ and run `python pipeline/fetch_cpi.py data/raw/<file>.xlsx` to build data/processed/cpi.csv. Source: transparency.org/en/cpi/2025.
+![Gini index: 36.1 in 2022](img/2_macroecono_gini_index_36_1_in_2022.png)
 
-### 2.6 LPI
+*Source: World Bank WDI, SI.POV.GINI; updated 2026-11-11; accessed 2026-12-06; saved copy*
 
-> **Data pending:** No LPI data from the World Bank API.
+*Note: Survey years only.*
+
+**Takeaway:** Vietnam's Gini is 36.1 (2022): moderate inequality.
+
+### 2.3 B-READY 2025: Vietnam's pillar scores and ranks
+
+![2.3 B-READY 2025: Vietnam's pillar scores and ranks](img/2_macroecono_2_3_b_ready_2025_vietnam_s_pillar_scores_and_ranks.png)
+
+| Pillar | Vietnam score | Rank | ASEAN rank |
+|---|---|---|---|
+| Operational Efficiency | 70.44 | 16 of 101 | 2 of 11 (no data: Brunei, Myanmar, Thailand) |
+| Public Services | 53.93 | 58 of 101 | 5 of 11 (no data: Brunei, Myanmar, Thailand) |
+| Regulatory Framework | 67.03 | 55 of 101 | 3 of 11 (no data: Brunei, Myanmar, Thailand) |
+
+*Source: World Bank Business Ready 2025 (101 economies), pillar and topic scores workbook; ranks computed by the team.*
+
+*Note: Not covered by B-READY 2025: Thailand. Doing Business (legacy) was discontinued in 2021 and its series has been withdrawn from World Bank data, so this section uses B-READY 2025.*
+
+**Takeaway:** Weakest topics: Business Insolvency (35.7), Market Competition (47.6); strongest: Financial Services (80.3), Utility Services (90.0).
+
+### Vietnam's weakest B-READY topics: Business Insolvency and Market Competition
+
+![Vietnam's weakest B-READY topics: Business Insolvency and Market Competition](img/2_macroecono_vietnam_s_weakest_b_ready_topics_business_insolvency_and_mar.png)
+
+*Source: World Bank Business Ready 2025; topic ranks among 101 economies computed by the team.*
+
+*Note: Red bars score below 50.*
+
+**Takeaway:** Business Insolvency scores 35.7 (rank 72 of 101) and Market Competition 47.6 (rank 59 of 101).
+
+### 2.4 Governance: strongest on Political Stability, weakest on Voice & Accountability
+
+![2.4 Governance: strongest on Political Stability, weakest on Voice & Accountability](img/2_macroecono_2_4_governance_strongest_on_political_stability_weakest_on_v.png)
+
+| Dimension | Score (0–100) | Year | Global rank | ASEAN rank | Change over 10 years |
+|---|---|---|---|---|---|
+| Voice & Accountability | 34.5 | 2025 | 168 of 203 | 8 of 11 | -1.9 |
+| Political Stability | 67.7 | 2025 | 106 of 207 | 7 of 11 | 1.2 |
+| Government Effectiveness | 56.0 | 2025 | 93 of 205 | 7 of 11 | 1.6 |
+| Regulatory Quality | 53.1 | 2025 | 106 of 205 | 7 of 11 | 3.1 |
+| Rule of Law | 55.7 | 2025 | 110 of 207 | 5 of 11 | 2.5 |
+| Control of Corruption | 45.9 | 2025 | 96 of 207 | 4 of 11 | 5.4 |
+
+*Source: World Bank Worldwide Governance Indicators, 2025 revision (scores 0–100), World Bank API GOV_WGI_*.SC; ranks computed by the team. updated 2026-09-25; accessed 2026-12-06; saved copy*
+
+*Note: The 2025 revision changed the method and no longer publishes percentile ranks; the old WGI site is retired, so only the new data are used. ASEAN average = simple mean of members with data.*
+
+**Takeaway:** Political Stability scores 67.7 (rank 106 of 207); Voice & Accountability scores 34.5 (rank 168 of 203).
+
+### 2.5 Vietnam's CPI score rose from 31 (2012) to 41 (2025)
+
+**CPI score:** 41 (2025) · **Global rank (computed):** 81 of 182 · **ASEAN rank:** 5 of 11
+
+![2.5 Vietnam's CPI score rose from 31 (2012) to 41 (2025)](img/2_macroecono_2_5_vietnam_s_cpi_score_rose_from_31_2012_to_41_2025.png)
+
+*Source: Transparency International, Corruption Perceptions Index 2025 (full results incl. 2012–2025).*
+
+*Note: Scores before 2012 use a different scale, so the chart starts in 2012.*
+
+**Takeaway:** Vietnam ranks 81 of 182 and 5 of 11 in ASEAN (2025).
+
+### ASEAN members, CPI 2025
+
+![ASEAN members, CPI 2025](img/2_macroecono_asean_members_cpi_2025.png)
+
+*Source: Transparency International CPI 2025.*
+
+### 2.6 LPI 2023: Vietnam scores 3.3, rank 49 of 182
+
+**LPI overall:** 3.30 (2023) · **Global rank (computed):** 49 of 182 · **ASEAN rank:** 4 of 11 (no data: Brunei, Myanmar, Timor-Leste)
+
+![2.6 LPI 2023: Vietnam scores 3.3, rank 49 of 182](img/2_macroecono_2_6_lpi_2023_vietnam_scores_3_3_rank_49_of_182.png)
+
+*Source: World Bank WDI, LP.LPI.OVRL.XQ and components (CUST, INFR, ITRN, LOGS, TRAC, TIME); updated 2026-11-11; accessed 2026-12-06; saved copy*
+
+**Takeaway:** Best component: Tracking & tracing (3.4); weakest: Customs (3.1).
+
+### LPI overall score by edition, 2007–2023
+
+![LPI overall score by edition, 2007–2023](img/2_macroecono_lpi_overall_score_by_edition_2007_2023.png)
+
+*Source: World Bank WDI, LP.LPI.OVRL.XQ; updated 2026-11-11; accessed 2026-12-06; saved copy*
+
+*Note: LPI editions: 2007, 2010, 2012, 2014, 2016, 2018, 2023. WDI stores the 2023 edition under the year 2022; it is labelled 2023 here.*
+
+### LPI 2.0 (2024 data): Vietnam is strongest on maritime connectivity, weakest on B2B postal delivery time
+
+![LPI 2.0 (2024 data): Vietnam is strongest on maritime connectivity, weakest on B2B postal delivery time](img/2_macroecono_lpi_2_0_2024_data_vietnam_is_strongest_on_maritime_connectiv.png)
+
+| Indicator | Unit | Year | Vietnam | Thailand | Malaysia | Indonesia | Vietnam: global rank | Vietnam: ASEAN rank |
+|---|---|---|---|---|---|---|---|---|
+| Air cargo import dwell time | days (median) | 2024 | 1.7 | 1.2 | 0.4 | 1.1 | 79 of 131 | 7 of 11 (no data: Brunei, Lao PDR, Timor-Leste) |
+| Aviation connectivity | partner economies | 2024 | 108.0 | 122.5 | 116.5 | 107.0 | 43 of 131 | 4 of 11 (no data: Brunei, Lao PDR, Timor-Leste) |
+| Container import dwell time at port | days (median) | 2024 | 3.6 | 2.9 | 3.5 | 2.0 | 60 of 164 | 8 of 11 (no data: Lao PDR) |
+| Maritime connectivity | partner economies | 2024 | 48.0 | 38.0 | 74.0 | 28.0 | 26 of 173 | 3 of 11 (no data: Lao PDR) |
+| Postal connectivity (B2B) | partner economies | 2024 | 83.0 | 101.5 | 110.5 | 98.5 | 53 of 197 | 5 of 11 |
+| B2B postal delivery time | days (median) | 2024 | 4.5 | 1.8 | 1.3 | 5.7 | 128 of 194 | 9 of 11 |
+
+*Source: World Bank Logistics Performance Indicators (LPI) 2.0, Data360 dataset WB_LPI_20; lpi2.csv.*
+
+*Note: LPI 2.0 uses measured data (shipping schedules, port and airport dwell times, postal tracking) and has no overall score or overall ranking, so the doc's 'LPI 2.0 rank' is shown per core indicator. Time measures are medians; for those, lower is better. Kept separate from the 1–5 LPI scores because the method differs.*
+
+**Takeaway:** Vietnam ranks 26 of 173 on maritime connectivity but 128 of 194 on B2B postal delivery time.
 
 ### 2.7 Scorecard: Vietnam's rankings and what they mean for trade and FDI
 
 | Index | Value | Global rank (computed) | Published rank | ASEAN rank | Implication for trade and investment |
 |---|---|---|---|---|---|
 | HDI |  | n/a | 96 / 193 | n/a | Educated, healthy workforce for its income level |
-| B-READY: operational efficiency |  | n/a | 16 / 101 | n/a | Easy to set up and run export plants |
-| WGI: Rule of Law |  | n/a |  | n/a | Weak contract enforcement for local suppliers |
-| WGI: Political Stability |  | n/a |  | n/a | Predictable environment for long-term FDI |
-| CPI |  | n/a | 81 / 182 | n/a | Informal costs, licensing risk |
-| LPI |  | n/a | 43 / 139 | n/a | Good port connections for exporting |
+| B-READY: operational efficiency (2025) | 70.44 | 16 / 101 | 16 / 101 | 2 of 11 | Easy to set up and run export plants |
+| WGI: Rule of Law (2025) | 55.75 | 110 / 207 |  | 5 of 11 | Weak contract enforcement for local suppliers |
+| WGI: Political Stability (2025) | 67.66 | 106 / 207 |  | 7 of 11 | Predictable environment for long-term FDI |
+| CPI (2025) | 41.0 | 81 / 182 | 81 / 182 | 5 of 11 | Informal costs, licensing risk |
+| LPI (2023) | 3.3 | 49 / 182 | 43 / 139 | 4 of 11 | Good port connections for exporting |
 
-*Ranks computed by the team from each source's latest data (global = economies with data; ASEAN = of the 11 members with data). Published ranks: UNDP HDR 2026, B-READY 2025, TI CPI 2025, LPI 2023.*
+*Ranks computed by the team from each source's latest data (global = economies with data; ASEAN = out of all 11 members, with members lacking data named). Published ranks: UNDP HDR 2026, B-READY 2025, TI CPI 2025, LPI 2023.*
 
-*Note: Where computed and published ranks differ, the Data checks page lists the difference (usually ties or economies missing from one release).*
+*Note: ASEAN ranks are out of 11 and exclude members with no data: B-READY – Brunei, Myanmar, Thailand; LPI – Brunei, Myanmar, Timor-Leste. Where computed and published ranks differ, the Data checks page lists the difference (usually ties or economies missing from one release).*
 
 **Takeaway:** Vietnam's institutions rank lower than its human capital and logistics: stability and fast administration attract export FDI, while legal protection and corruption remain the weak points.
 
 
 ## 3. Openness & Trade Patterns
 
-### 3.1 Vietnam trades 174% of its GDP, ranking 1 of 7 economies
+### 3.1 Vietnam trades 190% of its GDP, ranking 7 of 167 economies
 
-**Vietnam openness:** 173.9% (2024) · **Change since 2003:** +49.6 pp · **Global rank:** 1 of 7 · **ASEAN rank:** 1 of 5
+**Vietnam openness:** 190.3% (2025) · **Change since 2003:** +66.0 pp · **Global rank:** 7 of 167 · **ASEAN rank:** 2 of 11 (no data: Lao PDR, Myanmar, Timor-Leste)
 
-![3.1 Vietnam trades 174% of its GDP, ranking 1 of 7 economies](img/3_openness_t_3_1_vietnam_trades_174_of_its_gdp_ranking_1_of_7_economies.png)
+![3.1 Vietnam trades 190% of its GDP, ranking 7 of 167 economies](img/3_openness_t_3_1_vietnam_trades_190_of_its_gdp_ranking_7_of_167_economies.png)
 
-*Source: World Bank WDI, NE.TRD.GNFS.ZS; saved copy from the team's WDI pull (wdi_long.csv). Ranking computed by the team.*
+*Source: World Bank WDI, NE.TRD.GNFS.ZS; updated 2026-11-11; accessed 2026-12-06; saved copy. Ranking computed by the team.*
 
-*Note: Openness = (exports + imports of goods and services) / GDP. Ratios above 100% are common for processing-trade economies because gross trade counts imported inputs twice. Ranks use all economies with data in 2024.*
+*Note: Openness = (exports + imports of goods and services) / GDP. Ratios above 100% are common for processing-trade economies because gross trade counts imported inputs twice. Ranks use all economies with data in 2025.*
 
-**Takeaway:** Vietnam's trade was 174% of GDP in 2024, up from 124% in 2003, higher than Thailand, Malaysia, Indonesia and the East Asia & Pacific average (58%).
+**Takeaway:** Vietnam's trade was 190% of GDP in 2025, up from 124% in 2003, higher than Thailand, Malaysia, Indonesia and the East Asia & Pacific average (64%).
 
 ### Add-on: Vietnam is far more open than its population size predicts
 
 ![Add-on: Vietnam is far more open than its population size predicts](img/3_openness_t_add_on_vietnam_is_far_more_open_than_its_population_size_pre.png)
 
-*Source: World Bank WDI, NE.TRD.GNFS.ZS; saved copy from the team's WDI pull (wdi_long.csv); World Bank WDI, SP.POP.TOTL; saved copy from the team's WDI pull (wdi_long.csv)*
+*Source: World Bank WDI, NE.TRD.GNFS.ZS; updated 2026-11-11; accessed 2026-12-06; saved copy; World Bank WDI, SP.POP.TOTL; updated 2026-11-11; accessed 2026-12-06; saved copy*
 
-*Note: 2024, 7 economies. Large countries trade less relative to GDP, so openness is compared with the fitted line.*
+*Note: 2025, 167 economies. Large countries trade less relative to GDP, so openness is compared with the fitted line.*
 
-**Takeaway:** Vietnam sits 2.0× above the openness predicted for its population.
+**Takeaway:** Vietnam sits 3.1× above the openness predicted for its population.
 
-### 3.2 Goods surplus of US$43 bn in 2024; services deficit
+### 3.2 Goods surplus of US$42 bn in 2025; services deficit
 
-![3.2 Goods surplus of US$43 bn in 2024; services deficit](img/3_openness_t_3_2_goods_surplus_of_us_43_bn_in_2024_services_deficit.png)
+![3.2 Goods surplus of US$42 bn in 2025; services deficit](img/3_openness_t_3_2_goods_surplus_of_us_42_bn_in_2025_services_deficit.png)
 
-*Source: World Bank WDI, BX.GSR.MRCH.CD, BM.GSR.MRCH.CD, BX.GSR.NFSV.CD, BM.GSR.NFSV.CD, NY.GDP.MKTP.CD; saved copy from the team's WDI pull (wdi_long.csv)*
+*Source: World Bank WDI, BX.GSR.MRCH.CD, BM.GSR.MRCH.CD, BX.GSR.NFSV.CD, BM.GSR.NFSV.CD, NY.GDP.MKTP.CD; updated 2026-11-11; accessed 2026-12-06; saved copy*
 
 *Note: Balance-of-payments basis (IMF BPM6), not customs data, so values differ from GSO/customs totals.*
 
-**Takeaway:** Vietnam ran a goods surplus of US$43.4 bn in 2024 (surplus in 10 of the last 10 years) and a services deficit of US$10.6 bn in 2024.
+**Takeaway:** Vietnam ran a goods surplus of US$41.9 bn in 2025 (surplus in 10 of the last 10 years) and a services deficit of US$10.2 bn in 2025.
 
 ### Add-on: Biggest surplus with United States, biggest deficit with China (2023)
 
@@ -233,21 +376,21 @@ App link: <add Streamlit Cloud URL>
 
 ![3.6 Manufactures went from 53% to 85% of merchandise exports (2003–2023)](img/3_openness_t_3_6_manufactures_went_from_53_to_85_of_merchandise_exports_2.png)
 
-*Source: World Bank WDI, TX.VAL.MANF.ZS.UN, TX.VAL.FOOD.ZS.UN, TX.VAL.FUEL.ZS.UN, TX.VAL.TECH.MF.ZS, BX.GSR.NFSV.CD, BX.GSR.MRCH.CD; saved copy from the team's WDI pull (wdi_long.csv)*
+*Source: World Bank WDI, TX.VAL.MANF.ZS.UN, TX.VAL.FOOD.ZS.UN, TX.VAL.FUEL.ZS.UN, TX.VAL.TECH.MF.ZS, BX.GSR.NFSV.CD, BX.GSR.MRCH.CD; updated 2026-11-11; accessed 2026-12-06; saved copy*
 
 *Note: 'High-tech' is a product label (share of manufactured exports): it may reflect assembly of imported components, not domestic technology content. Services share uses BoP values.*
 
 **Takeaway:** Vietnam: manufactures 53% → 85% (2003–2023); food 23% → 9% (2003–2023); fuels 21% → 1% (2003–2023); high-tech 9% → 44% (2008–2023); services 14% → 6%.
 
-### 3.7 Exports rise with partner GDP (slope 0.64)
+### 3.7 Exports rise with partner GDP (slope 0.62)
 
-![3.7 Exports rise with partner GDP (slope 0.64)](img/3_openness_t_3_7_exports_rise_with_partner_gdp_slope_0_64.png)
+![3.7 Exports rise with partner GDP (slope 0.62)](img/3_openness_t_3_7_exports_rise_with_partner_gdp_slope_0_62.png)
 
 *Source: WITS (UN Comtrade-based) bilateral exports; partner GDP from World Bank WDI NY.GDP.MKTP.CD (file value where WDI missing); distances from gravity_panel_vnm.csv (approximate, capital-to-capital).*
 
-*Note: Illustrative bivariate fit on 27 partners, 2023 — not the Lab I PPML structural gravity.*
+*Note: Illustrative bivariate fit on 42 partners, 2023 — not the Lab I PPML structural gravity.*
 
-**Takeaway:** A 1% larger partner GDP goes with 0.64% higher Vietnamese exports.
+**Takeaway:** A 1% larger partner GDP goes with 0.62% higher Vietnamese exports.
 
 ### 3.7 Exports fall with partner distance (slope -0.18)
 
@@ -317,7 +460,7 @@ App link: <add Streamlit Cloud URL>
 
 *Source: WITS RCA, rca_dynamics_vnm_2013_2022.csv.*
 
-**Takeaway:** Vietnam had RCA > 1 in 6 sectors in 2013 and 5 in 2022: specialization narrowed.
+**Takeaway:** Vietnam had RCA > 1 in 6 sectors in 2013 and 5 in 2022: specialization narrowed. Machinery and electronics RCA rose from 1.54 to 1.95, while the Animal and Vegetable groups dropped below 1, so the narrowing reflects a move out of farm and resource goods, not lost manufacturing strength.
 
 ### 4.3 Vietnam has 9% of US capital per worker (2019)
 
@@ -333,11 +476,11 @@ App link: <add Streamlit Cloud URL>
 
 ![Resource rents fell from 14% of GDP (2008) to 2.5% (2021)](img/4_trade_spec_resource_rents_fell_from_14_of_gdp_2008_to_2_5_2021.png)
 
-*Source: World Bank WDI, NY.GDP.TOTL.RT.ZS; saved copy from the team's WDI pull (wdi_long.csv)*
+*Source: World Bank WDI, NY.GDP.TOTL.RT.ZS; updated 2026-11-11; accessed 2026-12-06; saved copy*
 
 *Note: Each economy's last non-missing year is used for the ASEAN rank. WDI rents series end earlier than most indicators.*
 
-**Takeaway:** Vietnam ranks 3 of 5 ASEAN members with data on resource rents (2.5% of GDP, 2021).
+**Takeaway:** Vietnam ranks 7 of 11 in ASEAN on resource rents (2.5% of GDP, 2021).
 
 ### Endowment scorecard, 2019
 
@@ -392,17 +535,63 @@ Not included in this version — awaiting GSO/Enterprise Survey series. Section 
 
 ## 5. Position in Global Value Chains
 
-### 5.1 Value-added vs gross exports
+### 5.1 Foreign content is 46.1% of Vietnam's gross exports (2024)
 
-> **Data pending:** Needs the OECD TiVA 2025 extract (data/processed/tiva.csv). Run `python pipeline/fetch_tiva.py` where the internet is available, or download from data-explorer.oecd.org (not stats.oecd.org, offline since July 2024) and save with columns `iso3, year, measure, industry, value`.
+![5.1 Foreign content is 46.1% of Vietnam's gross exports (2024)](img/5_position_i_5_1_foreign_content_is_46_1_of_vietnam_s_gross_exports_2024.png)
 
-### 5.2 GVC participation
+*Source: OECD Trade in Value Added (TiVA) 2026 edition, OECD Data Explorer (EXGR_FVA, EXGR_FVASH, FEXGR_DVA share); gross exports and domestic VA derived as FVA / FVASH and EXGR − FVA; tiva.csv.*
 
-> **Data pending:** Needs the OECD TiVA 2025 extract (data/processed/tiva.csv). Run `python pipeline/fetch_tiva.py` where the internet is available, or download from data-explorer.oecd.org (not stats.oecd.org, offline since July 2024) and save with columns `iso3, year, measure, industry, value`.
+*Note: Use TiVA for every chart. The lecture slide (57.1% VAX in 2020) used the older 2023 edition; the 2026 edition gives 54.6% for 2020.*
 
-### 5.3 Upstream or downstream?
+**Takeaway:** Foreign content rose from 40.1% in 2015 to 46.1% in 2024: almost half of each export dollar is imported content.
 
-> **Data pending:** Needs the OECD TiVA 2025 extract (data/processed/tiva.csv). Run `python pipeline/fetch_tiva.py` where the internet is available, or download from data-explorer.oecd.org (not stats.oecd.org, offline since July 2024) and save with columns `iso3, year, measure, industry, value`.
+### Foreign-content share: Vietnam vs peers, China and the world
+
+**Rank among TiVA economies (highest foreign share = 1):** 6 of 83 · **ASEAN rank:** 2 of 11 (no data: Timor-Leste)
+
+![Foreign-content share: Vietnam vs peers, China and the world](img/5_position_i_foreign_content_share_vietnam_vs_peers_china_and_the_world.png)
+
+*Source: OECD Trade in Value Added (TiVA) 2026 edition, OECD Data Explorer (EXGR_FVA, EXGR_FVASH, FEXGR_DVA share); gross exports and domestic VA derived as FVA / FVASH and EXGR − FVA; tiva.csv.*
+
+### Value-added share of exports (VAX ratio) — update of the lecture table
+
+| iso3 | 2005 | 2010 | 2015 | 2020 | 2022 | 2024 |
+|---|---|---|---|---|---|---|
+| China | 76.3 | 80.6 | 83.9 | 84.3 | 83.4 | 83.4 |
+| Japan | 89.8 | 87.5 | 84.8 | 86.1 | 79.5 | 81.0 |
+| United States | 90.2 | 90.0 | 91.7 | 93.0 | 91.9 | 93.5 |
+| Vietnam | 67.9 | 67.0 | 59.9 | 54.6 | 51.5 | 53.9 |
+| World | 79.0 | 78.1 | 78.5 | 78.1 | 76.1 | 77.4 |
+
+*Source: OECD Trade in Value Added (TiVA) 2026 edition, OECD Data Explorer (EXGR_FVA, EXGR_FVASH, FEXGR_DVA share); gross exports and domestic VA derived as FVA / FVASH and EXGR − FVA; tiva.csv. VAX = EXGR_DVA / EXGR.*
+
+*Note: Lecture slide (different database): Vietnam 62.6% in 2004 and 57.1% in 2020; world 79.2%.*
+
+### 5.2 Vietnam's GVC participation is 57.9% of exports, almost all backward (2024)
+
+![5.2 Vietnam's GVC participation is 57.9% of exports, almost all backward (2024)](img/5_position_i_5_2_vietnam_s_gvc_participation_is_57_9_of_exports_almost_al.png)
+
+*Source: OECD Trade in Value Added (TiVA) 2026 edition, OECD Data Explorer (EXGR_FVA, EXGR_FVASH, FEXGR_DVA share); gross exports and domestic VA derived as FVA / FVASH and EXGR − FVA; tiva.csv.*
+
+*Note: Participation = backward + forward. High participation measures integration, not how much value Vietnam keeps.*
+
+**Takeaway:** Participation rose from 52.3% (2015) to 57.9% (2024); backward 46.1%, forward 11.8%.
+
+### Vietnam's backward and forward participation over time
+
+![Vietnam's backward and forward participation over time](img/5_position_i_vietnam_s_backward_and_forward_participation_over_time.png)
+
+*Source: OECD Trade in Value Added (TiVA) 2026 edition, OECD Data Explorer (EXGR_FVA, EXGR_FVASH, FEXGR_DVA share); gross exports and domestic VA derived as FVA / FVASH and EXGR − FVA; tiva.csv.*
+
+### 5.3 Vietnam is downstream: position index -0.27
+
+![5.3 Vietnam is downstream: position index -0.27](img/5_position_i_5_3_vietnam_is_downstream_position_index_0_27.png)
+
+*Source: OECD Trade in Value Added (TiVA) 2026 edition, OECD Data Explorer (EXGR_FVA, EXGR_FVASH, FEXGR_DVA share); gross exports and domestic VA derived as FVA / FVASH and EXGR − FVA; tiva.csv.*
+
+*Note: Below the 45° line = downstream (more foreign inputs than own inputs sold to others). Position index = ln(1 + forward) − ln(1 + backward); negative means downstream.*
+
+**Takeaway:** Vietnam is the 4th most downstream of 83 TiVA economies.
 
 ### Vietnam imports intermediates and exports consumer and capital goods
 
@@ -414,9 +603,15 @@ Not included in this version — awaiting GSO/Enterprise Survey series. Section 
 
 **Takeaway:** Intermediates are 27% of imports but 13% of exports; consumer + capital goods are 80% of exports.
 
-### 5.4 Which sectors are most integrated?
+### 5.4 Electrical equipment is Vietnam's most GVC-integrated industry (2024)
 
-> **Data pending:** Needs the OECD TiVA 2025 extract (data/processed/tiva.csv). Run `python pipeline/fetch_tiva.py` where the internet is available, or download from data-explorer.oecd.org (not stats.oecd.org, offline since July 2024) and save with columns `iso3, year, measure, industry, value`.
+![5.4 Electrical equipment is Vietnam's most GVC-integrated industry (2024)](img/5_position_i_5_4_electrical_equipment_is_vietnam_s_most_gvc_integrated_in.png)
+
+*Source: OECD Trade in Value Added (TiVA) 2026 edition, OECD Data Explorer (EXGR_FVA, EXGR_FVASH, FEXGR_DVA share); gross exports and domestic VA derived as FVA / FVASH and EXGR − FVA; tiva.csv.*
+
+*Note: TiVA industries are broad (all electronics in one industry). Industries with less than 1% of Vietnam's gross exports are left out. Foreign-owned firms produce about 73% of exports (OECD Economic Survey of Viet Nam 2025).*
+
+**Takeaway:** Highest foreign content: Electrical equipment 55.1%, Motor vehicles 54.8%, Chemicals 54.4%. Electronics (computers, electronic and optical products) is close behind at 53.6%, but it is by far the largest export industry (34% of gross exports), so it carries the largest share of Vietnam's foreign value added in dollar terms.
 
 
 ## 6. Foreign Direct Investment
@@ -431,11 +626,11 @@ FDI inflows have run at roughly 4–5% of GDP every year since 2010 and reached 
 
 ### 6.1 FDI inflows have held at about 4–5% of GDP since 2010
 
-**Latest:** 4.2% of GDP (2024) · **Average since 2010:** 4.6% · **Global rank:** 1 of 7 · **ASEAN rank:** 1 of 5
+**Latest:** 4.3% of GDP (2025) · **Average since 2010:** 4.5% · **Global rank:** 48 of 228 · **ASEAN rank:** 6 of 11
 
 ![6.1 FDI inflows have held at about 4–5% of GDP since 2010](img/6_foreign_di_6_1_fdi_inflows_have_held_at_about_4_5_of_gdp_since_2010.png)
 
-*Source: World Bank WDI, BX.KLT.DINV.CD.WD / NY.GDP.MKTP.CD, computed by the team; saved copy from the team's WDI pull (wdi_long.csv). Will's original series: UNCTAD (2016, 2026) inflows divided by World Bank (2026) GDP.*
+*Source: World Bank WDI, BX.KLT.DINV.WD.GD.ZS; updated 2026-11-11; accessed 2026-12-06; saved copy. Will's original series: UNCTAD (2016, 2026) inflows divided by World Bank (2026) GDP.*
 
 *Note: Series starts in 2010 because the World Bank's GDP series for Vietnam breaks between 2009 and 2010 after the GDP revision. Toggle peers in the sidebar.*
 
@@ -505,6 +700,14 @@ The pattern points mainly to **efficiency-seeking** investment: foreign firms us
 - **Infrastructure:** electricity, gas and steam take 8.1% (NSO, 2026c), reflecting the power needs of an industrializing economy.
 - **Little resource-seeking:** extractives are not among the leading categories, unlike FDI patterns in commodity exporters.
 
+### 6.6 Vietnam's outward FDI is tiny relative to GDP
+
+Vietnam does invest abroad, but on a small scale. Its outward FDI stock was US$14.3 billion in 2025, about 2.8% of GDP, against an inward stock of US$269.5 billion (UNCTAD, 2026; World Bank, 2026).
+
+![6.6 Vietnam's outward FDI is tiny relative to GDP](img/6_foreign_di_6_6_vietnam_s_outward_fdi_is_tiny_relative_to_gdp.png)
+
+*Source: World Bank WDI, BM.KLT.DINV.WD.GD.ZS; updated 2026-11-11; accessed 2026-12-06; saved copy*
+
 ### Outflows are small and volatile
 
 Flows: US$1.55 bn in 2023, US$0.48 bn in 2024, US$0.68 bn in 2025 (UNCTAD, 2026; World Bank, 2026). Registered outward investment: valid outward projects totalled US$23.75 billion at the end of 2025, across 1,991 projects (NSO, 2026c). In 2025, Vietnamese investors registered US$1.36 billion of new and additional outward capital (NSO, 2026b).
@@ -566,6 +769,14 @@ Vietnamese firms invest mostly in neighbouring Laos and Cambodia and in resource
 *Source: WTO Tariff & Trade Data profile (n.d.-c, n.d.-d); WTO Trade Policy Review of Viet Nam (2026a).*
 
 **Takeaway:** Peak tariffs fall on cigarettes, cane or beet sugar, cigars, worn clothing and textiles, unmanufactured tobacco, birds' eggs, motorcycles and certain motor vehicles (WTO, 2026a).
+
+### Applied tariff trend, Vietnam vs peers
+
+![Applied tariff trend, Vietnam vs peers](img/7_trade_poli_applied_tariff_trend_vietnam_vs_peers.png)
+
+*Source: World Bank WDI, TM.TAX.MRCH.SM.AR.ZS; updated 2026-11-11; accessed 2026-12-06; saved copy*
+
+*Note: WDI's applied rate includes preferential rates, so it is lower than the MFN average above.*
 
 ### 7.2 15 preferential trade agreements in force; 10 cover goods, services and investment
 
@@ -675,19 +886,19 @@ The most salient trade-policy issues of the last two years all relate to the Uni
 - **State-owned enterprises:** Vietnam had 843 SOEs with direct state capital in 2024, contributing about 29% of GDP in 2025 (WTO, 2026a). No SOE completed equitization under the 2022–2025 plan (WTO, 2026a).
 
 
-## 9. Case Study: the US–Shrimp Anti-Dumping Disputes
+## 8. Case Study: the US–Shrimp Anti-Dumping Disputes
 
 ### Distinctive episode: the US–Shrimp anti-dumping disputes at the WTO
 
 Vietnam's distinctive WTO episode is its pair of disputes against US anti-dumping duties on frozen warmwater shrimp: **US – Shrimp (DS404)**, filed in 2010, and **US – Shrimp II (DS429)**, filed in 2012 (WTO, n.d.-b, n.d.-c). Vietnam was the complainant in both. It won key findings against the US "zeroing" method and against the single rate the US applies to Vietnam as a non-market economy (NME), and the two sides settled both cases in July 2016 (WTO, n.d.-b, n.d.-c).
 
-### 9.1 Dispute context
+### 8.1 Dispute context
 
 - **DS404:** Vietnam challenged the US Department of Commerce's anti-dumping determinations on frozen warmwater shrimp. It targeted zeroing, limits on how many exporters were examined individually, the "all others" rate, and the Vietnam-wide entity rate (WTO, n.d.-b).
 - **DS429:** Vietnam challenged later administrative reviews and the first five-year sunset review of the duties. It also challenged the US practice of applying an NME-wide entity rate, US refusals to revoke the duties for certain companies, and Section 129(c)(1) of the Uruguay Round Agreements Act (WTO, n.d.-c).
 - **Third parties:** the EU, Japan, Korea, Mexico and Thailand reserved third-party rights in DS404, and China and India joined later (WTO, n.d.-b).
 
-### 9.2 Timeline, 2010–2016
+### 8.2 Timeline, 2010–2016
 
 | Date | Event | Citation |
 |---|---|---|
@@ -702,16 +913,16 @@ Vietnam's distinctive WTO episode is its pair of disputes against US anti-dumpin
 
 *Source: WTO dispute settlement case pages DS404 and DS429.*
 
-### 9.3 Findings
+### 8.3 Findings
 
 - **Zeroing:** in DS404 the panel found US zeroing in two administrative reviews inconsistent with the Anti-Dumping Agreement, and simple zeroing in administrative reviews inconsistent as a methodology (WTO, n.d.-b). In DS429 zeroing in three reviews was again found inconsistent, but Vietnam's claim against zeroing "as such" failed after a 2012 change in the US method (WTO, n.d.-c).
 - **Vietnam-wide (NME) entity rate:** the DS404 panel found the rate applied to the Vietnam-wide entity inconsistent with Articles 6.8 and 9.4 (WTO, n.d.-b). In DS429 the NME-wide entity rate practice itself was found inconsistent "as such" with Articles 6.10 and 9.2 (WTO, n.d.-c).
 - **Sunset review:** the US breached Article 11.3 by relying on WTO-inconsistent margins when deciding to keep the duties (WTO, n.d.-c).
 - **What Vietnam lost:** its claims on limiting the number of exporters examined (DS404) and on Section 129(c)(1), which the Appellate Body also rejected (WTO, n.d.-b, n.d.-c).
 
-### 9.4 Exports kept growing under the duties: +113% from 2003 to 2019
+### 8.4 Exports kept growing under the duties: +113% from 2003 to 2019
 
-![9.4 Exports kept growing under the duties: +113% from 2003 to 2019](img/9_case_study_9_4_exports_kept_growing_under_the_duties_113_from_2003_to_2.png)
+![8.4 Exports kept growing under the duties: +113% from 2003 to 2019](img/8_case_study_8_4_exports_kept_growing_under_the_duties_113_from_2003_to_2.png)
 
 *Source: World Bank WITS (UN Comtrade), Vietnam trade summaries 2003, 2005, 2007 and frozen shrimp exports by country 2019.*
 
@@ -721,7 +932,7 @@ Vietnam's distinctive WTO episode is its pair of disputes against US anti-dumpin
 
 ### The US frozen market became less important; prepared shrimp took over
 
-![The US frozen market became less important; prepared shrimp took over](img/9_case_study_the_us_frozen_market_became_less_important_prepared_shrimp_t.png)
+![The US frozen market became less important; prepared shrimp took over](img/8_case_study_the_us_frozen_market_became_less_important_prepared_shrimp_t.png)
 
 | Indicator | Value | Citation |
 |---|---|---|
@@ -742,17 +953,20 @@ Vietnam's distinctive WTO episode is its pair of disputes against US anti-dumpin
 
 | Section | Check | Expected (spec doc) | Data show | Status |
 |---|---|---|---|---|
-| 1.1 | Population | about 100 million | 101.0 m (2024) | matches |
-| 1.1 | GNI per capita (Atlas) | $4,970 vs $4,636 threshold (FY2027) | n/a | no data yet |
+| 1.1 | Population | about 100 million | 101.6 m (2025) | matches |
+| 1.1 | GNI per capita (Atlas) | $4,970 vs $4,636 threshold (FY2027) | US$4,970 (2025) | matches |
 | 1.3 | HDI value and rank | 0.769 in 2025; 96 of 193 | HDR file not loaded | no data yet |
-| 2.1 | Real GDP growth, latest | 8.02% in 2025 (NSO) | n/a | no data yet |
-| 2.1 | GDP, latest | about US$514 bn in 2025 (NSO) | US$476 bn (2024, WDI) | no data yet |
-| 2.2 | Poverty at $2.15 | about 44% (1992) to about 1% (2022) | PIP not loaded | no data yet |
-| 2.2 | Gini | mid-0.30s (35–36) | n/a | no data yet |
-| 2.5 | CPI 2025 | score 41; 81 of 182 | CPI file not loaded | no data yet |
-| 2.6 | LPI 2023 | 3.3; 43 of 139 | n/a | no data yet |
-| 3.1 | Trade openness | ~150–180%+ in recent years | 174% (2024) | matches |
-| 3.2 | Goods surplus, services deficit | goods surplus; services deficit | goods +43.4 bn (2024); services -10.6 bn (2024) | matches |
+| 2.1 | Real GDP growth, latest | 8.02% in 2025 (NSO) | 8.02% (2025, WDI) | matches |
+| 2.1 | GDP, latest | about US$514 bn in 2025 (NSO) | US$515 bn (2025, WDI) | matches |
+| 2.2 | Poverty at $2.15 | about 44% (1992) to about 1% (2022) | 44.4% (1992) → 1.0% (2022) | matches |
+| 2.2 | Gini | mid-0.30s (35–36) | 36.1 (2022) | matches |
+| 2.3 | B-READY operational efficiency | 70.44; 16 of 101 | 70.44; computed 16 of 101 | matches |
+| 2.3 | B-READY insolvency / market competition | 35.7 / 47.6 | 35.7 / 47.6 | matches |
+| 2.5 | CPI 2025 | score 41; 81 of 182 | 41; computed 81 of 182 | matches |
+| 2.6 | LPI 2023 | 3.3; 43 of 139 | 3.30 (2023); computed 49 of 182 | DIFFERS — use the data |
+| 2.6 | LPI 2.0 rank | compute Vietnam's LPI 2.0 rank (one rank) | No overall score in LPI 2.0; ranked per core indicator instead (maritime connectivity 26 of 173) | DIFFERS — use the data |
+| 3.1 | Trade openness | ~150–180%+ in recent years | 190% (2025) | matches |
+| 3.2 | Goods surplus, services deficit | goods surplus; services deficit | goods +41.9 bn (2025); services -10.2 bn (2025) | matches |
 | 3.4 | Top partner in top15_exports_2023.csv | United States | United States | matches |
 | 3.4 | Top partner in top15_imports_2023.csv | China | China | matches |
 | 3.3 | product_shares_vnm.csv 'share' column | share of each flow's total | the file divides by the sum of all 28 overlapping groups, so Mach & Elec shows 13%; over the 16 HS sections it is 47%. The app recomputes. | DIFFERS — use the data |
@@ -760,8 +974,40 @@ Vietnam's distinctive WTO episode is its pair of disputes against US anti-dumpin
 | 4.2 | Mach & elec RCA | gains | 1.54 → 1.95 | matches |
 | 4.2 | Footwear / textiles RCA | still high even if delta is negative | footwear 9.21, textiles 3.4 | matches |
 | 4.2 | Fuels RCA | loss | 0.34 → 0.05 | matches |
-| 5.1–5.2 | Foreign content / participation | 48.5% FVA, 60.2% participation (2022) | TiVA file not loaded | no data yet |
-| 6.1 | FDI inflows | about 4–5% of GDP since 2010; 4.3% in 2025 | 3.9–5.4% (2010–2024); latest 4.2% | matches |
+| 5.1 | Foreign content share 2022 | 48.5% (WTO TPR 2026) | 48.5% | matches |
+| 5.2 | Participation 2022 | 60.2% (backward 48.5 + forward 11.7) | 60.0% (forward 11.5%) | matches |
+| 5.4 | Most import-dependent industry 2024 | Electronics (C26) has the highest foreign content | Electrical equipment 55.1%; electronics 53.6% | DIFFERS — use the data |
+| 6.1 | FDI inflows | about 4–5% of GDP since 2010; 4.3% in 2025 | 3.9–5.4% (2010–2025); latest 4.3% | matches |
+
+
+## Data sources for sections 3 and 4: live WDI vs WITS files
+
+Sections 3 and 4 combine live World Bank WDI series (refreshed every 24 hours) with the team's WITS (UN Comtrade-based) CSV files for partners, products, RCA and gravity, which are updated by hand.
+
+**Section 3**
+
+| Chart | Data | Series / file |
+|---|---|---|
+| 3.1 Trade openness (and openness vs population) | Live: World Bank WDI API (cached 24 h) | NE.TRD.GNFS.ZS, SP.POP.TOTL |
+| 3.2 Trade balance, goods and services | Live: World Bank WDI API (cached 24 h) | BX/BM.GSR.MRCH.CD, BX/BM.GSR.NFSV.CD |
+| 3.2 Add-on: balance by partner | Team file: WITS (UN Comtrade-based) CSV | partner_trade_vnm.csv |
+| 3.3 Product structure | Team file: WITS (UN Comtrade-based) CSV | product_shares_vnm.csv |
+| 3.4 Top partners | Team file: WITS (UN Comtrade-based) CSV | top15_exports/imports_*.csv |
+| 3.5 Partner concentration (HHI) | Team file: WITS (UN Comtrade-based) CSV | concentration_vnm.csv, partner_trade_vnm.csv |
+| 3.6 Evolution of export composition | Live: World Bank WDI API (cached 24 h) | TX.VAL.MANF/FOOD/FUEL.ZS.UN, TX.VAL.TECH.MF.ZS |
+| 3.7 Gravity | Team file: WITS (UN Comtrade-based) CSV + live WDI GDP | gravity_panel_vnm.csv, NY.GDP.MKTP.CD |
+
+**Section 4**
+
+| Chart | Data | Series / file |
+|---|---|---|
+| 4.1 RCA vs peers (heatmap) | Team file: WITS (UN Comtrade-based) CSV | rca_sectors_heatmap.csv |
+| 4.2 RCA shift 2013→2022 | Team file: WITS (UN Comtrade-based) CSV | rca_dynamics_vnm_2013_2022.csv / rca_sectors_heatmap.csv |
+| 4.3 Capital per worker, endowment scorecard | Team file: Penn World Table + WDI | endowments_pwt.csv, endowments_merged_2019.csv |
+| 4.3 Natural resource rents | Live: World Bank WDI API (cached 24 h) | NY.GDP.TOTL.RT.ZS |
+| 4.4 Heckscher–Ohlin test (stage of processing) | Team file: WITS (UN Comtrade-based) CSV | ho_style_product_shares_vnm.csv |
+
+ASEAN ranks are shown out of all 11 members; members with no data that year are named next to the rank and do not count ahead of Vietnam.
 
 
 ## Sources and references
@@ -809,7 +1055,7 @@ Offline rebuild scripts (optional): `pipeline/01_fetch_wdi.py`, `pipeline/02_fet
 | Transparency International | CPI | transparency.org/en/cpi/2025 |
 | IMF WEO | Forecasts | imf.org/external/datamapper/api/v1/ |
 | Penn World Table 11.0 | Long-run real GDP | rug.nl/ggdc/productivity/pwt (the pwt.sas.upenn.edu link in the guidelines is old) |
-| OECD TiVA 2025 | Value added, GVC participation | data-explorer.oecd.org (not stats.oecd.org) |
+| OECD TiVA 2026 | Value added, GVC participation | data-explorer.oecd.org (not stats.oecd.org) |
 | UNCTAD-Eora | GVC cross-check | worldmrio.com |
 | National Statistics Office of Viet Nam | Latest GDP | nso.gov.vn/en |
 
@@ -820,7 +1066,7 @@ Offline rebuild scripts (optional): `pipeline/01_fetch_wdi.py`, `pipeline/02_fet
 - Johnson, R. C., & Noguera, G. (2012). Accounting for intermediates: Production sharing and trade in value added. Journal of International Economics, 86(2), 224–236.
 - National Statistics Office of Viet Nam. (2026, January). Socio-economic situation in the fourth quarter and 2025. https://www.nso.gov.vn/en/data-and-statistics/2026/01/socio-economic-situation-in-the-fourth-quarter-and-2025/
 - OECD. (2025). OECD Economic Surveys: Viet Nam 2025. https://www.oecd.org/en/publications/oecd-economic-surveys-viet-nam-2025_fb37254b-en.html
-- OECD. (2025). Trade in Value Added (TiVA), 2025 edition. OECD Data Explorer. https://data-explorer.oecd.org/
+- OECD. (2026). Trade in Value Added (TiVA), 2026 edition. OECD Data Explorer. https://data-explorer.oecd.org/
 - Transparency International. (2026). Corruption Perceptions Index 2025. https://www.transparency.org/en/cpi/2025
 - UNDP. (2026). Human Development Report 2026 (statistical annex and composite indices time series). https://hdr.undp.org/content/human-development-report-2026 ; data: https://hdr.undp.org/data-center/documentation-and-downloads
 - World Bank. (2023). Connecting to Compete 2023 (Logistics Performance Index). https://lpi.worldbank.org/report
@@ -830,7 +1076,7 @@ Offline rebuild scripts (optional): `pipeline/01_fetch_wdi.py`, `pipeline/02_fet
 - World Bank. (n.d.). Poverty and Inequality Platform. https://pip.worldbank.org/
 - World Trade Organization. (2026). Trade policy review: Viet Nam, Secretariat report summary (WT/TPR/S/490). https://www.wto.org/english/news_e/news_docs/S490_sum.pdf
 
-## Sections 6, 7, 9 (Will): references
+## Sections 6, 7, 8 (Will): references
 
 - Dür, A., Baccini, L., & Elsig, M. (2014). The design of international trade agreements: Introducing a new dataset. The Review of International Organizations, 9(3), 353–375. https://doi.org/10.1007/s11558-013-9179-8 (database: https://www.designoftradeagreements.org/)
 - Ing, L. Y., Fernandez de Cordoba, S., & Cadot, O. (Eds.). (2016). Non-tariff measures in ASEAN. Economic Research Institute for ASEAN and East Asia & United Nations Conference on Trade and Development. https://unctad.org/en/PublicationsLibrary/ERIA-UNCTAD_Non-Tariff_Measures_in_ASEAN_en.pdf
