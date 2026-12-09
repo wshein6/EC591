@@ -35,7 +35,7 @@ SECTIONS = [
      [s6.intro, lambda: s6.inflows(PEERS), s6.by_source, s6.by_sector, s6.modes, s6.motives, lambda: s6.outward(PEERS)]),
     ("7. Trade Policy & Major Agreements",
      [lambda: s7.tariffs(PEERS), s7.ptas, s7.bloc, s7.ntms, s7.bits, s7.sez, s7.controversies]),
-    ("9. Case Study: the US–Shrimp Anti-Dumping Disputes",
+    ("8. Case Study: the US–Shrimp Anti-Dumping Disputes",
      [s9.overview, s9.context, s9.timeline, s9.findings, s9.effects]),
 ]
 
@@ -101,6 +101,15 @@ def main():
     from lib.checks import all_checks
     lines.append("\n## Data checks\n")
     lines.append(md_table(all_checks(), 100) + "\n")
+    from lib.datasources import table as src_table
+    lines.append("\n## Data sources for sections 3 and 4: live WDI vs WITS files\n")
+    lines.append("Sections 3 and 4 combine live World Bank WDI series (refreshed every 24 hours) with the team's WITS "
+                 "(UN Comtrade-based) CSV files for partners, products, RCA and gravity, which are updated by hand.\n")
+    for sec in ["3", "4"]:
+        lines.append(f"**Section {sec}**\n")
+        lines.append(md_table(src_table(sec)) + "\n")
+    lines.append("ASEAN ranks are shown out of all 11 members; members with no data that year are named next to the "
+                 "rank and do not count ahead of Vietnam.\n")
     lines.append("\n" + (ROOT / "data/manual/references.md").read_text().replace("# Sources and references", "## Sources and references"))
     OUT.mkdir(exist_ok=True)
     (OUT / "vietnam_country_report.md").write_text("\n".join(lines))
