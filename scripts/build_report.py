@@ -13,7 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
 from lib.config import PEERS  # noqa: E402
-from lib.sections import s1, s2, s3, s4, s5, s6, s7, s9  # noqa: E402
+from lib.sections import s1, s2, s3, s4, s5, s6, s7, s8  # noqa: E402
 from lib.ui import slug  # noqa: E402
 
 OUT = ROOT / "report"
@@ -28,7 +28,7 @@ SECTIONS = [
      [lambda: s3.openness(PEERS), s3.balance, s3.products, s3.partners, s3.concentration,
       lambda: s3.evolution(PEERS), s3.gravity]),
     ("4. Trade Specialization & Comparative Advantage",
-     [lambda: s4.rca_peers(PEERS + ["CHN"]), s4.rca_shift, lambda: s4.endowments(PEERS), s4.ho_test, s4.exporters]),
+     [lambda: s4.rca_peers(PEERS + ["CHN"]), s4.rca_shift, lambda: s4.endowments(PEERS), s4.ho_test]),
     ("5. Position in Global Value Chains",
      [lambda: s5.foreign_content(PEERS), lambda: s5.participation(PEERS), lambda: s5.position(PEERS), s5.sectors]),
     ("6. Foreign Direct Investment",
@@ -36,7 +36,7 @@ SECTIONS = [
     ("7. Trade Policy & Major Agreements",
      [lambda: s7.tariffs(PEERS), s7.ptas, s7.bloc, s7.ntms, s7.bits, s7.sez, s7.controversies]),
     ("8. Case Study: the US–Shrimp Anti-Dumping Disputes",
-     [s9.overview, s9.context, s9.timeline, s9.findings, s9.effects]),
+     [s8.overview, s8.context, s8.timeline, s8.findings, s8.effects]),
 ]
 
 
