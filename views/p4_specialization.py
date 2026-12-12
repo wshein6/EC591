@@ -16,5 +16,4 @@ tabs({
     "4.2 Shift over the decade": s4.rca_shift,
     "4.3 Endowments": lambda: s4.endowments(peers),
     "4.4 H–O test": s4.ho_test,
-    "4.5 Exporters": s4.exporters,
 })
