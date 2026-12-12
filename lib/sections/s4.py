@@ -237,13 +237,3 @@ def ho_test() -> list[Block]:
               source=f"Source: {WITS_RCA}."),
         Block(title="Verdict: does comparative advantage match Heckscher–Ohlin?", text="\n\n".join(verdict)),
     ]
-
-
-# ------------------------------------------------------------------ 4.5
-def exporters() -> list[Block]:
-    f = files.csv("exporters_gso.csv")
-    if f is None:
-        return [Block(title="4.5 How do exporters look? (optional)",
-                      text="Not included in this version — awaiting GSO/Enterprise Survey series. "
-                           "Section 6 reports that foreign-invested firms supplied 78% of goods exports in 2025 (NSO).")]
-    return [Block(title="4.5 Exporters", table=f, source="Source: GSO / Enterprise Survey (team file).")]
